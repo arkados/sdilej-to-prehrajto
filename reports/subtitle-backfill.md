@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:03:57.047148+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:04:06.155705+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2847,7 +2847,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [(Cargo) (2018) 1080p CZ Titulky](https://prehraj.to/cargo-2018-1080p-cz-titulky-mkv/d0bdad5f0e0b5f5e) (ID 30604970) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.124108+00:00 |
 | [Ánimas (2018) 1080p CZ Titulky](https://prehraj.to/animas-2018-1080p-cz-titulky-mkv/9661c7794d8b1c8a) (ID 29648131) | [Sdílej 11262471](https://sdilej.cz/11262471/animas-2018.1080p.x264-sk-tit.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:21:13.450097+00:00 |
 | [Élisa (1995) 1080p CZ Titulky](https://prehraj.to/elisa-1995-1080p-cz-titulky-mp4/4bfd07acb13de50f) (ID 30954557) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.128986+00:00 |
-| [Úder 2 (2006) SD CZ Titulky](https://prehraj.to/uder-2-2006-sd-cz-titulky-mp4/f8392ff67765953f) (ID 29735371) | [Sdílej 34751522](https://sdilej.cz/34751522/uder-2-2006-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:45:42.872821+00:00 |
+| [Úder 2 (2006) SD CZ Titulky](https://prehraj.to/uder-2-2006-sd-cz-titulky-mp4/f8392ff67765953f) (ID 29735371) | [Sdílej 34751522](https://sdilej.cz/34751522/uder-2-2006-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:04:06.155569+00:00 |
 | [Úder 3 (2013) SD CZ Titulky](https://prehraj.to/uder-3-2013-sd-cz-titulky-mp4/df937ee19c17889a) (ID 30864841) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.126707+00:00 |
 | [Úder otevřenou dlaní (1983) SD CZ Titulky](https://prehraj.to/uder-otevrenou-dlani-1983-sd-cz-titulky-mp4/bb96401c0a68cff0) (ID 30900205) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.127400+00:00 |
 | [Úkryt (2011) SD CZ Titulky](https://prehraj.to/ukryt-2011-sd-cz-titulky-avi/65f99a61ff732dfe) (ID 30022150) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.117729+00:00 |
