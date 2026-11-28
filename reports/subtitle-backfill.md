@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:19:32.324536+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:19:41.013121+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1424,7 +1424,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [McVeigh (2024) 1080p CZ Titulky](https://prehraj.to/mcveigh-2024-1080p-cz-titulky-mp4/1252bd8f1345d642) (ID 30343501) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.065369+00:00 |
 | [Me and Orson Welles (2008) SD CZ Titulky](https://prehraj.to/me-and-orson-welles-2008-sd-cz-titulky-mp4/00363538c6a98264) (ID 29316661) | [Sdílej 34716296](https://sdilej.cz/34716296/me-and-orson-welles-2008-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T20:13:42.007573+00:00 |
 | [Mechanický pomeranč (1971) 4K CZ Titulky](https://prehraj.to/mechanicky-pomeranc-1971-4k-cz-titulky-mkv/341e040018d2f368) (ID 29112582) | [Sdílej 21028004](https://sdilej.cz/21028004/mechanicky-pomeranc-1971-en.mkv) | Česká stopa je obrazová, pouze vynucená nebo v nepodporovaném formátu. | 2026-11-27T02:21:37.823649+00:00 |
-| [Med v hlavě (2014) SD CZ Titulky](https://prehraj.to/med-v-hlave-2014-sd-cz-titulky-mp4/4d2b0d80bcfe2251) (ID 29631487) | [Sdílej 34711238](https://sdilej.cz/34711238/med-v-hlave-2014-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:04:39.434031+00:00 |
+| [Med v hlavě (2014) SD CZ Titulky](https://prehraj.to/med-v-hlave-2014-sd-cz-titulky-mp4/4d2b0d80bcfe2251) (ID 29631487) | [Sdílej 34711238](https://sdilej.cz/34711238/med-v-hlave-2014-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:19:41.013013+00:00 |
 | [Medea (1989) SD CZ Titulky](https://prehraj.to/medea-1989-sd-cz-titulky-mp4/227e04f115e4f30a) (ID 29628691) | [Sdílej 34754626](https://sdilej.cz/34754626/medea-1989-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:18:11.034264+00:00 |
 | [Medvídek Pú: Krev a med (2023) 1080p CZ Titulky](https://prehraj.to/medvidek-pu-krev-a-med-2023-1080p-cz-titulky-mkv/8d9ea43a8c824374) (ID 30648469) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.068830+00:00 |
 | [Megalománie (2022) 720p CZ Titulky](https://prehraj.to/megalomanie-2022-720p-cz-titulky-mkv/39572a251b733774) (ID 30960124) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.072879+00:00 |
