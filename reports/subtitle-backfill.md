@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:34:30.090149+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:34:43.464462+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1625,7 +1625,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [Noc na Zemi (1991) 720p CZ Titulky](https://prehraj.to/noc-na-zemi-1991-720p-cz-titulky-mkv/d85d4f7063f5b4ea) (ID 31385524) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.076300+00:00 |
 | [Noc ohňů (2021) 1080p CZ Titulky](https://prehraj.to/noc-ohnu-2021-1080p-cz-titulky-mp4/3089b26fdbde99d4) (ID 29560913) | [Sdílej 34729165](https://sdilej.cz/34729165/noc-ohnu-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T12:04:03.819335+00:00 |
 | [Noc oživlých protinožců (2014) 720p CZ Titulky](https://prehraj.to/noc-ozivlych-protinozcu-2014-720p-cz-titulky-mkv/de81ef1a81b6c3d0) (ID 30674039) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.068961+00:00 |
-| [Noc v ráji (2020) 720p CZ Titulky](https://prehraj.to/noc-v-raji-2020-720p-cz-titulky-mp4/842cd65a303fda0f) (ID 29659390) | [Sdílej 34732879](https://sdilej.cz/34732879/noc-v-raji-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:19:31.558426+00:00 |
+| [Noc v ráji (2020) 720p CZ Titulky](https://prehraj.to/noc-v-raji-2020-720p-cz-titulky-mp4/842cd65a303fda0f) (ID 29659390) | [Sdílej 34732879](https://sdilej.cz/34732879/noc-v-raji-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:34:43.464318+00:00 |
 | [Nocturna (2020) 1080p CZ Titulky](https://prehraj.to/nocturna-2020-1080p-cz-titulky-avi/832d8f629bd81087) (ID 29913871) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.061217+00:00 |
 | [Nostalgie (1983) 720p CZ Titulky](https://prehraj.to/nostalgie-1983-720p-cz-titulky-mkv/374a462c09d8c518) (ID 30998767) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.073209+00:00 |
 | [Nowhere Safe (2014) 1080p CZ Titulky](https://prehraj.to/nowhere-safe-2014-1080p-cz-titulky-mp4/1131d01bcc656dd0) (ID 29993082) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.062887+00:00 |
