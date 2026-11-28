@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:46:29.439099+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:46:39.894498+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2404,7 +2404,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [The Immaculate Room (2022) 1080p CZ Titulky](https://prehraj.to/the-immaculate-room-2022-1080p-cz-titulky-mkv/1f8d1d109dbb522c) (ID 29733364) | [Sdílej 22604827](https://sdilej.cz/22604827/the.immaculate.room.2022.cz.titulky.1080p.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:25:34.983782+00:00 |
 | [The Inheritance (2024) 1080p CZ Titulky](https://prehraj.to/the-inheritance-2024-1080p-cz-titulky-mkv/75a3b2fd471c7c7e) (ID 31227365) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.131512+00:00 |
 | [The Innkeepers (2011) SD CZ Titulky](https://prehraj.to/the-innkeepers-2011-sd-cz-titulky-avi/be8c588563631484) (ID 29732578) | [Sdílej 24075498](https://sdilej.cz/24075498/tajemstvi-stareho-hotelu-the-innkeepers-horor.thriller-2011-cz.titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:42:52.946719+00:00 |
-| [The Internship (2026) 1080p CZ Titulky](https://prehraj.to/the-internship-2026-1080p-cz-titulky-mp4/f201e2c9c0de01ac) (ID 29706666) | [Sdílej 32909953](https://sdilej.cz/32909953/the-internship-2026-eng1080p-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:31:00.984473+00:00 |
+| [The Internship (2026) 1080p CZ Titulky](https://prehraj.to/the-internship-2026-1080p-cz-titulky-mp4/f201e2c9c0de01ac) (ID 29706666) | [Sdílej 32909953](https://sdilej.cz/32909953/the-internship-2026-eng1080p-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:46:39.894386+00:00 |
 | [The Invitation (2015) 1080p CZ Titulky](https://prehraj.to/the-invitation-2015-1080p-cz-titulky-mkv/07a15e57029bb93d) (ID 30279229) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.119708+00:00 |
 | [The Italians (2025) 1080p CZ Titulky](https://prehraj.to/the-italians-2025-1080p-cz-titulky-mp4/351bb8bcc1843ff3) (ID 30576734) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.123757+00:00 |
 | [The Jester 2 (2025) 1080p CZ Titulky](https://prehraj.to/the-jester-2-2025-1080p-cz-titulky-mkv/7241aa835fef2207) (ID 29026504) | [Sdílej 33466950](https://sdilej.cz/33466950/the.jester.2.2025.hd1080.sk.ru.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:19:13.147278+00:00 |
