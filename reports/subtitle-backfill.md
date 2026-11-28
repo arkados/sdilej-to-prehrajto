@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:22:38.912849+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:22:46.818161+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -124,7 +124,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 165. Dů
 | [Amulet (2020) 1080p CZ Titulky](https://prehraj.to/amulet-2020-1080p-cz-titulky-mkv/64c9b8efb3a00b66) (ID 30975573) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.636212+00:00 |
 | [Anaconda (2024) 4K CZ Titulky](https://prehraj.to/anaconda-2024-4k-cz-titulky-mkv/5d6c583108959f7f) (ID 30353949) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.624546+00:00 |
 | [Andhadhun (2018) 1080p CZ Titulky](https://prehraj.to/andhadhun-2018-1080p-cz-titulky-mkv/65250424e4ad43ff) (ID 31187964) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.638707+00:00 |
-| [Andrej Rublev (1966) 720p CZ Titulky](https://prehraj.to/andrej-rublev-1966-720p-cz-titulky-mp4/d3da1268ba4212bc) (ID 29879096) | [Sdílej 34756095](https://sdilej.cz/34756095/andrej-rublev-1966-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T23:03:35.061221+00:00 |
+| [Andrej Rublev (1966) 720p CZ Titulky](https://prehraj.to/andrej-rublev-1966-720p-cz-titulky-mp4/d3da1268ba4212bc) (ID 29879096) | [Sdílej 34756095](https://sdilej.cz/34756095/andrej-rublev-1966-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:22:46.818042+00:00 |
 | [Andělino vánoční přání (2020) 1080p CZ Titulky](https://prehraj.to/andelino-vanocni-prani-2020-1080p-cz-titulky-mp4/2e78ffcbdaeec45f) (ID 29629272) | [Sdílej 34733439](https://sdilej.cz/34733439/andelino-vanocni-prani-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:18:19.826615+00:00 |
 | [Andělský podíl (2012) SD CZ Titulky](https://prehraj.to/andelsky-podil-2012-sd-cz-titulky-mkv/a8bc80f349973efe) (ID 30777361) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.631367+00:00 |
 | [Anelka: Nepochopený střelec (2020) 1080p CZ Titulky](https://prehraj.to/anelka-nepochopeny-strelec-2020-1080p-cz-titulky-mp4/448aee86917fda4a) (ID 30573295) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.628038+00:00 |
