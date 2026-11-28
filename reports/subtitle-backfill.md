@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:54:00.297983+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:54:09.342378+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -529,7 +529,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [Demigod (2021) SD CZ Titulky](https://prehraj.to/demigod-2021-sd-cz-titulky-mp4/89a41e67ced5e151) (ID 30629316) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.124486+00:00 |
 | [Demon Slayer: Kimetsu no Yaiba-Infinity Castle (2025) 4K CZ Titulky](https://prehraj.to/demon-slayer-kimetsu-no-yaiba-infinity-castle-2025-4k-cz-titulky-mkv/91e88fa3606d69e9) (ID 28925354) | [Sdílej 31786002](https://sdilej.cz/31786002/demon-slayer-kimetsu-no-yaiba-infinity-castle-2025-ac-3-5.1-jap.-2160p-hevc-cz-titulky-v-obraze.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:17:32.852989+00:00 |
 | [Demonic (2015) SD CZ Titulky](https://prehraj.to/demonic-2015-sd-cz-titulky-avi/1f13aafb4602f312) (ID 30382169) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.121136+00:00 |
-| [Demony wojny wg Goi (1998) SD CZ Titulky](https://prehraj.to/demony-wojny-wg-goi-1998-sd-cz-titulky-mp4/42bf8d5180a87ad4) (ID 29719575) | [Sdílej 34784059](https://sdilej.cz/34784059/demony-wojny-wg-goi-1998-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:37:27.446174+00:00 |
+| [Demony wojny wg Goi (1998) SD CZ Titulky](https://prehraj.to/demony-wojny-wg-goi-1998-sd-cz-titulky-mp4/42bf8d5180a87ad4) (ID 29719575) | [Sdílej 34784059](https://sdilej.cz/34784059/demony-wojny-wg-goi-1998-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:54:09.342247+00:00 |
 | [Den Páně (2020) 1080p CZ Titulky](https://prehraj.to/den-pane-2020-1080p-cz-titulky-mkv/573b92bb012c7fb9) (ID 30740296) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.125447+00:00 |
 | [Deník strojvůdce (2016) 1080p CZ Titulky](https://prehraj.to/denik-strojvudce-2016-1080p-cz-titulky-mp4/833e507e01a493e9) (ID 31404799) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.132888+00:00 |
 | [Depeche Mode: M (2025) 1080p CZ Titulky](https://prehraj.to/depeche-mode-m-2025-1080p-cz-titulky-mp4/ae8a95e138d4b1b2) (ID 29444344) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.113291+00:00 |
