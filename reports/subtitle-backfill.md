@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:06:03.308040+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:06:12.750295+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2532,7 +2532,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [Tlusťoch a Chlapeček (1989) 720p CZ Titulky](https://prehraj.to/tlustoch-a-chlapecek-1989-720p-cz-titulky-mp4/02f8d1af4de394a8) (ID 29240489) | [Sdílej 34786161](https://sdilej.cz/34786161/tlustoch-a-chlapecek-1989-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T10:59:57.561262+00:00 |
 | [Tobol (2019) SD CZ Titulky](https://prehraj.to/tobol-2019-sd-cz-titulky-mp4/793c7f85b112419e) (ID 29287806) | [Sdílej 34853793](https://sdilej.cz/34853793/tobol-the-conquest-of-siberia-2019-titulky.sk.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T20:19:54.233338+00:00 |
 | [Tobruk (1967) SD CZ Titulky](https://prehraj.to/tobruk-1967-sd-cz-titulky-mkv/b786d14c68055d5d) (ID 30576044) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.123713+00:00 |
-| [Toc Toc (2017) 720p CZ Titulky](https://prehraj.to/toc-toc-2017-720p-cz-titulky-mkv/b351d189c132acd8) (ID 29569899) | [Sdílej 14550282](https://sdilej.cz/14550282/toc.toc.2017.bluray.720p.x264.sk.tit.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:47:31.793350+00:00 |
+| [Toc Toc (2017) 720p CZ Titulky](https://prehraj.to/toc-toc-2017-720p-cz-titulky-mkv/b351d189c132acd8) (ID 29569899) | [Sdílej 14550282](https://sdilej.cz/14550282/toc.toc.2017.bluray.720p.x264.sk.tit.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:06:12.750166+00:00 |
 | [Tomyho zápisník (2020) 1080p CZ Titulky](https://prehraj.to/tomyho-zapisnik-2020-1080p-cz-titulky-mkv/191cfb38e9e0d127) (ID 30539232) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.123253+00:00 |
 | [Tormento (2025) 1080p CZ Titulky](https://prehraj.to/tormento-2025-1080p-cz-titulky-mkv/705c0f60a3e4149c) (ID 30253861) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.119388+00:00 |
 | [Torture Chamber (2013) SD CZ Titulky](https://prehraj.to/torture-chamber-2013-sd-cz-titulky-avi/bbd14b1d34221768) (ID 31385186) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.132601+00:00 |
