@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:32:09.689707+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:32:20.739833+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1490,7 +1490,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [Moucha v kufru (2020) 1080p CZ Titulky](https://prehraj.to/moucha-v-kufru-2020-1080p-cz-titulky-mkv/2b7d5b285483d549) (ID 29219425) | [Sdílej 27064363](https://sdilej.cz/27064363/mandibules.2020.1080p.kp.web-dl.ddp5.1.h.264-eniahd.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-25T04:21:44.317283+00:00 |
 | [Možná řeknu ano (2023) 1080p CZ Titulky](https://prehraj.to/mozna-reknu-ano-2023-1080p-cz-titulky-mkv/0587687f2d24b5db) (ID 30400184) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.066144+00:00 |
 | [Mrazivá noc přichází (2013) 1080p CZ Titulky](https://prehraj.to/mraziva-noc-prichazi-2013-1080p-cz-titulky-mp4/17bec6c61e5875c8) (ID 31214130) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.075048+00:00 |
-| [Mrzout (2014) 720p CZ Titulky](https://prehraj.to/mrzout-2014-720p-cz-titulky-mkv/8968089b4ba16650) (ID 29656071) | [Sdílej 6530755](https://sdilej.cz/6530755/mrzout-mielensapahoittaja-2014-.720p.bluray.h264.dts-5.1-fin-slovenske-titulky.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:16:58.054564+00:00 |
+| [Mrzout (2014) 720p CZ Titulky](https://prehraj.to/mrzout-2014-720p-cz-titulky-mkv/8968089b4ba16650) (ID 29656071) | [Sdílej 6530755](https://sdilej.cz/6530755/mrzout-mielensapahoittaja-2014-.720p.bluray.h264.dts-5.1-fin-slovenske-titulky.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:32:20.739723+00:00 |
 | [Mrňouskové: Údolí ztracených mravenců (2013) 1080p CZ Titulky](https://prehraj.to/mrnouskove-udoli-ztracenych-mravencu-2013-1080p-cz-titulky-mkv/e3da9c3697e830a5) (ID 31028943) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.073598+00:00 |
 | [Mucho Mucho Amor: Legendární Walter Mercado (2020) 1080p CZ Titulky](https://prehraj.to/mucho-mucho-amor-legendarni-walter-mercado-2020-1080p-cz-titulky-mp4/0aac7def5cb7e810) (ID 30882854) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.070758+00:00 |
 | [Mudbound (2017) 720p CZ Titulky](https://prehraj.to/mudbound-2017-720p-cz-titulky-avi/37e3d8a5be67d6a2) (ID 29895650) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.060393+00:00 |
