@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:09:54.606645+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:10:02.649910+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2004,7 +2004,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 165. Dů
 | [Saint-Exupéry (2024) 1080p CZ Titulky](https://prehraj.to/saint-exupery-2024-1080p-cz-titulky-mkv/aa56e28664b9ed6e) (ID 30732553) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.630436+00:00 |
 | [Saja (2019) 1080p CZ Titulky](https://prehraj.to/saja-2019-1080p-cz-titulky-mkv/324e0eea7e005435) (ID 30260721) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.623262+00:00 |
 | [Salmokji: Whispering Water (2026) 1080p CZ Titulky](https://prehraj.to/salmokji-whispering-water-2026-1080p-cz-titulky-mp4/cac752f65dac19c9) (ID 30873201) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.632698+00:00 |
-| [Sam Smith: Love Goes – Live at Abbey Road Studios (2021) 720p CZ Titulky](https://prehraj.to/sam-smith-love-goes-live-at-abbey-road-studios-2021-720p-cz-titulky-mp4/f9db90a1cb195855) (ID 29476203) | [Sdílej 34728701](https://sdilej.cz/34728701/sam-smith-love-goes-live-at-abbey-road-studios-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:52:13.342792+00:00 |
+| [Sam Smith: Love Goes – Live at Abbey Road Studios (2021) 720p CZ Titulky](https://prehraj.to/sam-smith-love-goes-live-at-abbey-road-studios-2021-720p-cz-titulky-mp4/f9db90a1cb195855) (ID 29476203) | [Sdílej 34728701](https://sdilej.cz/34728701/sam-smith-love-goes-live-at-abbey-road-studios-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:10:02.649776+00:00 |
 | [Samantha Darko (2009) 1080p CZ Titulky](https://prehraj.to/samantha-darko-2009-1080p-cz-titulky-mkv/51acfcf77594b9cc) (ID 30524195) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.627326+00:00 |
 | [Samsara (2011) SD CZ Titulky](https://prehraj.to/samsara-2011-sd-cz-titulky-avi/cae0d93b18fa4f4e) (ID 31392042) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.640953+00:00 |
 | [Samurai Marathon (2019) SD CZ Titulky](https://prehraj.to/samurai-marathon-2019-sd-cz-titulky-mp4/46e18343a6a9b2d8) (ID 30478898) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.626844+00:00 |
