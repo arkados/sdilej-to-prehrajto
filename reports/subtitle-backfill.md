@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:24:57.180139+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:25:10.909426+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2369,7 +2369,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [The Dawn Wall (2017) 720p CZ Titulky](https://prehraj.to/the-dawn-wall-2017-720p-cz-titulky-mkv/8de58cc0281cb6c9) (ID 29181025) | [Sdílej 10898857](https://sdilej.cz/10898857/the.dawn.wall.2017.720p.bluray.x264-cadaver.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:26:19.381390+00:00 |
 | [The Dawnseeker (2018) SD CZ Titulky](https://prehraj.to/the-dawnseeker-2018-sd-cz-titulky-avi/421d7bdc1b9b79a7) (ID 30911664) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.071407+00:00 |
 | [The Death of Superman (2018) SD CZ Titulky](https://prehraj.to/the-death-of-superman-2018-sd-cz-titulky-mkv/0925d62c1003e89e) (ID 30491330) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.067389+00:00 |
-| [The Den (2013) SD CZ Titulky](https://prehraj.to/the-den-2013-sd-cz-titulky-avi/ed587265a2987826) (ID 29642468) | [Sdílej 34453340](https://sdilej.cz/34453340/the-den.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:09:58.908125+00:00 |
+| [The Den (2013) SD CZ Titulky](https://prehraj.to/the-den-2013-sd-cz-titulky-avi/ed587265a2987826) (ID 29642468) | [Sdílej 34453340](https://sdilej.cz/34453340/the-den.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:25:10.909300+00:00 |
 | [The Discovery (2017) 1080p CZ Titulky](https://prehraj.to/the-discovery-2017-1080p-cz-titulky-mkv/dac97060aa7df167) (ID 30309670) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.065149+00:00 |
 | [The Divine Move 2: The Wrathful (2019) 1080p CZ Titulky](https://prehraj.to/the-divine-move-2-the-wrathful-2019-1080p-cz-titulky-mkv/44a9228731c943d9) (ID 31471271) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.076859+00:00 |
 | [The Dreadful (2026) 4K CZ Titulky](https://prehraj.to/the-dreadful-2026-4k-cz-titulky-mkv/b9b8ed7ae1ba673e) (ID 30393249) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.066038+00:00 |
