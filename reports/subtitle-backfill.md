@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:58:33.676640+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:58:50.039743+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -244,7 +244,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [Becoming Warren Buffett (2017) 1080p CZ Titulky](https://prehraj.to/becoming-warren-buffett-2017-1080p-cz-titulky-avi/11404215fbc3706a) (ID 30035020) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.117838+00:00 |
 | [Beezel (2024) 1080p CZ Titulky](https://prehraj.to/beezel-2024-1080p-cz-titulky-mkv/6f84b5dce078457e) (ID 31237700) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.131629+00:00 |
 | [Before I Fall (2017) 1080p CZ Titulky](https://prehraj.to/before-i-fall-2017-1080p-cz-titulky-mkv/94035ae55e63a2f4) (ID 30926381) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.128173+00:00 |
-| [Before the Fire (2020) SD CZ Titulky](https://prehraj.to/before-the-fire-2020-sd-cz-titulky-avi/424c149d6f91b6f7) (ID 29731607) | [Sdílej 27602574](https://sdilej.cz/27602574/before.the.fire.2020.pl.480p.bdrip.xvid.dd2.0-k83.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:41:27.826359+00:00 |
+| [Before the Fire (2020) SD CZ Titulky](https://prehraj.to/before-the-fire-2020-sd-cz-titulky-avi/424c149d6f91b6f7) (ID 29731607) | [Sdílej 27602574](https://sdilej.cz/27602574/before.the.fire.2020.pl.480p.bdrip.xvid.dd2.0-k83.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:58:50.039631+00:00 |
 | [Behind You (2020) 1080p CZ Titulky](https://prehraj.to/behind-you-2020-1080p-cz-titulky-mkv/5507edbc585a1c9d) (ID 31035133) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.130084+00:00 |
 | [Beim Jodeln juckt die Lederhose (1974) SD CZ Titulky](https://prehraj.to/beim-jodeln-juckt-die-lederhose-1974-sd-cz-titulky-mkv/b8bdbf72d1463ce1) (ID 30552705) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.123412+00:00 |
 | [Beirut (2018) SD CZ Titulky](https://prehraj.to/beirut-2018-sd-cz-titulky-avi/13151a44d9ab6960) (ID 30223731) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.119106+00:00 |
