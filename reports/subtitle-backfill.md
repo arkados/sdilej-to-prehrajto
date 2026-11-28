@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:16:37.007260+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:16:44.673029+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1714,7 +1714,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 165. Dů
 | [Out (2017) 720p CZ Titulky](https://prehraj.to/out-2017-720p-cz-titulky-mp4/01314149436509fb) (ID 31364138) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.640015+00:00 |
 | [Out of Darkness (2022) 1080p CZ Titulky](https://prehraj.to/out-of-darkness-2022-1080p-cz-titulky-mkv/c650a7d37c6afe72) (ID 31165119) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.638542+00:00 |
 | [Out of Death (2021) 720p CZ Titulky](https://prehraj.to/out-of-death-2021-720p-cz-titulky-avi/9dbce487d8a4df83) (ID 29089541) | [Sdílej 17416471](https://sdilej.cz/17416471/out-of-death-2021-cz.titl.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:20:57.092695+00:00 |
-| [Out of the Blue (2022) 1080p CZ Titulky](https://prehraj.to/out-of-the-blue-2022-1080p-cz-titulky-mp4/7bf1f342c661dcf8) (ID 29753390) | [Sdílej 34726934](https://sdilej.cz/34726934/out-of-the-blue-2022-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:58:02.032394+00:00 |
+| [Out of the Blue (2022) 1080p CZ Titulky](https://prehraj.to/out-of-the-blue-2022-1080p-cz-titulky-mp4/7bf1f342c661dcf8) (ID 29753390) | [Sdílej 34726934](https://sdilej.cz/34726934/out-of-the-blue-2022-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:16:44.672911+00:00 |
 | [Outback (2019) SD CZ Titulky](https://prehraj.to/outback-2019-sd-cz-titulky-mkv/9ad1c366c7605f1f) (ID 29914704) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.618540+00:00 |
 | [Outlaws (2017) 1080p CZ Titulky](https://prehraj.to/outlaws-2017-1080p-cz-titulky-mp4/54193e48acf32873) (ID 30737080) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.630519+00:00 |
 | [Outpost 37 (2014) 720p CZ Titulky](https://prehraj.to/outpost-37-2014-720p-cz-titulky-avi/c0e9331e11006591) (ID 30407390) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.625573+00:00 |
