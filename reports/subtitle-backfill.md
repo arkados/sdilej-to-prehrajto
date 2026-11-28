@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:18:55.856901+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:19:03.634187+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2830,7 +2830,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 165. Dů
 | [Ztracená duše (1977) SD CZ Titulky](https://prehraj.to/ztracena-duse-1977-sd-cz-titulky-avi/c591ab6bb6f3bca0) (ID 30066605) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.621637+00:00 |
 | [Ztracené duše (2019) 720p CZ Titulky](https://prehraj.to/ztracene-duse-2019-720p-cz-titulky-mp4/59c7130b99408fec) (ID 29295830) | [Sdílej 34638611](https://sdilej.cz/34638611/ztracene-duse-2019-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T20:08:39.263201+00:00 |
 | [Ztracený domov (2004) SD CZ Titulky](https://prehraj.to/ztraceny-domov-2004-sd-cz-titulky-avi/8b0f3d5a8dec103d) (ID 31222974) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.639174+00:00 |
-| [Zvedá se vítr (2006) SD CZ Titulky](https://prehraj.to/zveda-se-vitr-2006-sd-cz-titulky-mp4/79a3d48ac2f7e606) (ID 29796253) | [Sdílej 32713304](https://sdilej.cz/32713304/zveda-se-vitr-2006-cz-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T23:00:06.264540+00:00 |
+| [Zvedá se vítr (2006) SD CZ Titulky](https://prehraj.to/zveda-se-vitr-2006-sd-cz-titulky-mp4/79a3d48ac2f7e606) (ID 29796253) | [Sdílej 32713304](https://sdilej.cz/32713304/zveda-se-vitr-2006-cz-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:19:03.634077+00:00 |
 | [Zvedá se vítr (2013) 1080p CZ Titulky](https://prehraj.to/zveda-se-vitr-2013-1080p-cz-titulky-mkv/bb212d059b1429cf) (ID 30942340) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.635251+00:00 |
 | [Zvrhlost (2019) 1080p CZ Titulky](https://prehraj.to/zvrhlost-2019-1080p-cz-titulky-mkv/09ff45c8c45e2169) (ID 30688287) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.629988+00:00 |
 | [Záchrana (2021) 720p CZ Titulky](https://prehraj.to/zachrana-2021-720p-cz-titulky-mp4/dcd8073fca102f6f) (ID 30904031) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.633488+00:00 |
