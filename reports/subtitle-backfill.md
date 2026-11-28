@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:57:37.793803+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:57:46.510510+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1286,7 +1286,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [Late Phases (2014) SD CZ Titulky](https://prehraj.to/late-phases-2014-sd-cz-titulky-avi/afb7d6cb6496b349) (ID 30611359) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.124234+00:00 |
 | [Lawn Dogs (1997) SD CZ Titulky](https://prehraj.to/lawn-dogs-1997-sd-cz-titulky-mp4/1eff6ba83026b251) (ID 29489351) | [Sdílej 34784474](https://sdilej.cz/34784474/lawn-dogs-1997-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T03:06:01.870287+00:00 |
 | [Lazareth (2024) 1080p CZ Titulky](https://prehraj.to/lazareth-2024-1080p-cz-titulky-mkv/e966860eeb115cee) (ID 30457688) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.122537+00:00 |
-| [Lazer Team (2016) SD CZ Titulky](https://prehraj.to/lazer-team-2016-sd-cz-titulky-mp4/9eaf7f52a73ad220) (ID 29724204) | [Sdílej 34775189](https://sdilej.cz/34775189/lazer-team-2016-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:40:33.427967+00:00 |
+| [Lazer Team (2016) SD CZ Titulky](https://prehraj.to/lazer-team-2016-sd-cz-titulky-mp4/9eaf7f52a73ad220) (ID 29724204) | [Sdílej 34775189](https://sdilej.cz/34775189/lazer-team-2016-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:57:46.510394+00:00 |
 | [Le Milieu de l'horizon (2020) 1080p CZ Titulky](https://prehraj.to/le-milieu-de-l-horizon-2020-1080p-cz-titulky-mp4/8e359146848d24e3) (ID 31403822) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.132877+00:00 |
 | [Le Petit Poucet (1972) SD CZ Titulky](https://prehraj.to/le-petit-poucet-1972-sd-cz-titulky-mp4/759257904a1288b2) (ID 30096693) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.118217+00:00 |
 | [Le Visiteur du futur (2022) 1080p CZ Titulky](https://prehraj.to/le-visiteur-du-futur-2022-1080p-cz-titulky-mkv/d4ee748d9a099e73) (ID 30298757) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.120016+00:00 |
