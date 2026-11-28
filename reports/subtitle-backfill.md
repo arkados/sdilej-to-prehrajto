@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:23:46.948712+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:23:56.934470+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1412,7 +1412,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 165. Dů
 | [Mary J. Blige's My Life (2021) 1080p CZ Titulky](https://prehraj.to/mary-j-blige-s-my-life-2021-1080p-cz-titulky-mp4/f90829d957448bfc) (ID 31398104) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.641111+00:00 |
 | [Masaryk (2016) SD CZ Titulky](https://prehraj.to/masaryk-2016-sd-cz-titulky-avi/df63a430e5e3839f) (ID 29717479) | [Sdílej 23085369](https://sdilej.cz/23085369/masaryk-2016-cz.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:52:38.238466+00:00 |
 | [Masquerade (2021) 1080p CZ Titulky](https://prehraj.to/masquerade-2021-1080p-cz-titulky-avi/b0f50eb5832f2359) (ID 29916775) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.618732+00:00 |
-| [Mass (2021) 1080p CZ Titulky](https://prehraj.to/mass-2021-1080p-cz-titulky-mp4/0ad233c411a240fa) (ID 29895547) | [Sdílej 19343713](https://sdilej.cz/19343713/mass.2021.1080p.webrip.x264-rarbg.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T23:04:50.466432+00:00 |
+| [Mass (2021) 1080p CZ Titulky](https://prehraj.to/mass-2021-1080p-cz-titulky-mp4/0ad233c411a240fa) (ID 29895547) | [Sdílej 19343713](https://sdilej.cz/19343713/mass.2021.1080p.webrip.x264-rarbg.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:23:56.934319+00:00 |
 | [Matriarcha (2022) 1080p CZ Titulky](https://prehraj.to/matriarcha-2022-1080p-cz-titulky-avi/ca654e376c0ba4e1) (ID 30384064) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.625092+00:00 |
 | [Matthias a Maxime (2019) 1080p CZ Titulky](https://prehraj.to/matthias-a-maxime-2019-1080p-cz-titulky-mkv/2797d9d8ac8ecb6a) (ID 29687687) | [Sdílej 13605860](https://sdilej.cz/13605860/matthias.et.maxime.2019.pl.1080p.web-dl.x264-kit.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:42:55.894418+00:00 |
 | [Mauglí - příběh džungle (2018) 1080p CZ Titulky](https://prehraj.to/maugli-pribeh-dzungle-2018-1080p-cz-titulky-avi/085b49d2501404b5) (ID 31040236) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T21:08:49.637370+00:00 |
