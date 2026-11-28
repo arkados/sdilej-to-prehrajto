@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:26:21.704363+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:26:30.290010+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -984,7 +984,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [Horalka (1960) SD CZ Titulky](https://prehraj.to/horalka-1960-sd-cz-titulky-mp4/c59d241b2441a3f5) (ID 29509328) | [Sdílej 34756075](https://sdilej.cz/34756075/horalka-1960-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T03:08:29.585291+00:00 |
 | [Horizont poznání (2020) 1080p CZ Titulky](https://prehraj.to/horizont-poznani-2020-1080p-cz-titulky-mp4/b445f944067e66c3) (ID 29650591) | [Sdílej 34733154](https://sdilej.cz/34733154/horizont-poznani-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:14:54.690590+00:00 |
 | [Horké pronásledování (1987) 1080p CZ Titulky](https://prehraj.to/horke-pronasledovani-1987-1080p-cz-titulky-mkv/4cccd4b964e4e7ac) (ID 31235972) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.075279+00:00 |
-| [Horror in the High Desert 2: Minerva (2023) 1080p CZ Titulky](https://prehraj.to/horror-in-the-high-desert-2-minerva-2023-1080p-cz-titulky-mp4/e4738cdeae1465ef) (ID 29647142) | [Sdílej 34725654](https://sdilej.cz/34725654/horror-in-the-high-desert-2-minerva-2023-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:11:23.139853+00:00 |
+| [Horror in the High Desert 2: Minerva (2023) 1080p CZ Titulky](https://prehraj.to/horror-in-the-high-desert-2-minerva-2023-1080p-cz-titulky-mp4/e4738cdeae1465ef) (ID 29647142) | [Sdílej 34725654](https://sdilej.cz/34725654/horror-in-the-high-desert-2-minerva-2023-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:26:30.289907+00:00 |
 | [Horror in the High Desert 3: Firewatch (2024) 1080p CZ Titulky](https://prehraj.to/horror-in-the-high-desert-3-firewatch-2024-1080p-cz-titulky-mkv/448e22062d60f216) (ID 30731863) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.069319+00:00 |
 | [Horror in the High Desert 4: Majesty (2025) 1080p CZ Titulky](https://prehraj.to/horror-in-the-high-desert-4-majesty-2025-1080p-cz-titulky-mkv/15931c2c793be4ad) (ID 30257124) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.064610+00:00 |
 | [Horí (1982) 1080p CZ Titulky](https://prehraj.to/hori-1982-1080p-cz-titulky-mp4/a43e7eb1990b03d7) (ID 31372594) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.075912+00:00 |
