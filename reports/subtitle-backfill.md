@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:44:31.620589+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:44:40.277577+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2886,7 +2886,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [Šepoty a výkřiky (1972) 1080p CZ Titulky](https://prehraj.to/sepoty-a-vykriky-1972-1080p-cz-titulky-mkv/f17a3593c1f7a33c) (ID 31202208) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.131288+00:00 |
 | [Šingeki no kjodžin (2015) 1080p CZ Titulky](https://prehraj.to/singeki-no-kjodzin-2015-1080p-cz-titulky-avi/4cd38c26c0cded08) (ID 29734090) | [Sdílej 8458716](https://sdilej.cz/8458716/shingeki-no-kyojin-attack-on-titan.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:44:54.517767+00:00 |
 | [Šišanje (2010) 720p CZ Titulky](https://prehraj.to/sisanje-2010-720p-cz-titulky-mkv/53b0812152564bfe) (ID 30581535) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.123865+00:00 |
-| [Šlápni na to! (2020) 1080p CZ Titulky](https://prehraj.to/slapni-na-to-2020-1080p-cz-titulky-mp4/594cd284d5c37161) (ID 29695375) | [Sdílej 34731712](https://sdilej.cz/34731712/slapni-na-to-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:29:08.284728+00:00 |
+| [Šlápni na to! (2020) 1080p CZ Titulky](https://prehraj.to/slapni-na-to-2020-1080p-cz-titulky-mp4/594cd284d5c37161) (ID 29695375) | [Sdílej 34731712](https://sdilej.cz/34731712/slapni-na-to-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:44:40.277466+00:00 |
 | [Šok (2021) 4K CZ Titulky](https://prehraj.to/sok-2021-4k-cz-titulky-mkv/02de61ac85c32a4d) (ID 29936681) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.117068+00:00 |
 | [Špičák (2009) 1080p CZ Titulky](https://prehraj.to/spicak-2009-1080p-cz-titulky-mkv/2cb3c15432e6c848) (ID 29178166) | [Sdílej 33034247](https://sdilej.cz/33034247/dogtooth-2009-1080p-bluray-x265-afm72-.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:25:34.813568+00:00 |
 | [Šrám (2014) SD CZ Titulky](https://prehraj.to/sram-2014-sd-cz-titulky-mp4/f45f77e32f6688e9) (ID 31415656) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.132919+00:00 |
