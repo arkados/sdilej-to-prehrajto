@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:22:50.270891+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:23:12.031542+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2560,7 +2560,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [Tumbbad (2018) SD CZ Titulky](https://prehraj.to/tumbbad-2018-sd-cz-titulky-avi/09bc833282087298) (ID 31496584) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.076892+00:00 |
 | [Turist (2021) 1080p CZ Titulky](https://prehraj.to/turist-2021-1080p-cz-titulky-mp4/127bc69bed16c563) (ID 30716859) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.069215+00:00 |
 | [Turno nocturno (2024) 1080p CZ Titulky](https://prehraj.to/turno-nocturno-2024-1080p-cz-titulky-mkv/12e3758790ed5dd4) (ID 31211794) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.075018+00:00 |
-| [Tušení (2020) SD CZ Titulky](https://prehraj.to/tuseni-2020-sd-cz-titulky-avi/3134ed9adf8ea04a) (ID 29638596) | [Sdílej 13829355](https://sdilej.cz/13829355/tuseni-2020-cz-titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:08:12.737527+00:00 |
+| [Tušení (2020) SD CZ Titulky](https://prehraj.to/tuseni-2020-sd-cz-titulky-avi/3134ed9adf8ea04a) (ID 29638596) | [Sdílej 13829355](https://sdilej.cz/13829355/tuseni-2020-cz-titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:23:12.031438+00:00 |
 | [Two Of Us (2020) SD CZ Titulky](https://prehraj.to/two-of-us-2020-sd-cz-titulky-mkv/62483b40eab53616) (ID 30952427) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.072629+00:00 |
 | [Tygr a drak: Meč osudu (2016) 1080p CZ Titulky](https://prehraj.to/tygr-a-drak-mec-osudu-2016-1080p-cz-titulky-mkv/4e2800cb1ff8a0b5) (ID 30929583) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.072011+00:00 |
 | [Tygr lidožrout (2007) SD CZ Titulky](https://prehraj.to/tygr-lidozrout-2007-sd-cz-titulky-avi/3744b085a3f3ed2e) (ID 29664192) | [Sdílej 23245687](https://sdilej.cz/23245687/maneater.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:20:36.190757+00:00 |
