@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:05:52.129176+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:06:03.308040+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -257,7 +257,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [Bestie (1988) 720p CZ Titulky](https://prehraj.to/bestie-1988-720p-cz-titulky-mkv/f7c24a6066754acf) (ID 30878896) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.127014+00:00 |
 | [Bethany (2017) SD CZ Titulky](https://prehraj.to/bethany-2017-sd-cz-titulky-avi/dc0f7c3661d7a4d5) (ID 29928082) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.116667+00:00 |
 | [Betonová past (2019) 1080p CZ Titulky](https://prehraj.to/betonova-past-2019-1080p-cz-titulky-mkv/23c84cd876df10a3) (ID 29089422) | [Sdílej 13193514](https://sdilej.cz/13193514/trauma-center-2019-cz-titulky-novinka.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:14:37.956207+00:00 |
-| [Betonový kovboj (2020) 1080p CZ Titulky](https://prehraj.to/betonovy-kovboj-2020-1080p-cz-titulky-mp4/f577b5f901334c34) (ID 29567536) | [Sdílej 34733416](https://sdilej.cz/34733416/betonovy-kovboj-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:47:22.836431+00:00 |
+| [Betonový kovboj (2020) 1080p CZ Titulky](https://prehraj.to/betonovy-kovboj-2020-1080p-cz-titulky-mp4/f577b5f901334c34) (ID 29567536) | [Sdílej 34733416](https://sdilej.cz/34733416/betonovy-kovboj-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:06:03.307930+00:00 |
 | [Betonrauš (2020) 1080p CZ Titulky](https://prehraj.to/betonraus-2020-1080p-cz-titulky-mkv/47a04ec254b17672) (ID 30313587) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.120200+00:00 |
 | [Better Days (2019) 1080p CZ Titulky](https://prehraj.to/better-days-2019-1080p-cz-titulky-mkv/f7c99bb9bde30cb1) (ID 31465800) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.133069+00:00 |
 | [Between Us (2023) 1080p CZ Titulky](https://prehraj.to/between-us-2023-1080p-cz-titulky-mkv/aa7aa3d52007fa3b) (ID 31202126) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.131277+00:00 |
