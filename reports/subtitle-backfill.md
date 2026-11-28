@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T21:05:22.395045+00:00
+Poslední aktualizace (UTC): 2026-11-28T21:05:31.475832+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2355,7 +2355,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [The Clovehitch Killer (2018) SD CZ Titulky](https://prehraj.to/the-clovehitch-killer-2018-sd-cz-titulky-avi/7f908ff2189264d1) (ID 29372397) | [Sdílej 11007687](https://sdilej.cz/11007687/the-clovehitch-killer-2018-cz-titl.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T20:24:14.781585+00:00 |
 | [The Cloverfield Paradox (2018) 1080p CZ Titulky](https://prehraj.to/the-cloverfield-paradox-2018-1080p-cz-titulky-mkv/5079d9a2d05b6d6d) (ID 29931322) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.116782+00:00 |
 | [The Collection (2012) 1080p CZ Titulky](https://prehraj.to/the-collection-2012-1080p-cz-titulky-mkv/65355e6c8de273a4) (ID 31253005) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.131770+00:00 |
-| [The Collective (2023) 1080p CZ Titulky](https://prehraj.to/the-collective-2023-1080p-cz-titulky-mp4/ae8b59bb61190f7f) (ID 29736148) | [Sdílej 34725353](https://sdilej.cz/34725353/the-collective-2023-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:46:55.631185+00:00 |
+| [The Collective (2023) 1080p CZ Titulky](https://prehraj.to/the-collective-2023-1080p-cz-titulky-mp4/ae8b59bb61190f7f) (ID 29736148) | [Sdílej 34725353](https://sdilej.cz/34725353/the-collective-2023-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:05:31.475698+00:00 |
 | [The Collector (2009) 1080p CZ Titulky](https://prehraj.to/the-collector-2009-1080p-cz-titulky-mkv/dd2dc029ba133009) (ID 31376294) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.132451+00:00 |
 | [The Coven (2022) 1080p CZ Titulky](https://prehraj.to/the-coven-2022-1080p-cz-titulky-mp4/72c6e94e2ba75cc1) (ID 30400902) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.121511+00:00 |
 | [The Crucifixion (2017) 720p CZ Titulky](https://prehraj.to/the-crucifixion-2017-720p-cz-titulky-avi/b3109d415409b807) (ID 30747109) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.125557+00:00 |
