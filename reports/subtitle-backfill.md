@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:28:59.584216+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:29:08.266050+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2360,7 +2360,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [The Collector (2009) 1080p CZ Titulky](https://prehraj.to/the-collector-2009-1080p-cz-titulky-mkv/dd2dc029ba133009) (ID 31376294) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.076118+00:00 |
 | [The Coven (2022) 1080p CZ Titulky](https://prehraj.to/the-coven-2022-1080p-cz-titulky-mp4/72c6e94e2ba75cc1) (ID 30400902) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.066194+00:00 |
 | [The Crucifixion (2017) 720p CZ Titulky](https://prehraj.to/the-crucifixion-2017-720p-cz-titulky-avi/b3109d415409b807) (ID 30747109) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.069539+00:00 |
-| [The Cure (2020) 720p CZ Titulky](https://prehraj.to/the-cure-2020-720p-cz-titulky-mp4/1acf95ccc927b216) (ID 29649258) | [Sdílej 34732000](https://sdilej.cz/34732000/the-cure-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:13:56.849360+00:00 |
+| [The Cure (2020) 720p CZ Titulky](https://prehraj.to/the-cure-2020-720p-cz-titulky-mp4/1acf95ccc927b216) (ID 29649258) | [Sdílej 34732000](https://sdilej.cz/34732000/the-cure-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:29:08.265935+00:00 |
 | [The Curse of Audrey Earnshaw (2020) 1080p CZ Titulky.mkv](https://prehraj.to/the-curse-of-audrey-earnshaw-2020-1080p-cz-titulky-mkv/65ee279ab1a34b56) (ID 29657104) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.059609+00:00 |
 | [The DUFF (2015) SD CZ Titulky](https://prehraj.to/the-duff-2015-sd-cz-titulky-mkv/a3a2524e261b5722) (ID 30287165) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.064904+00:00 |
 | [The Dark (2018) 4K CZ Titulky](https://prehraj.to/the-dark-2018-4k-cz-titulky-mkv/4ec95b593d9c0936) (ID 29924355) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.061889+00:00 |
