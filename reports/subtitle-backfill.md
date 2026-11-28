@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:23:50.501837+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:23:59.260330+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1096,7 +1096,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 405. Dů
 | [Jab Harry Met Sejal (2017) SD CZ Titulky](https://prehraj.to/jab-harry-met-sejal-2017-sd-cz-titulky-mp4/8c446385bccc296c) (ID 31087592) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.074389+00:00 |
 | [Jabka (2020) 720p CZ Titulky](https://prehraj.to/jabka-2020-720p-cz-titulky-mkv/33a42a4c962fe70b) (ID 31375891) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.076096+00:00 |
 | [Jack a Jill (2011) 1080p CZ Titulky](https://prehraj.to/jack-a-jill-2011-1080p-cz-titulky-mkv/ee4345dd64249d2b) (ID 29090134) | [Sdílej 20584395](https://sdilej.cz/20584395/jack-and-jill-2011-jack-a-jill-brip-cz-eng-titulky.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:14:33.789843+00:00 |
-| [Jack in Time for Christmas (2024) 1080p CZ Titulky](https://prehraj.to/jack-in-time-for-christmas-2024-1080p-cz-titulky-mp4/12d77989edb428cb) (ID 29639441) | [Sdílej 34771771](https://sdilej.cz/34771771/jack-in-time-for-christmas-2024-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:08:48.545623+00:00 |
+| [Jack in Time for Christmas (2024) 1080p CZ Titulky](https://prehraj.to/jack-in-time-for-christmas-2024-1080p-cz-titulky-mp4/12d77989edb428cb) (ID 29639441) | [Sdílej 34771771](https://sdilej.cz/34771771/jack-in-time-for-christmas-2024-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:23:59.260203+00:00 |
 | [Jackass 3.5 (2011) SD CZ Titulky](https://prehraj.to/jackass-3-5-2011-sd-cz-titulky-avi/84250fec238b032c) (ID 30823564) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.070197+00:00 |
 | [Jackdaw (2023) 4K CZ Titulky](https://prehraj.to/jackdaw-2023-4k-cz-titulky-mkv/9458759efe3db7e3) (ID 30485715) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.067306+00:00 |
 | [Jagga Jasoos (2017) SD CZ Titulky](https://prehraj.to/jagga-jasoos-2017-sd-cz-titulky-mp4/f1ab7ddc1615a2da) (ID 30932423) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:16:21.072107+00:00 |
