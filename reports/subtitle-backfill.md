@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-11-28T20:46:50.341203+00:00
+Poslední aktualizace (UTC): 2026-11-28T20:47:03.780146+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -972,7 +972,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 285. Dů
 | [Hold the Dark (2018) 4K CZ Titulky](https://prehraj.to/hold-the-dark-2018-4k-cz-titulky-mkv/18dad8b5e46b2fa0) (ID 30364250) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.120751+00:00 |
 | [Holka od koní (2020) 1080p CZ Titulky](https://prehraj.to/holka-od-koni-2020-1080p-cz-titulky-mp4/22b1f3a93a7f419c) (ID 29911915) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.115690+00:00 |
 | [Holka ve žluté mikině (2020) 1080p CZ Titulky](https://prehraj.to/holka-ve-zlute-mikine-2020-1080p-cz-titulky-mp4/44b4bf0f223a454e) (ID 30270043) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.119557+00:00 |
-| [Hollywoodské rajdy s motorovými pilami (1988) 1080p CZ Titulky](https://prehraj.to/hollywoodske-rajdy-s-motorovymi-pilami-1988-1080p-cz-titulky-mp4/58b415d109fc643f) (ID 29706678) | [Sdílej 32513560](https://sdilej.cz/32513560/hollywood-chainsaw-hookers-1988-legendado-1080p.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-20T22:31:20.774658+00:00 |
+| [Hollywoodské rajdy s motorovými pilami (1988) 1080p CZ Titulky](https://prehraj.to/hollywoodske-rajdy-s-motorovymi-pilami-1988-1080p-cz-titulky-mp4/58b415d109fc643f) (ID 29706678) | [Sdílej 32513560](https://sdilej.cz/32513560/hollywood-chainsaw-hookers-1988-legendado-1080p.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:47:03.780015+00:00 |
 | [Hologram pro krále (2016) 1080p CZ Titulky](https://prehraj.to/hologram-pro-krale-2016-1080p-cz-titulky-mkv/03c9891658774b80) (ID 30347884) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.120542+00:00 |
 | [Holub seděl na větvi a rozmýšlel o životě (2014) 720p CZ Titulky](https://prehraj.to/holub-sedel-na-vetvi-a-rozmyslel-o-zivote-2014-720p-cz-titulky-mkv/b0690ec4f2b50fc6) (ID 31373103) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.132346+00:00 |
 | [Holubice (1960) 1080p CZ Titulky](https://prehraj.to/holubice-1960-1080p-cz-titulky-mkv/cf777fcb281c04ca) (ID 29459191) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-11-28T20:40:16.113397+00:00 |
