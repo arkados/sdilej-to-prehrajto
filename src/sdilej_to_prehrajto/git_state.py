@@ -1,11 +1,14 @@
 from __future__ import annotations
 
+import os
 import subprocess
+import tempfile
 import re
 import random
 import time
 import threading
 from pathlib import Path
+from typing import Callable
 
 
 class GitStateError(RuntimeError):
@@ -119,6 +122,74 @@ class GitStatePersister:
                     + self._failure_detail(shown)
                 )
             return shown.stdout
+
+    def publish_preparation_delta(
+        self,
+        path: Path,
+        event: str,
+        merge: Callable[[str], str],
+        *,
+        lane: str,
+    ) -> None:
+        """Publish one producer delta without checking out or rebasing files."""
+        relative = path.resolve().relative_to(self.repo_root).as_posix()
+        local_ref = f"refs/source-preparation/{lane}"
+        with tempfile.TemporaryDirectory(prefix="source-checkpoint-") as workspace:
+            index = str(Path(workspace) / "index")
+            for attempt in range(5):
+                try:
+                    self._publish_preparation_snapshot(relative, event, merge, local_ref, index)
+                    return
+                except GitStateError:
+                    if attempt == 4:
+                        raise
+                    time.sleep(min(2 ** attempt, 4))
+
+    def _publish_preparation_snapshot(
+        self,
+        path: str,
+        event: str,
+        merge: Callable[[str], str],
+        local_ref: str,
+        index: str,
+    ) -> None:
+        env = {**os.environ, "GIT_INDEX_FILE": index}
+
+        def run(*args: str, payload: str | None = None) -> str:
+            try:
+                result = subprocess.run(
+                    ["git", *args], cwd=self.repo_root, env=env, text=True,
+                    input=payload, capture_output=True, timeout=15, check=False,
+                )
+            except subprocess.TimeoutExpired:
+                raise GitStateError(f"git {args[0]} timed out while publishing preparation") from None
+            if result.returncode:
+                raise GitStateError(f"git {args[0]} failed while publishing preparation")
+            return result.stdout
+
+        run(
+            "fetch", "--no-write-fetch-head", "--refmap=", "origin",
+            f"+refs/heads/main:{local_ref}",
+        )
+        base = run("rev-parse", local_ref).strip()
+        # These files are part of the production migration baseline. Refuse a
+        # missing base file instead of publishing a partial replacement.
+        previous = run("show", f"{base}:{path}")
+        updated = merge(previous)
+        if updated == previous:
+            return
+        if len(updated.encode("utf-8")) > self.MAX_TRACKED_FILE_BYTES:
+            raise GitStateError("Preparation checkpoint exceeds the Git file size limit")
+        run("read-tree", base)
+        blob = run("hash-object", "-w", "--stdin", payload=updated).strip()
+        run("update-index", "--add", "--cacheinfo", f"100644,{blob},{path}")
+        tree = run("write-tree").strip()
+        checkpoint = run(
+            "commit-tree", tree, "-p", base, "-m", f"chore(sync): persist {event} checkpoint",
+        ).strip()
+        # A concurrent push makes this non-fast-forward. Retry the delta on
+        # the new remote tree rather than choosing one writer's whole file.
+        run("push", "origin", f"{checkpoint}:refs/heads/main")
 
     def _persist(self, state_path: Path, event: str) -> None:
         paths = [state_path, *self.extra_paths]

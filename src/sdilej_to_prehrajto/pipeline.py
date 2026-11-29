@@ -279,6 +279,13 @@ class SyncPipeline:
             if max_scan is not None and inspected >= max_scan:
                 break
             inspected += 1
+            started = time.monotonic()
+
+            def finished(outcome: str) -> None:
+                lane = "deep" if deep_scan_only else "fast"
+                print(f"source_attempt_finished lane={lane} cr_film_id={film.cr_film_id} "
+                      f"outcome={outcome} seconds={time.monotonic() - started:.3f}", flush=True)
+
             if deep_scan_only:
                 print(
                     f"deep_scan_started cr_film_id={film.cr_film_id}",
@@ -295,10 +302,12 @@ class SyncPipeline:
             except PremiumRequiredError:
                 # Missing fast-download entitlement affects every source.
                 # Fail the workflow visibly instead of scanning the backlog.
+                finished("premium_required")
                 raise
             except DiscoveryBackoffActive:
                 # The shared pause says nothing about this film. Leave it
                 # untouched so the next pass can try it after the cooldown.
+                finished("site_backoff")
                 break
             except DeepScanRequired as error:
                 self.state.record_attempt(
@@ -310,6 +319,7 @@ class SyncPipeline:
                         "reason": str(error),
                     },
                 )
+                finished("deep_handoff_queued")
                 continue
             except SdilejError as error:
                 # A long-running preparation job must not lose hours of useful
@@ -337,6 +347,7 @@ class SyncPipeline:
                         f"reason={type(error).__name__}",
                         flush=True,
                     )
+                finished("discovery_failed")
                 continue
             ranked = rank_candidates(discovered)
             if not ranked:
@@ -352,6 +363,7 @@ class SyncPipeline:
                         "reason": "No identity-, language-, and quality-verified source",
                     },
                 )
+                finished("no_acceptable_source")
                 continue
             selected = ranked[0]
             row = {
@@ -363,6 +375,7 @@ class SyncPipeline:
             }
             self._record_verified_source(film, selected, row["display_name"])
             self.state.persist_external("source")
+            finished("verified")
             prepared.append(row)
             if len(prepared) >= limit:
                 break
