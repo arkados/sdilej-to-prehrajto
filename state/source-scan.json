@@ -521637,15 +521637,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-24T13:32:46.449806+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -521659,6 +521650,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-11-29T20:42:00.602556+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='The Deep Blue Sea 2011 online | Sdilej.cz'; bytes=191665; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-11-29T21:58:31.271351+00:00"
         }
       ]
     },
@@ -716708,15 +716706,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-22T05:09:49.872448+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-24T14:27:22.963026+00:00"
         },
         {
@@ -716728,6 +716717,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-27T03:35:33.830381+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-11-29T21:58:33.262325+00:00"
         }
       ]
     },
@@ -736619,5 +736615,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T21:48:26.051779+00:00"
+  "updated_at": "2026-11-29T21:58:33.262325+00:00"
 }
