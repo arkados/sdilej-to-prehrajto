@@ -35782,13 +35782,6 @@
     "35460": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No searchable title after source URL normalization",
-          "attempted_at": "2026-11-25T02:26:13.380891+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_matching_listing",
@@ -35807,6 +35800,13 @@
           "selection_policy": "compact-quality-v13:titles-v1:fea1678d51780f69",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:55:20.153204+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:fea1678d51780f69",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T18:10:08.941065+00:00"
         }
       ]
     },
@@ -70910,13 +70910,6 @@
     "35594": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No searchable title after source URL normalization",
-          "attempted_at": "2026-11-25T02:24:00.577828+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_matching_listing",
@@ -70935,6 +70928,13 @@
           "selection_policy": "compact-quality-v13:titles-v1:e7ad62e6dd5f9b5f",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:55:09.754214+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:e7ad62e6dd5f9b5f",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T18:10:07.211352+00:00"
         }
       ]
     },
@@ -736969,5 +736969,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T18:10:05.263163+00:00"
+  "updated_at": "2026-11-29T18:10:08.941065+00:00"
 }
