@@ -500823,16 +500823,6 @@
     "35603": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T01:45:51.023900+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -500845,6 +500835,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Pepi Luci Bom Y Otras Chicas Del Monton 1980 online | Sdilej.cz'; bytes=192127; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T19:16:17.907113+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Pepi Luci Bom Y Otras Chicas Del Monton 1980 online | Sdilej.cz'; bytes=192127; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-11-29T20:11:23.595979+00:00"
         }
       ]
     },
@@ -736860,5 +736857,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T20:06:22.669385+00:00"
+  "updated_at": "2026-11-29T20:11:23.595979+00:00"
 }
