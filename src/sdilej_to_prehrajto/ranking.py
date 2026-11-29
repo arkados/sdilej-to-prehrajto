@@ -12,6 +12,7 @@ from .models import Candidate, Film, LanguageTier, MatchTier
 CZECH_CODES = {"cs", "cz", "ces", "cze", "czech"}
 SLOVAK_CODES = {"sk", "slk", "slo", "slovak"}
 SELECTION_POLICY = "compact-quality-v13"
+SOURCE_SCAN_POLICY = f"{SELECTION_POLICY}:catalog-v1"
 EFFICIENT_CODECS = {"av1", "h265", "hevc", "x265"}
 INEFFICIENT_CODECS = {"h264", "vc1"}
 
@@ -19,7 +20,7 @@ INEFFICIENT_CODECS = {"h264", "vc1"}
 def discovery_policy(film: Film) -> str:
     # Revisit films affected by catalog aliases or documented edition lengths.
     # The selection policy on already verified sources remains independent.
-    policy = SELECTION_POLICY
+    policy = SOURCE_SCAN_POLICY
     if any(t not in (film.title, film.original_title) or YEAR_RE.search(t) for t in film.titles):
         digest = hashlib.sha256(json.dumps(film.titles, ensure_ascii=False).encode()).hexdigest()
         policy += f":titles-v1:{digest[:16]}"

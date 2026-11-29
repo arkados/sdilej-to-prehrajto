@@ -548,11 +548,16 @@ class SdilejProvider:
 
     def _select_catalog_source(self, film: Film, matches: list[Candidate]) -> list[Candidate]:
         if len(matches) > 1:
-            width, height = matches[0].width, matches[0].height
-            if not width or not height or any(
-                (item.width, item.height) != (width, height) for item in matches[1:]
-            ):
+            if any(not candidate.resolution_pixels for candidate in matches):
                 return []
+            matches = sorted(
+                matches,
+                key=lambda candidate: (
+                    resolution_rank(candidate.width, candidate.height),
+                    candidate.resolution_pixels,
+                ),
+                reverse=True,
+            )
 
         for candidate in matches:
             try:
@@ -570,7 +575,7 @@ class SdilejProvider:
             detail.match_evidence = match.evidence
             detail.catalog_selected = True
             return [detail]
-        raise SdilejError("No matching catalog source has a usable download link")
+        return []
 
     def discover(self, film: Film, *, previous_source: Candidate | None = None) -> list[Candidate]:
         deadline = time.monotonic() + self.discovery_timeout_seconds
@@ -692,6 +697,10 @@ class SdilejProvider:
                 search_failure = error
                 continue
             matches = [candidate for candidate in results if consider(candidate)]
+            if self.fast_lane and self.catalog_selection:
+                if len(matches) == 1:
+                    return self._select_catalog_source(film, matches)
+                raise DeepScanRequired("Catalog search needs source selection or another title")
             if self.catalog_selection and matches and not found_catalog_matches:
                 found_catalog_matches = True
                 selected = self._select_catalog_source(film, matches)

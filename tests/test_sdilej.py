@@ -551,9 +551,8 @@ def test_deep_lane_passes_deadline_to_whisper_and_consensus(monkeypatch):
 
 
 @pytest.mark.parametrize("source_count", [1, 2])
-@pytest.mark.parametrize("fast_lane", [False, True])
 def test_catalog_selection_queues_single_or_equal_resolution_sources(
-    tmp_path, monkeypatch, source_count, fast_lane,
+    tmp_path, monkeypatch, source_count,
 ):
     class CatalogSession(FakeSession):
         def get(self, url, **_kwargs):
@@ -564,7 +563,7 @@ def test_catalog_selection_queues_single_or_equal_resolution_sources(
             )
 
     session = CatalogSession()
-    provider = SdilejProvider(session, None, fast_lane=fast_lane, catalog_selection=True,
+    provider = SdilejProvider(session, None, fast_lane=source_count == 1, catalog_selection=True,
                               request_gap_seconds=0)
     film = Film(1, "film", "Film", "Another Title", 2000, 100, "en")
     candidates = [
@@ -594,6 +593,12 @@ def test_catalog_selection_queues_single_or_equal_resolution_sources(
         selected_sources=SelectedSourceStore(manifest_path),
         subtitle_queue=SubtitleQueue(tmp_path / "subtitles.jsonl"),
     )
+    pipeline.state.record_attempt(1, {
+        "status": "no_acceptable_source",
+        "selection_policy": SELECTION_POLICY,
+        "discovery_complete": True,
+        "empty_reason": "media_rejected",
+    })
 
     assert len(pipeline.prepare_sources([film], 1)) == 1
     assert queries == ["Film"]
@@ -606,16 +611,35 @@ def test_catalog_selection_queues_single_or_equal_resolution_sources(
     assert row["needs_czech_subtitles"] is False
 
 
-def test_catalog_selection_keeps_comparison_for_different_resolutions():
-    detector = FakeDetector()
-    provider = SdilejProvider(FakeSession(), detector, catalog_selection=True,
-                              request_gap_seconds=0, media_probe=lambda _url: {})
+@pytest.mark.parametrize("empty", [True, False])
+def test_fast_catalog_worker_performs_one_search_before_handoff(monkeypatch, empty):
+    session = FakeSession()
+    provider = SdilejProvider(session, None, catalog_selection=True, fast_lane=True,
+                              request_gap_seconds=0)
+    if empty:
+        def search(url, **_kwargs):
+            session.seen_urls.append(url)
+            return FakeResponse("Na tvůj dotaz jsme nic nenašli")
+
+        monkeypatch.setattr(session, "get", search)
+    film = Film(1, "film", "Film", "Another Title", 2000, 100, "en")
+    with pytest.raises(DeepScanRequired, match="needs source selection or another title"):
+        provider.discover(film)
+    assert session.seen_urls == ["https://sdilej.cz/film/s/-6"]
+
+
+def test_catalog_selection_uses_highest_resolution_without_probing(monkeypatch):
+    provider = SdilejProvider(FakeSession(), None, catalog_selection=True,
+                              request_gap_seconds=0)
     film = Film(1, "film", "Film", None, 2000, 100, "en")
+    search = provider.search_by_quality
+    monkeypatch.setattr(provider, "search_by_quality", lambda query: search(query)[::-1])
+    monkeypatch.setattr(provider, "_verify_candidate", lambda *_: pytest.fail("Unexpected probe"))
+
     selected = rank_candidates(provider.discover(film))[0]
 
-    assert selected.source_id == "20"
-    assert selected.catalog_selected is False
-    assert detector.seen
+    assert selected.source_id == "10"
+    assert selected.catalog_selected is True
 
 
 def test_fast_uncertain_audio_hands_off_without_publishing(tmp_path):

@@ -7,7 +7,7 @@ from requests import Response
 from sdilej_to_prehrajto.models import Candidate, Film, LanguageTier, MatchTier
 from sdilej_to_prehrajto.pipeline import SyncPipeline, plan_sha
 from sdilej_to_prehrajto.prehrajto import UploadResult
-from sdilej_to_prehrajto.ranking import SELECTION_POLICY
+from sdilej_to_prehrajto.ranking import SELECTION_POLICY, discovery_policy
 from sdilej_to_prehrajto.sdilej import DeepScanRequired, SdilejError
 from sdilej_to_prehrajto.sources import SelectedSourceStore
 from sdilej_to_prehrajto.state import StateStore
@@ -288,7 +288,7 @@ def test_prepare_defers_failed_attempt_from_current_policy(tmp_path) -> None:
 
     assert provider.calls == 1
     attempt = state.snapshot(1)["attempts"][-1]
-    assert attempt["selection_policy"] == SELECTION_POLICY
+    assert attempt["selection_policy"] == discovery_policy(film)
     assert attempt["discovery_complete"] is True
 
 
@@ -333,7 +333,7 @@ def test_prepare_continues_after_transient_source_discovery_failure(tmp_path) ->
     assert prepared[0]["film"]["cr_film_id"] == 2
     attempt = state.snapshot(1)["attempts"][-1]
     assert attempt["status"] == "source_discovery_failed"
-    assert attempt["selection_policy"] == SELECTION_POLICY
+    assert attempt["selection_policy"] == discovery_policy(films[0])
 
 
 def test_fast_prepare_delegates_difficult_film_to_deep_lane(tmp_path) -> None:
