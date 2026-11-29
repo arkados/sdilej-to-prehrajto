@@ -175,9 +175,13 @@ def prepare_source_batch(
                 elif attempts[-1].get("status") == "source_deep_scan_needed":
                     incoming.append(film)
                 else:
-                    retries.append(film)
+                    retries.append((attempts[-1].get("attempted_at") or "", film))
+            # Prioritizing cached sources helps the initial search, but a
+            # failed cached source must take its turn behind older retries.
+            # Keep the existing order for equal timestamps.
+            retries.sort(key=lambda retry: retry[0])
             worker_films = urgent + [
-                film for pair in zip_longest(incoming, retries)
+                film for pair in zip_longest(incoming, (film for _, film in retries))
                 for film in pair if film is not None
             ] + other
         return pipelines[worker_index].prepare_sources(
@@ -249,6 +253,8 @@ def prepare_source_lane(
     plan: list[dict] = []
     pipeline = pipelines[0]
     pending_reviews = set(priority_film_ids or set())
+    if pending_reviews:
+        pending_reviews.intersection_update(film.cr_film_id for film in films)
     try:
         while True:
             pass_scan = max_scan
@@ -256,6 +262,10 @@ def prepare_source_lane(
                 # Re-read current priorities between short passes so fresh
                 # fast-lane findings can enter the running deep scan.
                 pass_scan = min(max_scan, max(DEEP_REVIEWS_PER_PASS, len(pending_reviews)))
+            prior_attempts = {
+                film_id: pipeline.state.snapshot(film_id).get("attempts")
+                for film_id in pending_reviews
+            }
             batch = prepare_source_batch(
                 pipelines,
                 films,
@@ -265,8 +275,16 @@ def prepare_source_lane(
                 deep_scan_only=deep_scan_only,
                 priority_film_ids=pending_reviews,
             )
-            # An explicit review bypasses a stale cooldown once per run.
-            pending_reviews.clear()
+            # Consume each explicit override only after an attempt or an
+            # existing result. A shared source cooldown may end the pass
+            # before the requested film was inspected.
+            pending_reviews = {
+                film_id for film_id in pending_reviews
+                if pipeline.state.snapshot(film_id).get("attempts") == prior_attempts[film_id]
+                and not pipeline.state.uploaded(film_id)
+                and not pipeline.selected_sources.uploaded(film_id)
+                and pipeline.selected_sources.candidate(film_id) is None
+            }
             plan.extend(batch)
             if deadline_monotonic is None or time.monotonic() >= deadline_monotonic:
                 break
@@ -356,52 +374,49 @@ def main() -> int:
     if args.max_scan < args.limit:
         raise ValueError("--max-scan must be at least --limit")
     if args.mode == "prepare":
-        deep_workers = deep_prepare_worker_count(args.prepare_workers)
-        if args.prepare_workers > 1:
-            pipeline.source_provider.max_candidates = FAST_DISCOVERY_CANDIDATES
-            pipeline.source_provider.discovery_timeout_seconds = (
-                FAST_DISCOVERY_TIMEOUT_SECONDS
-            )
-        prepare_pipelines = [pipeline]
-        for worker_index in range(1, args.prepare_workers):
-            worker_session = login_sdilej(source_email, source_password)
-            deep_worker = worker_index >= args.prepare_workers - deep_workers
-            prepare_pipelines.append(
-                SyncPipeline(
-                    source_provider=SdilejProvider(
-                        worker_session,
-                        WhisperLanguageDetector(
-                            model_name=os.environ.get("WHISPER_DEEP_MODEL") if deep_worker else None,
-                            deep_review=deep_worker,
-                        ),
-                        max_candidates=(
-                            None if deep_worker else FAST_DISCOVERY_CANDIDATES
-                        ),
-                        discovery_timeout_seconds=(
-                            DEEP_DISCOVERY_TIMEOUT_SECONDS
-                            if deep_worker
-                            else FAST_DISCOVERY_TIMEOUT_SECONDS
-                        ),
-                        allow_unresolved_fallback=deep_worker,
-                        discovery_throttle=pipeline.source_provider.discovery_throttle,
-                    ),
-                    source_session=worker_session,
-                    target_session=target_session,
-                    state=state,
-                    subtitle_queue=subtitle_queue,
-                    selected_sources=selected_sources,
-                )
-            )
-        upload_state = StateStore(default_state)
-        backlog = exclude_uploaded_films(load_backlog(args.backlog), upload_state)
         deadline = (
             time.monotonic() + args.prepare_runtime_minutes * 60
             if args.prepare_runtime_minutes
             else None
         )
-        if len(prepare_pipelines) == 1:
+        pipeline.source_provider.prepare_deadline_monotonic = deadline
+        deep_workers = deep_prepare_worker_count(args.prepare_workers)
+        if args.prepare_workers > 1:
+            pipeline.source_provider.fast_lane = True
+            pipeline.source_provider.max_candidates = FAST_DISCOVERY_CANDIDATES
+            pipeline.source_provider.discovery_timeout_seconds = (
+                FAST_DISCOVERY_TIMEOUT_SECONDS
+            )
+        def new_prepare_pipeline(*, deep: bool) -> SyncPipeline:
+            worker_session = login_sdilej(source_email, source_password)
+            return SyncPipeline(
+                source_provider=SdilejProvider(
+                    worker_session,
+                    WhisperLanguageDetector(
+                        model_name=os.environ.get("WHISPER_DEEP_MODEL") if deep else None,
+                        deep_review=deep,
+                    ),
+                    max_candidates=None if deep else FAST_DISCOVERY_CANDIDATES,
+                    discovery_timeout_seconds=(
+                        DEEP_DISCOVERY_TIMEOUT_SECONDS if deep else FAST_DISCOVERY_TIMEOUT_SECONDS
+                    ),
+                    fast_lane=not deep,
+                    prepare_deadline_monotonic=deadline,
+                    allow_unresolved_fallback=deep,
+                    discovery_throttle=pipeline.source_provider.discovery_throttle,
+                ),
+                source_session=worker_session,
+                target_session=target_session,
+                state=state,
+                subtitle_queue=subtitle_queue,
+                selected_sources=selected_sources,
+            )
+
+        upload_state = StateStore(default_state)
+        backlog = exclude_uploaded_films(load_backlog(args.backlog), upload_state)
+        if not deep_workers:
             plan = prepare_source_lane(
-                prepare_pipelines,
+                [pipeline],
                 backlog,
                 args.limit,
                 max_scan=args.max_scan,
@@ -409,16 +424,31 @@ def main() -> int:
                 priority_film_ids=set(args.priority_film_id),
             )
         else:
-            # Keep dedicated workers on difficult films while the remaining
-            # workers continue supplying easy, quickly verified sources.
-            fast_pipelines = prepare_pipelines[:-deep_workers]
-            deep_pipelines = prepare_pipelines[-deep_workers:]
-            deep_limit = max(1, args.limit // len(prepare_pipelines))
+            fast_pipelines = [pipeline] + [
+                new_prepare_pipeline(deep=False)
+                for _ in range(args.prepare_workers - deep_workers - 1)
+            ]
+            deep_limit = max(1, args.limit // args.prepare_workers)
             fast_limit = max(1, args.limit - deep_limit)
             priority_reviews = set(args.priority_film_id) | edition_reviews(
                 backlog, state, upload_state, selected_sources,
             )
             fast_backlog = [film for film in backlog if film.cr_film_id not in priority_reviews]
+
+            def prepare_deep_lane() -> list[dict]:
+                # Slow-worker login belongs to this lane as well. A stalled
+                # login must not delay the already authenticated fast worker.
+                deep_pipelines = [new_prepare_pipeline(deep=True) for _ in range(deep_workers)]
+                return prepare_source_lane(
+                    deep_pipelines,
+                    backlog,
+                    deep_limit,
+                    max_scan=args.max_scan,
+                    deadline_monotonic=deadline,
+                    deep_scan_only=True,
+                    priority_film_ids=priority_reviews,
+                )
+
             with ThreadPoolExecutor(max_workers=2) as executor:
                 fast_future = executor.submit(
                     prepare_source_lane,
@@ -428,16 +458,7 @@ def main() -> int:
                     max_scan=args.max_scan,
                     deadline_monotonic=deadline,
                 )
-                deep_future = executor.submit(
-                    prepare_source_lane,
-                    deep_pipelines,
-                    backlog,
-                    deep_limit,
-                    max_scan=args.max_scan,
-                    deadline_monotonic=deadline,
-                    deep_scan_only=True,
-                    priority_film_ids=priority_reviews,
-                )
+                deep_future = executor.submit(prepare_deep_lane)
                 plan = fast_future.result() + deep_future.result()
         digest = write_plan(args.plan_out, plan)
         write_report(args.report_out, plan, digest)

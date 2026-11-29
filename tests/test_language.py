@@ -50,6 +50,22 @@ def test_remote_sample_has_bounded_ffmpeg_timeout(monkeypatch) -> None:
     assert "-nostdin" in command
 
 
+def test_fast_audio_uses_only_remaining_budget(monkeypatch):
+    monkeypatch.setattr("sdilej_to_prehrajto.language.time.monotonic", lambda: 100)
+    timeouts = []
+
+    def timeout(command, *, timeout, **_kwargs):
+        assert command[command.index("-rw_timeout") + 1] == "12000000"
+        timeouts.append(timeout)
+        raise subprocess.TimeoutExpired(command, timeout)
+
+    monkeypatch.setattr("subprocess.run", timeout)
+    detector = WhisperLanguageDetector(seconds=75)
+    with pytest.raises(AudioSampleError, match="timed out after 12 seconds"):
+        detector.detect("https://stream.example/video", deadline=112)
+    assert timeouts == [12]
+
+
 def test_stuck_whisper_worker_is_killed_after_timeout(tmp_path) -> None:
     class FakeConnection:
         closed = False

@@ -15,7 +15,7 @@ from typing import Any, Callable
 import requests
 from bs4 import BeautifulSoup
 
-from .http_recovery import request as http_request
+from .http_recovery import request as http_request, retry_after_seconds
 from .matching import classify_candidate
 from .models import Candidate, Film, LanguageTier, MatchTier
 from .ranking import (
@@ -61,6 +61,10 @@ class LowLanguageConfidence(LanguageDetectionError):
 
 class DeepScanRequired(SdilejError):
     """The fast discovery lane found work that needs exhaustive verification."""
+
+
+class DiscoveryBackoffActive(SdilejError):
+    """The shared source cooldown exceeds this worker's remaining budget."""
 
 
 class PremiumRequiredError(SdilejError):
@@ -203,7 +207,7 @@ def parse_detail_html(html_text: str, candidate: Candidate) -> Candidate:
     )
 
 
-def probe_media(download_url: str | None) -> dict[str, Any]:
+def probe_media(download_url: str | None, *, timeout: float = 60) -> dict[str, Any]:
     """Read original metadata through HTTP ranges without downloading the film."""
     if not download_url:
         return {}
@@ -223,7 +227,7 @@ def probe_media(download_url: str | None) -> dict[str, Any]:
             ],
             text=True,
             capture_output=True,
-            timeout=60,
+            timeout=timeout,
             check=False,
         )
         if result.returncode:
@@ -285,19 +289,27 @@ class DiscoveryThrottle:
         self.lock = threading.RLock()
         self.last_request = 0.0
         self.retry_after = 0.0
+        self.rate_limit_until = 0.0
         self.search_failures = 0
+        self.last_search_failure: float | None = None
 
-    def search_failed(self):
+    def search_failed(self, *, retry_after: float = 0, rate_limited: bool = False) -> None:
         with self.lock:
+            now = time.monotonic()
+            self.last_search_failure = now
             self.search_failures = min(self.search_failures + 1, 4)
-            delay = min(300, 60 * 2 ** (self.search_failures - 1))
-            self.retry_after = time.monotonic() + delay
-            print(f"source_search_backoff_seconds={delay}", flush=True)
+            delay = max(retry_after, min(300, 60 * 2 ** (self.search_failures - 1)))
+            self.retry_after = max(self.retry_after, now + delay)
+            if rate_limited:
+                self.rate_limit_until = max(self.rate_limit_until, now + delay)
+            print(f"source_search_backoff_seconds={delay:g}", flush=True)
 
-    def search_succeeded(self):
+    def search_succeeded(self, started_at: float) -> None:
         with self.lock:
-            self.search_failures = 0
-            # Do not clear a cooldown already requested by another worker.
+            # A request already in flight when a peer was throttled cannot
+            # establish that the source has recovered.
+            if self.last_search_failure is None or started_at > self.last_search_failure:
+                self.search_failures = 0
 
 
 class SdilejProvider:
@@ -309,6 +321,8 @@ class SdilejProvider:
         max_candidates: int | None = None,
         discovery_timeout_seconds: float = 300,
         allow_unresolved_fallback: bool = False,
+        fast_lane: bool = False,
+        prepare_deadline_monotonic: float | None = None,
         minimum_language_probability: float = 0.65,
         request_gap_seconds: float = 2.0,
         discovery_throttle: DiscoveryThrottle | None = None,
@@ -319,14 +333,34 @@ class SdilejProvider:
         self.max_candidates = max_candidates
         self.discovery_timeout_seconds = discovery_timeout_seconds
         self.allow_unresolved_fallback = allow_unresolved_fallback
+        self.fast_lane = fast_lane
+        self.prepare_deadline_monotonic = prepare_deadline_monotonic
+        self._discovery_deadline: float | None = None
+        self._last_discovery_request_at = float("-inf")
         self.minimum_language_probability = minimum_language_probability
         self.request_gap_seconds = request_gap_seconds
         self.media_probe = media_probe
         self.discovery_throttle = discovery_throttle or DiscoveryThrottle()
 
+    @property
+    def _fast_deadline(self) -> float | None:
+        return self._discovery_deadline if self.fast_lane else None
+
+    def _fast_timeout(self, ceiling: float) -> float:
+        if self._fast_deadline is None:
+            return ceiling
+        remaining = self._fast_deadline - time.monotonic()
+        if remaining <= 0:
+            raise DeepScanRequired("Fast discovery budget exhausted")
+        return min(remaining, ceiling)
+
     def _verify_candidate(self, film: Film, candidate: Candidate) -> Candidate | None:
         detail = parse_detail_html(self._get(candidate.url).text, candidate)
-        media = self.media_probe(detail.download_url)
+        if self._fast_deadline is not None and self.media_probe is probe_media:
+            media = probe_media(detail.download_url, timeout=self._fast_timeout(60))
+        else:
+            media = self.media_probe(detail.download_url)
+        self._fast_timeout(60)
         detail.video_codec = media.get("video_codec") or detail.video_codec
         detail.width = int(media.get("width") or detail.width)
         detail.height = int(media.get("height") or detail.height)
@@ -349,8 +383,15 @@ class SdilejProvider:
         if not quality_acceptable(detail):
             return None
         try:
-            language, probability = self.language_detector.detect(detail.sample_url)
+            if self._fast_deadline is None:
+                language, probability = self.language_detector.detect(detail.sample_url)
+            else:
+                language, probability = self.language_detector.detect(
+                    detail.sample_url, deadline=self._fast_deadline,
+                )
         except AudioSampleError:
+            if self._fast_deadline is not None:
+                raise DeepScanRequired("Audio sampling requires deep review") from None
             if not detail.download_url or detail.sample_url == detail.download_url:
                 raise
             # A broken browser rendition does not invalidate the downloadable
@@ -363,6 +404,8 @@ class SdilejProvider:
         low_confidence = probability < self.minimum_language_probability
         resampled = False
         if low_confidence or (hint and language_tier(language) != language_tier(hint)):
+            if self._fast_deadline is not None:
+                raise DeepScanRequired("Audio consensus requires deep review")
             consensus = getattr(self.language_detector, "detect_consensus", None)
             if consensus:
                 # An intro with little speech is not evidence that the entire
@@ -392,6 +435,7 @@ class SdilejProvider:
             # silently falls back to a lower quality tier.
             raise LowLanguageConfidence("Whisper language confidence is too low")
         detail.language_tier = language_tier(language)
+        self._fast_timeout(60)
         return detail
 
     def _get(
@@ -411,24 +455,40 @@ class SdilejProvider:
                 raise SdilejError(f"Request failed for {safe_url(url)} (HTTP {status})") from None
             return response
         throttle = self.discovery_throttle
+        deadline = self._discovery_deadline
         while True:
             with throttle.lock:
-                next_request = throttle.last_request + self.request_gap_seconds
-                if search:
-                    next_request = max(next_request, throttle.retry_after)
-                wait = next_request - time.monotonic()
+                now = time.monotonic()
+                cooldown_until = max(throttle.rate_limit_until, throttle.retry_after if search else 0)
+                next_request = max(throttle.last_request + self.request_gap_seconds, cooldown_until)
+                if deadline is not None and max(now, next_request) >= deadline:
+                    if cooldown_until >= deadline:
+                        raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget")
+                    error_type = DeepScanRequired if self.fast_lane else SdilejError
+                    raise error_type("Discovery deadline expired before source request")
+                wait = next_request - now
                 if wait <= 0:
-                    try:
-                        response = self.session.get(url, timeout=45)
-                        response.raise_for_status()
-                    except requests.RequestException as error:
-                        status = getattr(error.response, "status_code", None)
-                        raise SdilejError(f"Request failed for {safe_url(url)} (HTTP {status})") from None
-                    finally:
-                        throttle.last_request = time.monotonic()
-                    return response
-            # Other workers can verify known sources while a search is paused.
+                    timeout = 45 if deadline is None else min(45, deadline - now)
+                    # Sessions are per worker. Reserve only the request start
+                    # here so a stalled peer cannot hold the limiter.
+                    self._last_discovery_request_at = throttle.last_request = now
+                    break
             time.sleep(wait)
+        try:
+            response = self.session.get(url, timeout=timeout)
+            response.raise_for_status()
+        except requests.RequestException as error:
+            status = getattr(error.response, "status_code", None)
+            if status == 429:
+                throttle.search_failed(
+                    retry_after=retry_after_seconds(error.response) or 0, rate_limited=True,
+                )
+                with throttle.lock:
+                    if deadline is not None and throttle.rate_limit_until >= deadline:
+                        raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget") from None
+            raise SdilejError(f"Request failed for {safe_url(url)} (HTTP {status})") from None
+        self._fast_timeout(45)
+        return response
 
     def search(self, query: str, quality: str | None = None) -> list[Candidate]:
         suffix = f"--{quality}" if quality else ""
@@ -455,7 +515,7 @@ class SdilejProvider:
                     f"Unrecognized search response; refusing empty result; title={title!r}; "
                     f"bytes={len(response.text)}; notice={excerpt}"
                 )
-        self.discovery_throttle.search_succeeded()
+        self.discovery_throttle.search_succeeded(self._last_discovery_request_at)
         return rows
 
     def refresh_approved(
@@ -471,6 +531,17 @@ class SdilejProvider:
 
     def discover(self, film: Film, *, previous_source: Candidate | None = None) -> list[Candidate]:
         deadline = time.monotonic() + self.discovery_timeout_seconds
+        if self.prepare_deadline_monotonic is not None:
+            deadline = min(deadline, self.prepare_deadline_monotonic)
+        self._discovery_deadline = deadline
+        try:
+            return self._discover(film, previous_source, deadline)
+        finally:
+            self._discovery_deadline = None
+
+    def _discover(
+        self, film: Film, previous_source: Candidate | None, deadline: float,
+    ) -> list[Candidate]:
         seen_sources: set[str] = set()
         matched_by_rank: dict[int, list[Candidate]] = {}
         resolved: list[Candidate] = []
@@ -530,7 +601,7 @@ class SdilejProvider:
             searched_slugs.add(slug)
             try:
                 results = self.search_by_quality(query)
-            except PremiumRequiredError:
+            except (PremiumRequiredError, DeepScanRequired, DiscoveryBackoffActive):
                 raise
             except SdilejError as error:
                 if error.permanent:
@@ -595,9 +666,7 @@ class SdilejProvider:
                         detail = self._verify_candidate(film, candidate)
                         verification_completed = True
                         break
-                    except PremiumRequiredError:
-                        # This is an account-wide prerequisite, not a broken
-                        # candidate. Retrying other films only burns the runner.
+                    except (PremiumRequiredError, DeepScanRequired, DiscoveryBackoffActive):
                         raise
                     except LowLanguageConfidence:
                         uncertain_language = True

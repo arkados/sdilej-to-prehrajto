@@ -1,3 +1,4 @@
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import pytest
@@ -177,6 +178,137 @@ def test_prepare_workers_search_disjoint_backlog_slices(tmp_path) -> None:
         (1, [2, 4, 6], 2, 20, 123.0),
     ]
     assert {row["film"] for row in rows} == {1, 2, 3, 4}
+
+
+def test_deep_retries_rotate_after_cooldown_and_checkpoint_reload(
+    tmp_path, monkeypatch
+) -> None:
+    scan_path = tmp_path / "scan.json"
+    manifest_path = tmp_path / "sources.jsonl"
+    legacy_ids = [1, 2, 3, 4, 5]
+    waiting_ids = [11, 12, 13, 14]
+    films = [
+        Film(film_id, f"film-{film_id}", f"Film {film_id}", None, 2000, 90, "en")
+        for film_id in [*legacy_ids, *waiting_ids, 90, 91]
+    ]
+    sources = SelectedSourceStore(manifest_path)
+    for film_id in legacy_ids:
+        sources.record({
+            "cr_film_id": film_id, "source_status": "verified",
+            "source_id": str(film_id), "source_url": f"https://example.test/{film_id}",
+        })
+
+    start = datetime(2026, 11, 29, 8, tzinfo=UTC)
+    clock = start - timedelta(hours=3)
+    monkeypatch.setattr("sdilej_to_prehrajto.state.now_iso", lambda: clock.isoformat())
+    scan = StateStore(scan_path)
+
+    def record(film, status):
+        scan.record_attempt(film.cr_film_id, {
+            "selection_policy": discovery_policy(film), "status": status,
+        })
+
+    for film in films:
+        if film.cr_film_id in waiting_ids:
+            record(film, "source_deep_scan_failed")
+    clock = start - timedelta(hours=1)
+    for film in films:
+        if film.cr_film_id in legacy_ids:
+            record(film, "source_deep_scan_failed")
+    clock = start - timedelta(minutes=5)
+    record(films[-2], "source_deep_scan_failed")
+    record(films[-1], "source_deep_scan_needed")
+
+    real_deep_scan_ready = StateStore.deep_scan_ready
+
+    def deep_scan_ready(self, film_id, *, selection_policy):
+        return real_deep_scan_ready(self, film_id, selection_policy=selection_policy, at=clock)
+
+    monkeypatch.setattr(StateStore, "deep_scan_ready", deep_scan_ready)
+
+    class Pipeline:
+        def __init__(self):
+            self.state = scan
+            self.selected_sources = SelectedSourceStore(manifest_path)
+
+        def prepare_sources(self, backlog, _limit, *, max_scan, **kwargs):
+            reviewed = []
+            for film in backlog:
+                film_id = film.cr_film_id
+                explicit = film_id in kwargs.get("review_film_ids", set())
+                if explicit or scan.deep_scan_ready(film_id, selection_policy=discovery_policy(film)):
+                    reviewed.append(film_id)
+                    record(film, "source_deep_scan_failed")
+                    if len(reviewed) == max_scan:
+                        break
+            return reviewed
+
+    def check_pass(*, budget, priority_ids=None):
+        nonlocal scan
+        scan = StateStore(scan_path)
+        return prepare_source_batch(
+            [Pipeline()], films, 5, max_scan=budget,
+            deadline_monotonic=None, deep_scan_only=True, priority_film_ids=priority_ids,
+        )
+
+    clock = start
+    assert check_pass(budget=3, priority_ids={90}) == [90, 91, 11]
+    assert not scan.deep_scan_ready(90, selection_policy=discovery_policy(films[-2]))
+    clock += timedelta(minutes=31)
+    assert check_pass(budget=2) == [12, 13]
+    clock += timedelta(minutes=31)
+    assert check_pass(budget=2) == [14, 1]
+    clock += timedelta(minutes=31)
+    assert check_pass(budget=2) == [2, 3]
+    clock += timedelta(minutes=31)
+    assert check_pass(budget=2) == [4, 5]
+    clock += timedelta(minutes=31)
+    assert check_pass(budget=2) == [11, 90]
+
+
+def test_explicit_deep_review_stays_queued_through_source_cooldown(tmp_path, monkeypatch):
+    from sdilej_to_prehrajto.pipeline import SyncPipeline
+    from sdilej_to_prehrajto.sdilej import DiscoveryBackoffActive
+    from sdilej_to_prehrajto.subtitles import SubtitleQueue
+
+    class Provider:
+        visits = 0
+        empty_reason = "no_search_results"
+
+        def discover(self, film):
+            assert film.cr_film_id == 12
+            self.visits += 1
+            if self.visits == 1:
+                raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget")
+            return []
+
+    clock = [0.0]
+    monkeypatch.setattr("sdilej_to_prehrajto.cli.time.monotonic", lambda: clock[0])
+
+    def advance(seconds):
+        clock[0] += seconds
+
+    monkeypatch.setattr("sdilej_to_prehrajto.cli.time.sleep", advance)
+    film = Film(12, "film", "Film", None, 2000, 90, "en")
+    provider = Provider()
+    state = StateStore(tmp_path / "scan.json")
+    state.record_attempt(12, {
+        "status": "source_deep_scan_failed", "selection_policy": discovery_policy(film),
+    })
+    pipeline = SyncPipeline(
+        source_provider=provider, source_session=None, target_session=None, state=state,
+        subtitle_queue=SubtitleQueue(tmp_path / "subtitles.jsonl"),
+        selected_sources=SelectedSourceStore(tmp_path / "manifest.jsonl"),
+    )
+
+    assert prepare_source_lane(
+        [pipeline], [film], 1, max_scan=1, deadline_monotonic=12,
+        deep_scan_only=True, priority_film_ids={12},
+    ) == []
+    assert provider.visits == 2
+    assert [attempt["status"] for attempt in state.snapshot(12)["attempts"]] == [
+        "source_deep_scan_failed", "no_acceptable_source",
+    ]
 
 
 def test_prepare_lane_flushes_only_when_lane_stops(monkeypatch) -> None:

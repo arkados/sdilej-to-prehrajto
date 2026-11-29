@@ -27,7 +27,7 @@ from .ranking import (
     minimum_bitrate_mbps,
     rank_candidates,
 )
-from .sdilej import DeepScanRequired, PremiumRequiredError, SdilejError
+from .sdilej import DeepScanRequired, DiscoveryBackoffActive, PremiumRequiredError, SdilejError
 from .state import StateStore, now_iso
 from .subtitles import SubtitleQueue
 from .sources import SelectedSourceStore
@@ -296,6 +296,10 @@ class SyncPipeline:
                 # Missing fast-download entitlement affects every source.
                 # Fail the workflow visibly instead of scanning the backlog.
                 raise
+            except DiscoveryBackoffActive:
+                # The shared pause says nothing about this film. Leave it
+                # untouched so the next pass can try it after the cooldown.
+                break
             except DeepScanRequired as error:
                 self.state.record_attempt(
                     film.cr_film_id,
