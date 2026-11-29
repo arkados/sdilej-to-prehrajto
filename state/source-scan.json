@@ -505169,15 +505169,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-24T12:11:46.168769+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -505191,6 +505182,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-11-29T18:17:27.868253+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Re Cycle 2006 online | Sdilej.cz'; bytes=191476; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-11-29T18:41:14.155880+00:00"
         }
       ]
     },
@@ -736944,5 +736942,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T18:31:13.385088+00:00"
+  "updated_at": "2026-11-29T18:41:14.155880+00:00"
 }
