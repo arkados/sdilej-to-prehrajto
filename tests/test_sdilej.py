@@ -550,6 +550,74 @@ def test_deep_lane_passes_deadline_to_whisper_and_consensus(monkeypatch):
     assert stages == [("initial", 130), ("consensus", 130)]
 
 
+@pytest.mark.parametrize("source_count", [1, 2])
+@pytest.mark.parametrize("fast_lane", [False, True])
+def test_catalog_selection_queues_single_or_equal_resolution_sources(
+    tmp_path, monkeypatch, source_count, fast_lane,
+):
+    class CatalogSession(FakeSession):
+        def get(self, url, **_kwargs):
+            self.seen_urls.append(url)
+            return FakeResponse(
+                '<h1>Film (2000).mkv</h1><p>Délka 01:40:00 640x480</p>'
+                '<a href="https://data.sdilej.cz/sdilej_profi.php?id=10">Stáhnout rychle</a>'
+            )
+
+    session = CatalogSession()
+    provider = SdilejProvider(session, None, fast_lane=fast_lane, catalog_selection=True,
+                              request_gap_seconds=0)
+    film = Film(1, "film", "Film", "Another Title", 2000, 100, "en")
+    candidates = [
+        Candidate(source_id, f"https://sdilej.cz/{source_id}/film.mkv",
+                  "Film (2000).mkv", 100_000_000, 6000, 640, 480)
+        for source_id in ("10", "20")[:source_count]
+    ]
+    other_film = Candidate(
+        "30", "https://sdilej.cz/30/other.mkv", "Another Film (2001).mkv",
+        8_000_000_000, 6000, 3840, 2160,
+    )
+    queries = []
+
+    def search(query):
+        queries.append(query)
+        return [other_film, *candidates]
+
+    def verify(*_args):
+        pytest.fail("A direct catalog selection must not probe media or sample audio")
+
+    monkeypatch.setattr(provider, "search_by_quality", search)
+    monkeypatch.setattr(provider, "_verify_candidate", verify)
+    manifest_path = tmp_path / "manifest.jsonl"
+    pipeline = SyncPipeline(
+        source_provider=provider, source_session=session, target_session=None,
+        state=StateStore(tmp_path / "state.json"),
+        selected_sources=SelectedSourceStore(manifest_path),
+        subtitle_queue=SubtitleQueue(tmp_path / "subtitles.jsonl"),
+    )
+
+    assert len(pipeline.prepare_sources([film], 1)) == 1
+    assert queries == ["Film"]
+    assert session.seen_urls == [candidates[0].url]
+    pipeline.selected_sources = SelectedSourceStore(manifest_path)
+    row = pipeline.build_plan([film], 1, verified_only=True)[0]
+    assert row["selected"]["catalog_selected"] is True
+    assert row["selected"]["language_tier"] == "unknown"
+    assert row["display_name"] == "Film (2000) SD"
+    assert row["needs_czech_subtitles"] is False
+
+
+def test_catalog_selection_keeps_comparison_for_different_resolutions():
+    detector = FakeDetector()
+    provider = SdilejProvider(FakeSession(), detector, catalog_selection=True,
+                              request_gap_seconds=0, media_probe=lambda _url: {})
+    film = Film(1, "film", "Film", None, 2000, 100, "en")
+    selected = rank_candidates(provider.discover(film))[0]
+
+    assert selected.source_id == "20"
+    assert selected.catalog_selected is False
+    assert detector.seen
+
+
 def test_fast_uncertain_audio_hands_off_without_publishing(tmp_path):
     class Detector:
         def detect(self, _url, *, deadline):

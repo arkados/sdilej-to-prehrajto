@@ -91,9 +91,14 @@ def rank_candidates(candidates: list[Candidate]) -> list[Candidate]:
         candidate
         for candidate in candidates
         if candidate.match_tier in (MatchTier.STRONG, MatchTier.SOLID)
-        and candidate.language_tier != LanguageTier.UNKNOWN
-        and candidate.width > 0
-        and quality_acceptable(candidate)
+        and (
+            candidate.catalog_selected
+            or (
+                candidate.language_tier != LanguageTier.UNKNOWN
+                and candidate.width > 0
+                and quality_acceptable(candidate)
+            )
+        )
     ]
     return sorted(
         acceptable,
@@ -130,6 +135,10 @@ def display_name(film: Film, candidate: Candidate, *, preserve_title: bool = Fal
     if not preserve_title and any(char.isalpha() for char in title) and not _has_latin_letter(title):
         title = next((alias for alias in film.titles if _has_latin_letter(alias)), title)
     base = f"{title} ({film.year})" if film.year else title
+    if candidate.catalog_selected:
+        if not (candidate.width or candidate.height):
+            return base
+        return f"{base} {resolution_label(candidate.width, candidate.height)}"
     base = f"{base} {resolution_label(candidate.width, candidate.height)}"
     original = (film.original_language or "").lower()
     if candidate.language_tier == LanguageTier.CZECH_AUDIO:

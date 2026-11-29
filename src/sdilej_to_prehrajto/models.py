@@ -78,6 +78,7 @@ class Candidate:
     video_codec: str | None = None
     download_url: str | None = None
     sample_url: str | None = None
+    catalog_selected: bool = False
 
     @classmethod
     def from_dict(cls, row: dict[str, Any]) -> Candidate:

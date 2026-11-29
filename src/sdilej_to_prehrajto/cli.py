@@ -387,7 +387,9 @@ def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None)
         if recovered and persister:
             persister(state.path, 'flush')
     pipeline = SyncPipeline(
-        source_provider=SdilejProvider(source_session, WhisperLanguageDetector()),
+        source_provider=SdilejProvider(
+            source_session, WhisperLanguageDetector(), catalog_selection=args.mode == "prepare",
+        ),
         source_session=source_session,
         target_session=target_session,
         state=state,
@@ -424,6 +426,7 @@ def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None)
                         DEEP_DISCOVERY_TIMEOUT_SECONDS if deep else FAST_DISCOVERY_TIMEOUT_SECONDS
                     ),
                     fast_lane=not deep,
+                    catalog_selection=True,
                     prepare_deadline_monotonic=deadline,
                     allow_unresolved_fallback=deep,
                     discovery_throttle=pipeline.source_provider.discovery_throttle,
