@@ -94,6 +94,7 @@ class PreparationPublisher:
         self.manifest_path = manifest_path
         self._condition = threading.Condition()
         self._sources: dict[int, SourceUpdate] = {}
+        self._publishing_sources = False
         self._attempts: dict[int, list[dict]] = defaultdict(list)
         self._handoffs: dict[int, str] = {}
         self._scan_resolutions: dict[int, tuple[str, list[dict]]] = {}
@@ -167,6 +168,7 @@ class PreparationPublisher:
                     return
                 batch = self._sources
                 self._sources = {}
+                self._publishing_sources = True
             accepted = set()
 
             def merge(payload: str) -> str:
@@ -174,9 +176,14 @@ class PreparationPublisher:
                 updated, accepted = merge_source_rows(payload, batch)
                 return updated
 
-            self.persister.publish_preparation_delta(
-                self.manifest_path, "source", merge, lane="verified",
-            )
+            try:
+                self.persister.publish_preparation_delta(
+                    self.manifest_path, "source", merge, lane="verified",
+                )
+            finally:
+                with self._condition:
+                    self._publishing_sources = False
+                    self._condition.notify_all()
             for film_id, update in batch.items():
                 outcome = "published" if film_id in accepted else "retained_remote"
                 print(f"source_checkpoint_finished cr_film_id={film_id} outcome={outcome} "
@@ -187,9 +194,12 @@ class PreparationPublisher:
             with self._condition:
                 while not self._closed and self._failure is None:
                     remaining = None if self._scan_due is None else self._scan_due - time.monotonic()
-                    if self._urgent or self._scan_count >= self.SCAN_BATCH_SIZE or (
-                        remaining is not None and remaining <= 0
-                    ):
+                    if remaining is not None and remaining <= 0:
+                        break
+                    # Keep new scan pushes out of the retry window of a ready
+                    # source. The scan deadline still prevents starvation.
+                    sources_pending = self._publishing_sources or self._sources
+                    if not sources_pending and (self._urgent or self._scan_count >= self.SCAN_BATCH_SIZE):
                         break
                     self._condition.wait(timeout=remaining)
                 if not self._attempts:

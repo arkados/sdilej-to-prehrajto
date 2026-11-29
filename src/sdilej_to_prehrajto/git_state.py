@@ -164,7 +164,8 @@ class GitStatePersister:
             except subprocess.TimeoutExpired:
                 raise GitStateError(f"git {args[0]} timed out while publishing preparation") from None
             if result.returncode:
-                raise GitStateError(f"git {args[0]} failed while publishing preparation")
+                detail = self._failure_detail(result)
+                raise GitStateError(f"git {args[0]} failed while publishing preparation: {detail}")
             return result.stdout
 
         run(

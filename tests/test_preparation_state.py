@@ -65,6 +65,42 @@ def preparation_repo(tmp_path):
     return origin
 
 
+def test_new_scan_push_waits_for_verified_source_publication(
+    tmp_path, monkeypatch, preparation_repo,
+):
+    producer = clone(preparation_repo, tmp_path / "producer")
+    source_push_started = Event()
+    release_source_push = Event()
+    scan_push_started = Event()
+    real_run = subprocess.run
+
+    def intercept(command, *args, **kwargs):
+        if command[:2] == ["git", "push"]:
+            if current_thread().name == "_publish_sources":
+                source_push_started.set()
+                assert release_source_push.wait(5)
+            elif current_thread().name == "_publish_scan":
+                scan_push_started.set()
+        return real_run(command, *args, **kwargs)
+
+    monkeypatch.setattr("sdilej_to_prehrajto.git_state.subprocess.run", intercept)
+    with PreparationPublisher(producer, producer / SCAN, producer / MANIFEST) as publisher:
+        sources = SelectedSourceStore(producer / MANIFEST, on_record=publisher.record_source)
+        state = PreparationScanState(producer / SCAN, publisher)
+        try:
+            sources.record({"cr_film_id": 1, "source_id": "123"})
+            assert source_push_started.wait(3)
+            state.record_attempt(2, {"status": "source_deep_scan_needed"})
+            assert not scan_push_started.wait(0.1)
+        finally:
+            release_source_push.set()
+        assert scan_push_started.wait(3)
+
+    assert json.loads(git(preparation_repo, "show", "main:" + MANIFEST))["source_id"] == "123"
+    attempts = json.loads(git(preparation_repo, "show", "main:" + SCAN))["films"]["2"]["attempts"]
+    assert attempts[-1]["status"] == "source_deep_scan_needed"
+
+
 def test_fast_verified_source_reaches_single_uploader_while_deep_push_is_blocked(
     tmp_path, monkeypatch, preparation_repo,
 ):
