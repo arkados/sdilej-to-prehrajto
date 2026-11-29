@@ -253,6 +253,8 @@ def prepare_source_lane(
     plan: list[dict] = []
     pipeline = pipelines[0]
     pending_reviews = set(priority_film_ids or set())
+    if pending_reviews:
+        pending_reviews.intersection_update(film.cr_film_id for film in films)
     try:
         while True:
             pass_scan = max_scan
@@ -260,6 +262,10 @@ def prepare_source_lane(
                 # Re-read current priorities between short passes so fresh
                 # fast-lane findings can enter the running deep scan.
                 pass_scan = min(max_scan, max(DEEP_REVIEWS_PER_PASS, len(pending_reviews)))
+            prior_attempts = {
+                film_id: pipeline.state.snapshot(film_id).get("attempts")
+                for film_id in pending_reviews
+            }
             batch = prepare_source_batch(
                 pipelines,
                 films,
@@ -269,8 +275,16 @@ def prepare_source_lane(
                 deep_scan_only=deep_scan_only,
                 priority_film_ids=pending_reviews,
             )
-            # An explicit review bypasses a stale cooldown once per run.
-            pending_reviews.clear()
+            # Consume each explicit override only after an attempt or an
+            # existing result. A shared source cooldown may end the pass
+            # before the requested film was inspected.
+            pending_reviews = {
+                film_id for film_id in pending_reviews
+                if pipeline.state.snapshot(film_id).get("attempts") == prior_attempts[film_id]
+                and not pipeline.state.uploaded(film_id)
+                and not pipeline.selected_sources.uploaded(film_id)
+                and pipeline.selected_sources.candidate(film_id) is None
+            }
             plan.extend(batch)
             if deadline_monotonic is None or time.monotonic() >= deadline_monotonic:
                 break
@@ -360,6 +374,12 @@ def main() -> int:
     if args.max_scan < args.limit:
         raise ValueError("--max-scan must be at least --limit")
     if args.mode == "prepare":
+        deadline = (
+            time.monotonic() + args.prepare_runtime_minutes * 60
+            if args.prepare_runtime_minutes
+            else None
+        )
+        pipeline.source_provider.prepare_deadline_monotonic = deadline
         deep_workers = deep_prepare_worker_count(args.prepare_workers)
         if args.prepare_workers > 1:
             pipeline.source_provider.fast_lane = True
@@ -381,6 +401,7 @@ def main() -> int:
                         DEEP_DISCOVERY_TIMEOUT_SECONDS if deep else FAST_DISCOVERY_TIMEOUT_SECONDS
                     ),
                     fast_lane=not deep,
+                    prepare_deadline_monotonic=deadline,
                     allow_unresolved_fallback=deep,
                     discovery_throttle=pipeline.source_provider.discovery_throttle,
                 ),
@@ -393,11 +414,6 @@ def main() -> int:
 
         upload_state = StateStore(default_state)
         backlog = exclude_uploaded_films(load_backlog(args.backlog), upload_state)
-        deadline = (
-            time.monotonic() + args.prepare_runtime_minutes * 60
-            if args.prepare_runtime_minutes
-            else None
-        )
         if not deep_workers:
             plan = prepare_source_lane(
                 [pipeline],

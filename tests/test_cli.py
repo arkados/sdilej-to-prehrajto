@@ -266,6 +266,51 @@ def test_deep_retries_rotate_after_cooldown_and_checkpoint_reload(
     assert check_pass(budget=2) == [11, 90]
 
 
+def test_explicit_deep_review_stays_queued_through_source_cooldown(tmp_path, monkeypatch):
+    from sdilej_to_prehrajto.pipeline import SyncPipeline
+    from sdilej_to_prehrajto.sdilej import DiscoveryBackoffActive
+    from sdilej_to_prehrajto.subtitles import SubtitleQueue
+
+    class Provider:
+        visits = 0
+        empty_reason = "no_search_results"
+
+        def discover(self, film):
+            assert film.cr_film_id == 12
+            self.visits += 1
+            if self.visits == 1:
+                raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget")
+            return []
+
+    clock = [0.0]
+    monkeypatch.setattr("sdilej_to_prehrajto.cli.time.monotonic", lambda: clock[0])
+
+    def advance(seconds):
+        clock[0] += seconds
+
+    monkeypatch.setattr("sdilej_to_prehrajto.cli.time.sleep", advance)
+    film = Film(12, "film", "Film", None, 2000, 90, "en")
+    provider = Provider()
+    state = StateStore(tmp_path / "scan.json")
+    state.record_attempt(12, {
+        "status": "source_deep_scan_failed", "selection_policy": discovery_policy(film),
+    })
+    pipeline = SyncPipeline(
+        source_provider=provider, source_session=None, target_session=None, state=state,
+        subtitle_queue=SubtitleQueue(tmp_path / "subtitles.jsonl"),
+        selected_sources=SelectedSourceStore(tmp_path / "manifest.jsonl"),
+    )
+
+    assert prepare_source_lane(
+        [pipeline], [film], 1, max_scan=1, deadline_monotonic=12,
+        deep_scan_only=True, priority_film_ids={12},
+    ) == []
+    assert provider.visits == 2
+    assert [attempt["status"] for attempt in state.snapshot(12)["attempts"]] == [
+        "source_deep_scan_failed", "no_acceptable_source",
+    ]
+
+
 def test_prepare_lane_flushes_only_when_lane_stops(monkeypatch) -> None:
     class Counter:
         def __init__(self):

@@ -322,6 +322,7 @@ class SdilejProvider:
         discovery_timeout_seconds: float = 300,
         allow_unresolved_fallback: bool = False,
         fast_lane: bool = False,
+        prepare_deadline_monotonic: float | None = None,
         minimum_language_probability: float = 0.65,
         request_gap_seconds: float = 2.0,
         discovery_throttle: DiscoveryThrottle | None = None,
@@ -333,12 +334,17 @@ class SdilejProvider:
         self.discovery_timeout_seconds = discovery_timeout_seconds
         self.allow_unresolved_fallback = allow_unresolved_fallback
         self.fast_lane = fast_lane
-        self._fast_deadline: float | None = None
+        self.prepare_deadline_monotonic = prepare_deadline_monotonic
+        self._discovery_deadline: float | None = None
         self._last_discovery_request_at = float("-inf")
         self.minimum_language_probability = minimum_language_probability
         self.request_gap_seconds = request_gap_seconds
         self.media_probe = media_probe
         self.discovery_throttle = discovery_throttle or DiscoveryThrottle()
+
+    @property
+    def _fast_deadline(self) -> float | None:
+        return self._discovery_deadline if self.fast_lane else None
 
     def _fast_timeout(self, ceiling: float) -> float:
         if self._fast_deadline is None:
@@ -449,26 +455,24 @@ class SdilejProvider:
                 raise SdilejError(f"Request failed for {safe_url(url)} (HTTP {status})") from None
             return response
         throttle = self.discovery_throttle
+        deadline = self._discovery_deadline
         while True:
             with throttle.lock:
-                next_request = max(
-                    throttle.last_request + self.request_gap_seconds, throttle.rate_limit_until,
-                )
-                if search:
-                    next_request = max(next_request, throttle.retry_after)
-                wait = next_request - time.monotonic()
+                now = time.monotonic()
+                cooldown_until = max(throttle.rate_limit_until, throttle.retry_after if search else 0)
+                next_request = max(throttle.last_request + self.request_gap_seconds, cooldown_until)
+                if deadline is not None and max(now, next_request) >= deadline:
+                    if cooldown_until >= deadline:
+                        raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget")
+                    error_type = DeepScanRequired if self.fast_lane else SdilejError
+                    raise error_type("Discovery deadline expired before source request")
+                wait = next_request - now
                 if wait <= 0:
-                    timeout = self._fast_timeout(45)
-                    # Each worker owns its session. Reserve only the request
-                    # start here so a stalled peer cannot hold the limiter.
-                    self._last_discovery_request_at = throttle.last_request = time.monotonic()
+                    timeout = 45 if deadline is None else min(45, deadline - now)
+                    # Sessions are per worker. Reserve only the request start
+                    # here so a stalled peer cannot hold the limiter.
+                    self._last_discovery_request_at = throttle.last_request = now
                     break
-                if self._fast_deadline is not None and next_request >= self._fast_deadline:
-                    if throttle.rate_limit_until >= self._fast_deadline or (
-                        search and throttle.retry_after >= self._fast_deadline
-                    ):
-                        raise DiscoveryBackoffActive("Shared source cooldown exceeds fast discovery budget")
-                    raise DeepScanRequired("Fast discovery budget exhausted")
             time.sleep(wait)
         try:
             response = self.session.get(url, timeout=timeout)
@@ -479,6 +483,9 @@ class SdilejProvider:
                 throttle.search_failed(
                     retry_after=retry_after_seconds(error.response) or 0, rate_limited=True,
                 )
+                with throttle.lock:
+                    if deadline is not None and throttle.rate_limit_until >= deadline:
+                        raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget") from None
             raise SdilejError(f"Request failed for {safe_url(url)} (HTTP {status})") from None
         self._fast_timeout(45)
         return response
@@ -524,11 +531,13 @@ class SdilejProvider:
 
     def discover(self, film: Film, *, previous_source: Candidate | None = None) -> list[Candidate]:
         deadline = time.monotonic() + self.discovery_timeout_seconds
-        self._fast_deadline = deadline if self.fast_lane else None
+        if self.prepare_deadline_monotonic is not None:
+            deadline = min(deadline, self.prepare_deadline_monotonic)
+        self._discovery_deadline = deadline
         try:
             return self._discover(film, previous_source, deadline)
         finally:
-            self._fast_deadline = None
+            self._discovery_deadline = None
 
     def _discover(
         self, film: Film, previous_source: Candidate | None, deadline: float,
@@ -592,11 +601,7 @@ class SdilejProvider:
             searched_slugs.add(slug)
             try:
                 results = self.search_by_quality(query)
-            except DiscoveryBackoffActive:
-                if matched_by_rank or previous_source is not None:
-                    raise DeepScanRequired("Candidates await the end of the source cooldown") from None
-                raise
-            except (PremiumRequiredError, DeepScanRequired):
+            except (PremiumRequiredError, DeepScanRequired, DiscoveryBackoffActive):
                 raise
             except SdilejError as error:
                 if error.permanent:
@@ -661,9 +666,7 @@ class SdilejProvider:
                         detail = self._verify_candidate(film, candidate)
                         verification_completed = True
                         break
-                    except DiscoveryBackoffActive:
-                        raise DeepScanRequired("Candidates await the end of the source cooldown") from None
-                    except (PremiumRequiredError, DeepScanRequired):
+                    except (PremiumRequiredError, DeepScanRequired, DiscoveryBackoffActive):
                         raise
                     except LowLanguageConfidence:
                         uncertain_language = True

@@ -367,6 +367,77 @@ def test_429_honors_retry_after_for_all_discovery_without_late_success_reset(mon
     assert throttle.search_failures == 0
 
 
+@pytest.mark.parametrize(
+    ("workflow_deadline", "retry_after"),
+    [(None, 3600), (1050, 65)],
+    ids=["deep-deadline", "earlier-workflow-deadline"],
+)
+def test_deep_cooldown_past_deadline_skips_requests_and_film_updates(
+    tmp_path, monkeypatch, workflow_deadline, retry_after,
+):
+    clock = [1000.0]
+    requests_started = []
+    waits = []
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
+
+    def sleep(seconds):
+        waits.append(seconds)
+        clock[0] += seconds
+
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.sleep", sleep)
+
+    class LimitedSession:
+        def get(self, url, *, timeout):
+            requests_started.append((clock[0], timeout))
+            response = requests.Response()
+            response.url = url
+            response.status_code = 429
+            response.headers["Retry-After"] = str(retry_after)
+            return response
+
+    provider = SdilejProvider(
+        LimitedSession(), None,
+        discovery_timeout_seconds=900, prepare_deadline_monotonic=workflow_deadline,
+    )
+    pipeline = SyncPipeline(
+        source_provider=provider, source_session=provider.session, target_session=None,
+        state=StateStore(tmp_path / "scan.json"),
+        selected_sources=SelectedSourceStore(tmp_path / "manifest.jsonl"),
+        subtitle_queue=SubtitleQueue(tmp_path / "subtitles.jsonl"),
+    )
+    films = [Film(1, "first", "Film", None, 2000, 100, "en")]
+    pipeline.state.record_attempt(1, {
+        "status": "source_deep_scan_needed", "selection_policy": discovery_policy(films[0]),
+    })
+    original_state = pipeline.state.snapshot(1)
+
+    # Both the worker that receives 429 and its next pass yield without
+    # touching the queue. In particular no request starts at 4600.
+    for _ in range(2):
+        assert pipeline.prepare_sources(films, 1, deep_scan_only=True) == []
+        assert pipeline.state.snapshot(1) == original_state
+    assert provider.discovery_throttle.rate_limit_until == 1000 + retry_after
+    assert requests_started == [(1000, 45)]
+    assert waits == []
+
+
+def test_deep_checks_deadline_again_after_waiting_for_request_gap(monkeypatch):
+    clock = [1000.0]
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
+
+    def oversleep(_seconds):
+        clock[0] = 1004
+
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.sleep", oversleep)
+    session = FakeSession()
+    provider = SdilejProvider(session, None, discovery_timeout_seconds=3)
+    provider.discovery_throttle.last_request = clock[0]
+    with pytest.raises(SdilejError, match="deadline expired before source request"):
+        provider.discover(Film(1, "film", "Film", None, None, 100, "en"))
+    assert session.seen_urls == []
+    assert provider.discovery_throttle.last_request == 1000
+
+
 def test_fast_budget_is_shared_by_requests_and_media_probe(monkeypatch):
     clock = [100.0]
     timeouts = []
