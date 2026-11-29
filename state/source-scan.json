@@ -20272,16 +20272,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13:titles-v1:445f035b43c8c95a",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T13:46:12.863327+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:445f035b43c8c95a",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T02:03:05.290744+00:00"
         },
         {
@@ -20290,6 +20280,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:445f035b43c8c95a",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-11-29T18:14:26.084432+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:445f035b43c8c95a",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-11-29T18:17:45.308147+00:00"
         }
       ]
     },
@@ -402521,13 +402521,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:14b683a509040a11",
           "reason": "Unrecognized search response; refusing empty result; title='Joker Game 2015 online | Sdilej.cz'; bytes=191518; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-11-29T16:08:33.867411+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:14b683a509040a11",
-          "reason": "Unrecognized search response; refusing empty result; title='Joker Game 2015 online | Sdilej.cz'; bytes=191518; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T16:53:39.221001+00:00"
         },
         {
@@ -402536,6 +402529,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:14b683a509040a11",
           "reason": "Unrecognized search response; refusing empty result; title='Joker Game 2015 online | Sdilej.cz'; bytes=191518; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T17:47:41.989515+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:14b683a509040a11",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-11-29T18:17:51.876072+00:00"
         }
       ]
     },
@@ -655212,15 +655215,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-22T03:05:21.340166+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-24T12:15:40.116011+00:00"
         },
         {
@@ -655232,6 +655226,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-27T01:49:24.622417+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T18:17:57.968991+00:00"
         }
       ]
     },
@@ -722633,15 +722634,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-22T03:05:58.228525+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-24T12:16:20.609478+00:00"
         },
         {
@@ -722653,6 +722645,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-27T01:50:15.870650+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T18:18:01.960152+00:00"
         }
       ]
     },
@@ -736950,5 +736949,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T18:17:27.868253+00:00"
+  "updated_at": "2026-11-29T18:18:01.960152+00:00"
 }
