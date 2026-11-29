@@ -17081,13 +17081,6 @@
     "33004": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:titles-v1:2612d04bfde9b262",
-          "reason": "Candidate verification failed; no source was ruled out conclusively",
-          "attempted_at": "2026-11-29T02:56:32.111387+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2612d04bfde9b262",
@@ -17100,6 +17093,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2612d04bfde9b262",
           "reason": "Unrecognized search response; refusing empty result; title='Onibaba 1964 online | Sdilej.cz'; bytes=191455; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T18:31:13.385088+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2612d04bfde9b262",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-11-29T19:21:24.736030+00:00"
         }
       ]
     },
@@ -486629,15 +486629,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-22T03:10:05.400247+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-24T12:21:45.016891+00:00"
         },
         {
@@ -486649,6 +486640,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-27T01:53:16.358383+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog source availability needs deep review",
+          "attempted_at": "2026-11-29T19:21:38.588975+00:00"
         }
       ]
     },
@@ -736934,5 +736932,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T19:21:19.907375+00:00"
+  "updated_at": "2026-11-29T19:21:38.588975+00:00"
 }
