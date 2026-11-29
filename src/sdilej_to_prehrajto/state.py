@@ -294,7 +294,10 @@ class StateStore:
                 if attempt.get("status", "").startswith("source_deep_scan_")
                 else "attempt"
             )
-            self.save(event)
+            self._save_attempt(film_id, event)
+
+    def _save_attempt(self, film_id: int, event: str) -> None:
+        self.save(event)
 
     def record_upload_failure(self, film_id: int, attempt: dict) -> None:
         with self._lock:

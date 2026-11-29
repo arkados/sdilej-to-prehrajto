@@ -5,7 +5,7 @@ import os
 import tempfile
 import threading
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 from .models import Candidate
 from .ranking import SELECTION_POLICY
@@ -15,8 +15,12 @@ from .state import now_iso
 class SelectedSourceStore:
     """Reusable stable Sdilej detail URLs; never stores session download URLs."""
 
-    def __init__(self, path: Path):
+    def __init__(
+        self, path: Path, *,
+        on_record: Callable[[dict[str, Any], dict[str, Any]], None] | None = None,
+    ):
         self.path = path
+        self.on_record = on_record
         self._lock = threading.RLock()
         self._rows = self._load()
 
@@ -62,6 +66,10 @@ class SelectedSourceStore:
                 "verified_at": existing.get("verified_at", now_iso()),
                 "updated_at": now_iso(),
             }
+            if self.on_record is not None:
+                self.on_record(record, existing)
+                self._rows[film_id] = record
+                return
             self._rows[film_id] = record
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with self.path.open("a", encoding="utf-8") as handle:

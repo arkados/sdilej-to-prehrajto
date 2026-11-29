@@ -13,6 +13,7 @@ from .git_state import GitStatePersister
 from .language import WhisperLanguageDetector
 from .matching import RELEASE_RUNTIMES
 from .models import Film
+from .preparation_state import PreparationPublisher, PreparationScanState
 from .pipeline import MAX_PILOT_FILMS, SyncPipeline, plan_sha, write_plan, write_report
 from .prehrajto import login as login_prehrajto
 from .ranking import SELECTION_POLICY, discovery_policy
@@ -248,6 +249,7 @@ def prepare_source_lane(
     deadline_monotonic: float | None,
     deep_scan_only: bool = False,
     priority_film_ids: set[int] | None = None,
+    publisher: PreparationPublisher | None = None,
 ) -> list[dict]:
     """Keep one preparation lane active until its workflow deadline."""
     plan: list[dict] = []
@@ -257,6 +259,8 @@ def prepare_source_lane(
         pending_reviews.intersection_update(film.cr_film_id for film in films)
     try:
         while True:
+            if publisher is not None:
+                publisher.check()
             pass_scan = max_scan
             if deep_scan_only and deadline_monotonic is not None:
                 # Re-read current priorities between short passes so fresh
@@ -295,13 +299,26 @@ def prepare_source_lane(
         # Source, deep-queue and negative-result events already have bounded
         # durable checkpoint intervals. Flushing every empty polling pass
         # defeats those intervals and floods main with operational commits.
-        pipeline.selected_sources.compact()
-        pipeline.state.persist_external("flush")
+        if publisher is None:
+            pipeline.selected_sources.compact()
+            pipeline.state.persist_external("flush")
     return plan
 
 
 def main() -> int:
     args = parser().parse_args()
+    default_scan = REPO_ROOT / "state/source-scan.json"
+    if args.mode == "prepare" and args.persist_git_state and args.state.resolve() in {
+        REPO_ROOT / "state/sync.json", default_scan,
+    }:
+        with PreparationPublisher(
+            REPO_ROOT, default_scan, REPO_ROOT / "manifests/selected-sources.jsonl",
+        ) as publisher:
+            return run(args, publisher)
+    return run(args)
+
+
+def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None) -> int:
     source_manifest_path = REPO_ROOT / "manifests/selected-sources.jsonl"
     if args.mode == "export-results":
         SelectedSourceStore(source_manifest_path).export_results(
@@ -347,10 +364,13 @@ def main() -> int:
             REPO_ROOT,
             tuple(persisted_extras),
         )
-        if args.persist_git_state
+        if args.persist_git_state and publisher is None
         else None
     )
-    state = StateStore(args.state, on_persist=persister)
+    state = (
+        PreparationScanState(args.state, publisher) if publisher is not None
+        else StateStore(args.state, on_persist=persister)
+    )
     if args.mode in {"upload", "continuous"}:
         released_claims = state.release_claims_from_other_run(
             os.environ.get("GITHUB_RUN_ID")
@@ -358,7 +378,10 @@ def main() -> int:
         if released_claims:
             print(f"released_orphaned_claims={released_claims}", flush=True)
     subtitle_queue = SubtitleQueue(subtitle_path)
-    selected_sources = SelectedSourceStore(source_manifest_path)
+    selected_sources = SelectedSourceStore(
+        source_manifest_path,
+        on_record=publisher.record_source if publisher is not None else None,
+    )
     if args.mode == 'prepare':
         recovered = recover_failed_sources(StateStore(default_state), selected_sources)
         if recovered and persister:
@@ -414,6 +437,7 @@ def main() -> int:
 
         upload_state = StateStore(default_state)
         backlog = exclude_uploaded_films(load_backlog(args.backlog), upload_state)
+        publication = {"publisher": publisher} if publisher is not None else {}
         if not deep_workers:
             plan = prepare_source_lane(
                 [pipeline],
@@ -422,6 +446,7 @@ def main() -> int:
                 max_scan=args.max_scan,
                 deadline_monotonic=deadline,
                 priority_film_ids=set(args.priority_film_id),
+                **publication,
             )
         else:
             fast_pipelines = [pipeline] + [
@@ -447,6 +472,7 @@ def main() -> int:
                     deadline_monotonic=deadline,
                     deep_scan_only=True,
                     priority_film_ids=priority_reviews,
+                    **publication,
                 )
 
             with ThreadPoolExecutor(max_workers=2) as executor:
@@ -457,6 +483,7 @@ def main() -> int:
                     fast_limit,
                     max_scan=args.max_scan,
                     deadline_monotonic=deadline,
+                    **publication,
                 )
                 deep_future = executor.submit(prepare_deep_lane)
                 plan = fast_future.result() + deep_future.result()
