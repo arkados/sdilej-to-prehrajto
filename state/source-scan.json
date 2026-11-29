@@ -163628,16 +163628,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13:titles-v1:0385a7209489ab38",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T13:24:42.764463+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:0385a7209489ab38",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:51:10.747237+00:00"
         },
         {
@@ -163646,6 +163636,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:0385a7209489ab38",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-11-29T17:03:20.412598+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:0385a7209489ab38",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-11-29T17:04:22.375681+00:00"
         }
       ]
     },
@@ -175892,13 +175892,6 @@
     "35405": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No searchable title after source URL normalization",
-          "attempted_at": "2026-11-24T21:30:22.999144+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -175917,6 +175910,13 @@
           "selection_policy": "compact-quality-v13:titles-v1:15cd46cb297fe367",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:52:25.971431+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:15cd46cb297fe367",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T17:04:34.223447+00:00"
         }
       ]
     },
@@ -368029,16 +368029,6 @@
     "35668": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:941ae4fe4d885c0c",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T01:40:26.589103+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:941ae4fe4d885c0c",
@@ -368051,6 +368041,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:941ae4fe4d885c0c",
           "reason": "Unrecognized search response; refusing empty result; title='Psychic School Wars 2012 online | Sdilej.cz'; bytes=191707; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T16:33:36.554370+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:941ae4fe4d885c0c",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-11-29T17:04:28.270835+00:00"
         }
       ]
     },
@@ -736987,5 +736987,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T17:04:20.395811+00:00"
+  "updated_at": "2026-11-29T17:04:34.223447+00:00"
 }
