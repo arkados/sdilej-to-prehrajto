@@ -7238,16 +7238,6 @@
     "23785": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T17:01:33.330285+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13",
@@ -7263,6 +7253,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-29T04:06:20.432791+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13",
+          "reason": "Candidate limit reached before verification completed",
+          "attempted_at": "2026-11-29T14:05:01.205272+00:00"
         }
       ]
     },
@@ -737143,5 +737140,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T14:04:39.245005+00:00"
+  "updated_at": "2026-11-29T14:05:01.205272+00:00"
 }
