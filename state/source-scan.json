@@ -342520,16 +342520,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13:titles-v1:66d95657fb02bbc0",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T13:03:39.742085+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:66d95657fb02bbc0",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:38:57.862880+00:00"
         },
         {
@@ -342538,6 +342528,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:66d95657fb02bbc0",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-11-29T15:53:29.679617+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:66d95657fb02bbc0",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-11-29T16:58:41.713617+00:00"
         }
       ]
     },
@@ -407945,16 +407945,6 @@
     "34628": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:111f17446debd00c",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T01:41:43.134591+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:111f17446debd00c",
@@ -407967,6 +407957,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:111f17446debd00c",
           "reason": "Unrecognized search response; refusing empty result; title='Aelita Queen Of Mars 1924 online | Sdilej.cz'; bytes=191728; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T15:56:31.658987+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:111f17446debd00c",
+          "reason": "Discovery deadline expired before search completed",
+          "attempted_at": "2026-11-29T16:58:43.796708+00:00"
         }
       ]
     },
@@ -465171,13 +465168,6 @@
     "35274": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No searchable title after source URL normalization",
-          "attempted_at": "2026-11-24T09:09:10.442871+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -465196,6 +465186,13 @@
           "selection_policy": "compact-quality-v13:titles-v1:77bdd941b1f76ad3",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:44:11.113331+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:77bdd941b1f76ad3",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T16:58:45.911290+00:00"
         }
       ]
     },
@@ -737007,5 +737004,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T16:58:41.221219+00:00"
+  "updated_at": "2026-11-29T16:58:45.911290+00:00"
 }
