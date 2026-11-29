@@ -66,6 +66,19 @@ def test_fast_audio_uses_only_remaining_budget(monkeypatch):
     assert timeouts == [12]
 
 
+def test_consensus_samples_share_one_deadline(monkeypatch):
+    offsets = []
+    detector = WhisperLanguageDetector(deep_review=True)
+
+    def detect_at(_url, offset, *, deadline):
+        offsets.append((offset, deadline))
+        return "cs", 0.9
+
+    monkeypatch.setattr(detector, "_detect_at", detect_at)
+    assert detector.detect_consensus("media", 6000, deadline=1234) == ("cs", 0.9)
+    assert offsets == [(1200, 1234), (2700, 1234), (4200, 1234)]
+
+
 def test_stuck_whisper_worker_is_killed_after_timeout(tmp_path) -> None:
     class FakeConnection:
         closed = False

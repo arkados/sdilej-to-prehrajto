@@ -22,10 +22,11 @@ from .ranking import (
     infer_video_codec,
     language_tier,
     quality_acceptable,
+    rank_candidates,
     resolution_rank,
 )
 from .security import redact, safe_url
-from .language import AudioSampleError, LanguageDetectionError
+from .language import AudioSampleError, LanguageDetectionError, WhisperLanguageDetector
 
 
 BASE_URL = "https://sdilej.cz"
@@ -47,6 +48,9 @@ PLAYER_URL_RE = re.compile(
     r"https://stream\d+\.sdilej\.cz/(?:sdilej_profi|download_free_stream)\.php\?[^\"'<> ]+",
     re.I,
 )
+FAST_REQUEST_TIMEOUT_SECONDS = 15
+FAST_MEDIA_PROBE_TIMEOUT_SECONDS = 20
+FAST_AUDIO_TIMEOUT_SECONDS = 40
 
 
 class SdilejError(RuntimeError):
@@ -342,25 +346,29 @@ class SdilejProvider:
         self.media_probe = media_probe
         self.discovery_throttle = discovery_throttle or DiscoveryThrottle()
 
-    @property
-    def _fast_deadline(self) -> float | None:
-        return self._discovery_deadline if self.fast_lane else None
-
-    def _fast_timeout(self, ceiling: float) -> float:
-        if self._fast_deadline is None:
+    def _verification_timeout(self, ceiling: float) -> float:
+        if self._discovery_deadline is None:
             return ceiling
-        remaining = self._fast_deadline - time.monotonic()
+        remaining = self._discovery_deadline - time.monotonic()
         if remaining <= 0:
-            raise DeepScanRequired("Fast discovery budget exhausted")
+            if self.fast_lane:
+                raise DeepScanRequired("Fast discovery budget exhausted")
+            raise SdilejError("Discovery deadline expired before verification completed")
         return min(remaining, ceiling)
 
     def _verify_candidate(self, film: Film, candidate: Candidate) -> Candidate | None:
         detail = parse_detail_html(self._get(candidate.url).text, candidate)
-        if self._fast_deadline is not None and self.media_probe is probe_media:
-            media = probe_media(detail.download_url, timeout=self._fast_timeout(60))
+        if self.media_probe is probe_media:
+            probe_limit = FAST_MEDIA_PROBE_TIMEOUT_SECONDS if self.fast_lane else 60
+            media = probe_media(detail.download_url, timeout=self._verification_timeout(probe_limit))
+            if self.fast_lane and not all(
+                media.get(key) for key in ("width", "height", "duration_sec")
+            ):
+                self._verification_timeout(probe_limit)
+                raise DeepScanRequired("Original media metadata needs deep review")
         else:
             media = self.media_probe(detail.download_url)
-        self._fast_timeout(60)
+        self._verification_timeout(60)
         detail.video_codec = media.get("video_codec") or detail.video_codec
         detail.width = int(media.get("width") or detail.width)
         detail.height = int(media.get("height") or detail.height)
@@ -382,16 +390,20 @@ class SdilejProvider:
             return None
         if not quality_acceptable(detail):
             return None
+        detector = self.language_detector
+        deadline = self._discovery_deadline
+        detect_options = {}
+        if deadline is not None:
+            if self.fast_lane:
+                detect_options["deadline"] = min(deadline, time.monotonic() + FAST_AUDIO_TIMEOUT_SECONDS)
+            elif isinstance(detector, WhisperLanguageDetector):
+                detect_options["deadline"] = deadline
         try:
-            if self._fast_deadline is None:
-                language, probability = self.language_detector.detect(detail.sample_url)
-            else:
-                language, probability = self.language_detector.detect(
-                    detail.sample_url, deadline=self._fast_deadline,
-                )
+            language, probability = detector.detect(detail.sample_url, **detect_options)
         except AudioSampleError:
-            if self._fast_deadline is not None:
+            if self.fast_lane and self._discovery_deadline is not None:
                 raise DeepScanRequired("Audio sampling requires deep review") from None
+            self._verification_timeout(60)
             if not detail.download_url or detail.sample_url == detail.download_url:
                 raise
             # A broken browser rendition does not invalidate the downloadable
@@ -399,14 +411,14 @@ class SdilejProvider:
             print(f"source_audio_fallback film_id={film.cr_film_id} "
                   f"source_id={candidate.source_id} endpoint=original", flush=True)
             detail.sample_url = detail.download_url
-            language, probability = self.language_detector.detect(detail.sample_url)
+            language, probability = detector.detect(detail.sample_url, **detect_options)
         hint = audio_language_hint(detail.filename)
         low_confidence = probability < self.minimum_language_probability
         resampled = False
         if low_confidence or (hint and language_tier(language) != language_tier(hint)):
-            if self._fast_deadline is not None:
+            if self.fast_lane and self._discovery_deadline is not None:
                 raise DeepScanRequired("Audio consensus requires deep review")
-            consensus = getattr(self.language_detector, "detect_consensus", None)
+            consensus = getattr(detector, "detect_consensus", None)
             if consensus:
                 # An intro with little speech is not evidence that the entire
                 # film is unverifiable. Sample dispersed sections just as for
@@ -417,6 +429,7 @@ class SdilejProvider:
                     detail.duration_sec,
                     initial=(language, probability),
                     preferred_language=hint,
+                    **detect_options,
                 )
         detail.audio_language = language
         detail.language_probability = probability
@@ -435,7 +448,7 @@ class SdilejProvider:
             # silently falls back to a lower quality tier.
             raise LowLanguageConfidence("Whisper language confidence is too low")
         detail.language_tier = language_tier(language)
-        self._fast_timeout(60)
+        self._verification_timeout(60)
         return detail
 
     def _get(
@@ -456,6 +469,7 @@ class SdilejProvider:
             return response
         throttle = self.discovery_throttle
         deadline = self._discovery_deadline
+        request_timeout = FAST_REQUEST_TIMEOUT_SECONDS if self.fast_lane else 45
         while True:
             with throttle.lock:
                 now = time.monotonic()
@@ -468,7 +482,7 @@ class SdilejProvider:
                     raise error_type("Discovery deadline expired before source request")
                 wait = next_request - now
                 if wait <= 0:
-                    timeout = 45 if deadline is None else min(45, deadline - now)
+                    timeout = request_timeout if deadline is None else min(request_timeout, deadline - now)
                     # Sessions are per worker. Reserve only the request start
                     # here so a stalled peer cannot hold the limiter.
                     self._last_discovery_request_at = throttle.last_request = now
@@ -487,7 +501,8 @@ class SdilejProvider:
                     if deadline is not None and throttle.rate_limit_until >= deadline:
                         raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget") from None
             raise SdilejError(f"Request failed for {safe_url(url)} (HTTP {status})") from None
-        self._fast_timeout(45)
+        if self.fast_lane:
+            self._verification_timeout(45)
         return response
 
     def search(self, query: str, quality: str | None = None) -> list[Candidate]:
@@ -569,6 +584,33 @@ class SdilejProvider:
                 rank = resolution_rank(candidate.width, candidate.height)
                 matched_by_rank.setdefault(rank, []).append(candidate)
 
+        def ordered_candidates(rank: int) -> list[Candidate]:
+            return sorted(
+                matched_by_rank[rank],
+                key=lambda item: (item.size_bytes or 0, item.source_id),
+            )
+
+        def verify_fast_matches() -> list[Candidate]:
+            nonlocal inspected
+            for rank in sorted(matched_by_rank, reverse=True):
+                for candidate in ordered_candidates(rank):
+                    self._verification_timeout(60)
+                    if self.max_candidates is not None and inspected >= self.max_candidates:
+                        raise DeepScanRequired("Candidate limit reached before verification completed")
+                    inspected += 1
+                    try:
+                        detail = self._verify_candidate(film, candidate)
+                    except (PremiumRequiredError, DeepScanRequired, DiscoveryBackoffActive):
+                        raise
+                    except (SdilejError, LanguageDetectionError, requests.RequestException):
+                        raise DeepScanRequired("Source verification needs deep review") from None
+                    if detail is not None:
+                        if not rank_candidates([detail]):
+                            raise DeepScanRequired("Source verification is inconclusive")
+                        return [detail]
+            matched_by_rank.clear()
+            return []
+
         titles = dict.fromkeys(
             item for item in film.titles if slugify(item)
         )
@@ -586,7 +628,8 @@ class SdilejProvider:
                 continue
             now = time.monotonic()
             if now >= deadline:
-                error_type = DeepScanRequired if self.max_candidates is not None else SdilejError
+                bounded_lane = self.fast_lane or self.max_candidates is not None
+                error_type = DeepScanRequired if bounded_lane else SdilejError
                 raise error_type("Discovery deadline expired before search completed")
             # A paused search must not consume the deep lane's time for checking
             # candidates from earlier results or a previous source checkpoint.
@@ -606,13 +649,23 @@ class SdilejProvider:
             except SdilejError as error:
                 if error.permanent:
                     raise
+                if self.fast_lane:
+                    raise DeepScanRequired("Source search needs deep review") from None
                 # Keep the candidates from valid pages when an alias fails.
                 search_failure = error
                 continue
             for candidate in results:
                 consider(candidate)
+            if self.fast_lane:
+                verified = verify_fast_matches()
+                if verified:
+                    return verified
         if previous_source is not None:
             consider(previous_source)
+        if self.fast_lane:
+            verified = verify_fast_matches()
+            if verified:
+                return verified
 
         if search_failure is not None:
             if not matched_by_rank:
@@ -636,15 +689,8 @@ class SdilejProvider:
             raise error_type("Discovery deadline expired before verification completed")
 
         for minimum_tier_rank in sorted(matched_by_rank, reverse=True):
-            ordered = sorted(
-                matched_by_rank[minimum_tier_rank],
-                key=lambda item: (
-                    item.size_bytes or 0,
-                    item.source_id,
-                ),
-            )
             unresolved_in_tier = False
-            for candidate in ordered:
+            for candidate in ordered_candidates(minimum_tier_rank):
                 if time.monotonic() >= deadline:
                     return finish_verification_deadline()
                 if self.max_candidates is not None and inspected >= self.max_candidates:
@@ -678,6 +724,8 @@ class SdilejProvider:
                     ):
                         continue
                 if not verification_completed:
+                    if time.monotonic() >= deadline:
+                        return finish_verification_deadline()
                     verification_failed = True
                     unresolved_in_tier = True
                     continue
@@ -717,7 +765,7 @@ class SdilejProvider:
         if not resolved:
             if not seen_sources:
                 self.empty_reason = "no_search_results"
-            elif not matched_by_rank:
+            elif not matched_by_rank and not inspected:
                 self.empty_reason = "no_matching_listing"
             else:
                 self.empty_reason = "media_rejected"

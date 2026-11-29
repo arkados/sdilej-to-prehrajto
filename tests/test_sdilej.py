@@ -438,7 +438,13 @@ def test_deep_checks_deadline_again_after_waiting_for_request_gap(monkeypatch):
     assert provider.discovery_throttle.last_request == 1000
 
 
-def test_fast_budget_is_shared_by_requests_and_media_probe(monkeypatch):
+@pytest.mark.parametrize("fast_lane,probe_timeout,request_timeouts", [
+    (True, 20, [15, 15]),
+    (False, 20, [45, 40, 30]),
+])
+def test_discovery_budget_is_shared_by_requests_and_media_probe(
+    monkeypatch, fast_lane, probe_timeout, request_timeouts,
+):
     clock = [100.0]
     timeouts = []
     monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
@@ -450,20 +456,98 @@ def test_fast_budget_is_shared_by_requests_and_media_probe(monkeypatch):
             return super().get(url)
 
     def slow_probe(_command, *, timeout, **_kwargs):
-        assert timeout == 20
+        assert timeout == probe_timeout
         clock[0] += timeout
         raise subprocess.TimeoutExpired("ffprobe", timeout)
 
     with monkeypatch.context() as context:
         context.setattr("sdilej_to_prehrajto.sdilej.subprocess.run", slow_probe)
         provider = SdilejProvider(
-            Session(), None, fast_lane=True,
-            max_candidates=3, discovery_timeout_seconds=50, request_gap_seconds=0,
+            Session(), None, fast_lane=fast_lane,
+            max_candidates=3 if fast_lane else None,
+            discovery_timeout_seconds=40 if fast_lane else 50, request_gap_seconds=0,
         )
-        with pytest.raises(DeepScanRequired, match="budget exhausted"):
+        error_type = DeepScanRequired if fast_lane else SdilejError
+        with pytest.raises(error_type, match="budget exhausted|deadline expired"):
             provider.discover(Film(1, "film", "Film", None, 2000, 100, "en"))
 
-    assert timeouts == [45, 40, 30]
+    assert timeouts == request_timeouts
+
+
+@pytest.mark.parametrize("rejected_first", [False, True])
+def test_fast_lane_returns_first_verified_source_before_other_queries(rejected_first):
+    session = FakeSession()
+    sampled = []
+
+    class Detector:
+        def detect(self, url, *, deadline):
+            assert deadline > 0
+            sampled.append(url)
+            return "en", 0.95
+
+    def probe(url):
+        if rejected_first and "id=10" in url:
+            return {"duration_sec": 1000}
+        return {}
+
+    provider = SdilejProvider(session, Detector(), media_probe=probe, fast_lane=True,
+                              max_candidates=3, request_gap_seconds=0)
+    film = Film(1, "film", "Film", "Another Title", 2000, 100, "en")
+    expected = "20" if rejected_first else "10"
+
+    assert [candidate.source_id for candidate in provider.discover(film)] == [expected]
+    assert sum("/s/" in url for url in session.seen_urls) == 1
+    assert len(sampled) == 1
+    assert f"id={expected}" in sampled[0]
+
+
+@pytest.mark.parametrize("phase", ["search", "sample"])
+def test_fast_lane_hands_off_first_candidate_problem(monkeypatch, phase):
+    session = FakeSession()
+    sampled = []
+
+    class Detector:
+        def detect(self, url, *, deadline):
+            sampled.append(url)
+            raise LanguageDetectionError("temporary failure")
+
+    provider = SdilejProvider(session, Detector(), media_probe=lambda _url: {},
+                              fast_lane=True, max_candidates=3, request_gap_seconds=0)
+    if phase == "search":
+        def fail_search(query):
+            session.seen_urls.append(query)
+            raise SdilejError("temporary failure")
+
+        monkeypatch.setattr(provider, "search_by_quality", fail_search)
+
+    film = Film(1, "film", "Film", "Another Title", 2000, 100, "en")
+    with pytest.raises(DeepScanRequired, match="needs deep review"):
+        provider.discover(film)
+
+    assert len(session.seen_urls) == (1 if phase == "search" else 2)
+    assert len(sampled) == (0 if phase == "search" else 1)
+
+
+def test_deep_lane_passes_deadline_to_whisper_and_consensus(monkeypatch):
+    detector = WhisperLanguageDetector(deep_review=True)
+    stages = []
+
+    def detect(_url, *, deadline):
+        stages.append(("initial", deadline))
+        return "cs", 0.4
+
+    def consensus(_url, _duration, *, deadline, **_options):
+        stages.append(("consensus", deadline))
+        return "cs", 0.95
+
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: 100)
+    monkeypatch.setattr(detector, "detect", detect)
+    monkeypatch.setattr(detector, "detect_consensus", consensus)
+    provider = SdilejProvider(FakeSession(), detector, media_probe=lambda _url: {},
+                              request_gap_seconds=0, discovery_timeout_seconds=30)
+
+    assert len(provider.discover(Film(1, "film", "Film", None, 2000, 100, "en"))) == 1
+    assert stages == [("initial", 130), ("consensus", 130)]
 
 
 def test_fast_uncertain_audio_hands_off_without_publishing(tmp_path):
@@ -557,7 +641,7 @@ def test_fast_manifest_is_consumable_before_slow_network_request_finishes(tmp_pa
         try:
             assert entered.wait(3)
             fast_result = executor.submit(fast.prepare_sources, [difficult, easy], 1)
-            assert fast_result.result(timeout=3)[0]["selected"]["source_id"] == "20"
+            assert fast_result.result(timeout=3)[0]["selected"]["source_id"] == "10"
             assert not slow_result.done()
 
             # Use the same remote manifest read and planner as the real uploader.
@@ -586,7 +670,7 @@ def test_fast_manifest_is_consumable_before_slow_network_request_finishes(tmp_pa
     assert resumed.prepare_sources([difficult, easy], 2, deep_scan_only=True) == []
     assert len(fast_provider.session.seen_urls) == visited
     assert not resumed.selected_sources.get(1)
-    assert resumed.selected_sources.get(2)["source_id"] == "20"
+    assert resumed.selected_sources.get(2)["source_id"] == "10"
     assert resumed.state.snapshot(1)["attempts"][-1]["status"] == "source_deep_scan_failed"
 
 
