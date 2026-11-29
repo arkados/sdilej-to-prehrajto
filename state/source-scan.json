@@ -17079,13 +17079,6 @@
     "33004": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2612d04bfde9b262",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-11-29T18:15:14.040992+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2612d04bfde9b262",
@@ -17098,6 +17091,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2612d04bfde9b262",
           "reason": "Discovery deadline expired before source request",
           "attempted_at": "2026-11-29T19:21:24.736030+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2612d04bfde9b262",
+          "reason": "Unrecognized search response; refusing empty result; title='Onibaba 1964 online | Sdilej.cz'; bytes=191455; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-11-29T20:21:24.387585+00:00"
         }
       ]
     },
@@ -736857,5 +736857,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T20:11:23.595979+00:00"
+  "updated_at": "2026-11-29T20:21:24.387585+00:00"
 }
