@@ -5,7 +5,7 @@ import pytest
 
 from sdilej_to_prehrajto.cli import prepare_source_batch, recover_failed_sources
 from sdilej_to_prehrajto.models import Film
-from sdilej_to_prehrajto.ranking import SELECTION_POLICY
+from sdilej_to_prehrajto.ranking import SELECTION_POLICY, SOURCE_SCAN_POLICY
 from sdilej_to_prehrajto.sources import SelectedSourceStore
 from sdilej_to_prehrajto.state import StateStore
 
@@ -108,7 +108,7 @@ def test_deep_workers_mix_new_escalations_with_eligible_retries(tmp_path):
     for film_id, status in [(1, "source_deep_scan_failed"), (2, "source_deep_scan_failed"),
                             (3, "source_deep_scan_needed"), (4, "source_deep_scan_needed")]:
         state.film(film_id)["attempts"] = [{
-            "status": status, "selection_policy": SELECTION_POLICY,
+            "status": status, "selection_policy": SOURCE_SCAN_POLICY,
             "attempted_at": f"2026-01-0{film_id}T00:00:00+00:00",
         }]
 

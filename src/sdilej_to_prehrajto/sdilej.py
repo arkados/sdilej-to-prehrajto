@@ -326,6 +326,7 @@ class SdilejProvider:
         discovery_timeout_seconds: float = 300,
         allow_unresolved_fallback: bool = False,
         fast_lane: bool = False,
+        catalog_selection: bool = False,
         prepare_deadline_monotonic: float | None = None,
         minimum_language_probability: float = 0.65,
         request_gap_seconds: float = 2.0,
@@ -338,6 +339,7 @@ class SdilejProvider:
         self.discovery_timeout_seconds = discovery_timeout_seconds
         self.allow_unresolved_fallback = allow_unresolved_fallback
         self.fast_lane = fast_lane
+        self.catalog_selection = catalog_selection
         self.prepare_deadline_monotonic = prepare_deadline_monotonic
         self._discovery_deadline: float | None = None
         self._last_discovery_request_at = float("-inf")
@@ -544,6 +546,37 @@ class SdilejProvider:
             self._get(candidate.url, session=session).text, candidate
         )
 
+    def _select_catalog_source(self, film: Film, matches: list[Candidate]) -> list[Candidate]:
+        if len(matches) > 1:
+            if any(not candidate.resolution_pixels for candidate in matches):
+                return []
+            matches = sorted(
+                matches,
+                key=lambda candidate: (
+                    resolution_rank(candidate.width, candidate.height),
+                    candidate.resolution_pixels,
+                ),
+                reverse=True,
+            )
+
+        for candidate in matches:
+            try:
+                detail = self.refresh_approved(candidate)
+                match = classify_candidate(film, detail.title, duration_sec=detail.duration_sec)
+                if match.tier not in (MatchTier.STRONG, MatchTier.SOLID):
+                    raise SdilejError("Catalog source detail did not confirm the film identity")
+            except (PremiumRequiredError, DeepScanRequired, DiscoveryBackoffActive):
+                raise
+            except SdilejError:
+                if self.fast_lane:
+                    raise DeepScanRequired("Catalog source availability needs deep review") from None
+                continue
+            detail.match_tier = match.tier
+            detail.match_evidence = match.evidence
+            detail.catalog_selected = True
+            return [detail]
+        return []
+
     def discover(self, film: Film, *, previous_source: Candidate | None = None) -> list[Candidate]:
         deadline = time.monotonic() + self.discovery_timeout_seconds
         if self.prepare_deadline_monotonic is not None:
@@ -566,10 +599,11 @@ class SdilejProvider:
         searched_slugs: set[str] = set()
         verification_failed = False
         inspected = 0
+        found_catalog_matches = False
 
-        def consider(candidate: Candidate) -> None:
+        def consider(candidate: Candidate) -> bool:
             if candidate.source_id in seen_sources:
-                return
+                return False
             seen_sources.add(candidate.source_id)
             matched = classify_candidate(film, candidate.title, duration_sec=candidate.duration_sec)
             if matched.reason == "wrong_runtime":
@@ -583,6 +617,8 @@ class SdilejProvider:
             if matched.tier in (MatchTier.STRONG, MatchTier.SOLID):
                 rank = resolution_rank(candidate.width, candidate.height)
                 matched_by_rank.setdefault(rank, []).append(candidate)
+                return True
+            return False
 
         def ordered_candidates(rank: int) -> list[Candidate]:
             return sorted(
@@ -618,10 +654,16 @@ class SdilejProvider:
             # Non-Latin titles can normalize to an empty path. Never interpret
             # the homepage (or a year-only search) as a film search result.
             raise SdilejError("No searchable title after source URL normalization")
-        queries = (
-            query for title in titles
-            for query in ((f"{title} {film.year}", title) if film.year else (title,))
-        )
+
+        def query_variants(title: str) -> tuple[str, ...]:
+            if not film.year:
+                return (title,)
+            with_year = f"{title} {film.year}"
+            if self.catalog_selection:
+                return title, with_year
+            return with_year, title
+
+        queries = (query for title in titles for query in query_variants(title))
         for query in queries:
             slug = slugify(query)
             if slug in searched_slugs:
@@ -654,8 +696,16 @@ class SdilejProvider:
                 # Keep the candidates from valid pages when an alias fails.
                 search_failure = error
                 continue
-            for candidate in results:
-                consider(candidate)
+            matches = [candidate for candidate in results if consider(candidate)]
+            if self.fast_lane and self.catalog_selection:
+                if len(matches) == 1:
+                    return self._select_catalog_source(film, matches)
+                raise DeepScanRequired("Catalog search needs source selection or another title")
+            if self.catalog_selection and matches and not found_catalog_matches:
+                found_catalog_matches = True
+                selected = self._select_catalog_source(film, matches)
+                if selected:
+                    return selected
             if self.fast_lane:
                 verified = verify_fast_matches()
                 if verified:

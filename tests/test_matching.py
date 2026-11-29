@@ -87,6 +87,7 @@ def test_rejects_shorter_cut_even_when_difference_is_under_twenty_percent() -> N
         (24064, "Synové hor", 1956, 92, 82, 4913),
         (21551, "Balada o vojákovi", 1959, 89, 85, 5054),
         (20410, "Oceán s Davidem Attenboroughem", 2025, 95, 84, 5036),
+        (29013, "S tímto prstenem", 2015, 105, 87, 5283),
         (29724, "Tumbbad", 2018, 113, 104, 6298),
         (32455, "Zločiny a poklesky", 1989, 107, 100, 5962),
         (14334, "Jmenuji se Khan", 2010, 165, 155, 9294),

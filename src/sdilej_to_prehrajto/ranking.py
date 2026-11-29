@@ -12,6 +12,7 @@ from .models import Candidate, Film, LanguageTier, MatchTier
 CZECH_CODES = {"cs", "cz", "ces", "cze", "czech"}
 SLOVAK_CODES = {"sk", "slk", "slo", "slovak"}
 SELECTION_POLICY = "compact-quality-v13"
+SOURCE_SCAN_POLICY = f"{SELECTION_POLICY}:catalog-v1"
 EFFICIENT_CODECS = {"av1", "h265", "hevc", "x265"}
 INEFFICIENT_CODECS = {"h264", "vc1"}
 
@@ -19,7 +20,7 @@ INEFFICIENT_CODECS = {"h264", "vc1"}
 def discovery_policy(film: Film) -> str:
     # Revisit films affected by catalog aliases or documented edition lengths.
     # The selection policy on already verified sources remains independent.
-    policy = SELECTION_POLICY
+    policy = SOURCE_SCAN_POLICY
     if any(t not in (film.title, film.original_title) or YEAR_RE.search(t) for t in film.titles):
         digest = hashlib.sha256(json.dumps(film.titles, ensure_ascii=False).encode()).hexdigest()
         policy += f":titles-v1:{digest[:16]}"
@@ -91,9 +92,14 @@ def rank_candidates(candidates: list[Candidate]) -> list[Candidate]:
         candidate
         for candidate in candidates
         if candidate.match_tier in (MatchTier.STRONG, MatchTier.SOLID)
-        and candidate.language_tier != LanguageTier.UNKNOWN
-        and candidate.width > 0
-        and quality_acceptable(candidate)
+        and (
+            candidate.catalog_selected
+            or (
+                candidate.language_tier != LanguageTier.UNKNOWN
+                and candidate.width > 0
+                and quality_acceptable(candidate)
+            )
+        )
     ]
     return sorted(
         acceptable,
@@ -130,6 +136,10 @@ def display_name(film: Film, candidate: Candidate, *, preserve_title: bool = Fal
     if not preserve_title and any(char.isalpha() for char in title) and not _has_latin_letter(title):
         title = next((alias for alias in film.titles if _has_latin_letter(alias)), title)
     base = f"{title} ({film.year})" if film.year else title
+    if candidate.catalog_selected:
+        if not (candidate.width or candidate.height):
+            return base
+        return f"{base} {resolution_label(candidate.width, candidate.height)}"
     base = f"{base} {resolution_label(candidate.width, candidate.height)}"
     original = (film.original_language or "").lower()
     if candidate.language_tier == LanguageTier.CZECH_AUDIO:

@@ -16,7 +16,7 @@ from .models import Film
 from .preparation_state import PreparationPublisher, PreparationScanState
 from .pipeline import MAX_PILOT_FILMS, SyncPipeline, plan_sha, write_plan, write_report
 from .prehrajto import login as login_prehrajto
-from .ranking import SELECTION_POLICY, discovery_policy
+from .ranking import SOURCE_SCAN_POLICY, discovery_policy
 from .sdilej import SdilejProvider, login as login_sdilej
 from .state import StateStore
 from .sources import SelectedSourceStore
@@ -140,7 +140,7 @@ def prepare_source_batch(
         source = sources.get(film.cr_film_id) or {}
         attempts = state.snapshot(film.cr_film_id).get("attempts") or []
         policy = discovery_policy(film)
-        changed_policy = policy != SELECTION_POLICY and (
+        changed_policy = policy != SOURCE_SCAN_POLICY and (
             not attempts or attempts[-1].get("selection_policy") != policy
         )
         return (
@@ -387,7 +387,9 @@ def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None)
         if recovered and persister:
             persister(state.path, 'flush')
     pipeline = SyncPipeline(
-        source_provider=SdilejProvider(source_session, WhisperLanguageDetector()),
+        source_provider=SdilejProvider(
+            source_session, WhisperLanguageDetector(), catalog_selection=args.mode == "prepare",
+        ),
         source_session=source_session,
         target_session=target_session,
         state=state,
@@ -424,6 +426,7 @@ def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None)
                         DEEP_DISCOVERY_TIMEOUT_SECONDS if deep else FAST_DISCOVERY_TIMEOUT_SECONDS
                     ),
                     fast_lane=not deep,
+                    catalog_selection=True,
                     prepare_deadline_monotonic=deadline,
                     allow_unresolved_fallback=deep,
                     discovery_throttle=pipeline.source_provider.discovery_throttle,

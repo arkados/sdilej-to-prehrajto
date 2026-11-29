@@ -104,6 +104,7 @@ class SyncPipeline:
                 "query": candidate.query,
                 "mime_type": candidate.mime_type,
                 "video_codec": candidate.video_codec,
+                "catalog_selected": candidate.catalog_selected,
                 "average_bitrate_mbps": candidate.average_bitrate_mbps,
                 "minimum_bitrate_mbps": minimum_bitrate_mbps(candidate),
                 "selection_policy": SELECTION_POLICY,

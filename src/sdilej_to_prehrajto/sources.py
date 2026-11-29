@@ -179,5 +179,6 @@ class SelectedSourceStore:
                 "filename": row.get("source_filename"),
                 "mime_type": row.get("mime_type"),
                 "video_codec": row.get("video_codec"),
+                "catalog_selected": row.get("catalog_selected", False),
             }
         )
