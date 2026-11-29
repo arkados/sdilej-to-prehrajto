@@ -79656,13 +79656,6 @@
     "32711": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No searchable title after source URL normalization",
-          "attempted_at": "2026-11-25T08:35:48.666553+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -79681,6 +79674,13 @@
           "selection_policy": "compact-quality-v13:titles-v1:c6be0a41581a38b5",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:59:40.904051+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:c6be0a41581a38b5",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T18:13:35.618204+00:00"
         }
       ]
     },
@@ -144296,16 +144296,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13:titles-v1:bddb8209f3a3ce34",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T13:37:58.340189+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:bddb8209f3a3ce34",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:57:58.955748+00:00"
         },
         {
@@ -144314,6 +144304,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:bddb8209f3a3ce34",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-11-29T18:12:30.039611+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:bddb8209f3a3ce34",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-11-29T18:13:26.169010+00:00"
         }
       ]
     },
@@ -736958,5 +736958,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T18:13:25.646296+00:00"
+  "updated_at": "2026-11-29T18:13:35.618204+00:00"
 }
