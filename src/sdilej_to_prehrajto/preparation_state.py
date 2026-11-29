@@ -56,12 +56,12 @@ def merge_source_rows(payload: str, updates: dict[int, SourceUpdate]) -> tuple[s
 
 def merge_scan_attempts(
     payload: str, updates: dict[int, list[dict]], handoffs: dict[int, str],
-) -> tuple[str, set[int]]:
+) -> tuple[str, dict[int, list[dict]]]:
     state = json.loads(payload)
     films = state["films"]
     changed = False
     latest = state.get("updated_at") or ""
-    accepted = set()
+    resolved = {}
     for film_id, arrivals in updates.items():
         row = films.setdefault(str(film_id), {"attempts": []})
         attempts = row.get("attempts", [])
@@ -70,20 +70,16 @@ def merge_scan_attempts(
             for item in [*attempts, *arrivals]
         }
         combined = sorted(unique.values(), key=lambda item: item.get("attempted_at", ""))[-3:]
-        if (
-            combined and film_id in handoffs
-            and combined[-1].get("attempted_at") == handoffs[film_id]
-            and combined[-1].get("status") == "source_deep_scan_needed"
-        ):
-            accepted.add(film_id)
+        if film_id in handoffs:
+            resolved[film_id] = combined
         if combined != attempts:
             row["attempts"] = combined
             latest = max(latest, *(item.get("attempted_at") or "" for item in combined))
             changed = True
     if not changed:
-        return payload, accepted
+        return payload, resolved
     state["updated_at"] = latest
-    return json.dumps(state, ensure_ascii=False, indent=2) + "\n", accepted
+    return json.dumps(state, ensure_ascii=False, indent=2) + "\n", resolved
 
 
 class PreparationPublisher:
@@ -100,6 +96,7 @@ class PreparationPublisher:
         self._sources: dict[int, SourceUpdate] = {}
         self._attempts: dict[int, list[dict]] = defaultdict(list)
         self._handoffs: dict[int, str] = {}
+        self._scan_resolutions: dict[int, tuple[str, list[dict]]] = {}
         self._scan_due: float | None = None
         self._scan_count = 0
         self._urgent = False
@@ -150,9 +147,9 @@ class PreparationPublisher:
                 self._urgent = True
             self._condition.notify_all()
 
-    def handoff_pending(self, film_id: int) -> bool:
+    def scan_status(self, film_id: int) -> tuple[bool, tuple[str, list[dict]] | None]:
         with self._condition:
-            return film_id in self._handoffs
+            return film_id in self._handoffs, self._scan_resolutions.pop(film_id, None)
 
     def _run(self, publish) -> None:
         try:
@@ -204,22 +201,30 @@ class PreparationPublisher:
                 self._scan_due = None
                 self._scan_count = 0
                 self._urgent = False
-            accepted = set()
+            resolved = {}
 
             def merge(payload: str) -> str:
-                nonlocal accepted
-                updated, accepted = merge_scan_attempts(payload, batch, handoffs)
+                nonlocal resolved
+                updated, resolved = merge_scan_attempts(payload, batch, handoffs)
                 return updated
 
             self.persister.publish_preparation_delta(
                 self.state_path, "deep_scan" if handoffs else "attempt", merge, lane="scan",
             )
+            outcomes = {}
             with self._condition:
-                for film_id in accepted:
-                    if self._handoffs.get(film_id) == handoffs[film_id]:
-                        del self._handoffs[film_id]
-            for film_id in handoffs:
-                outcome = "published" if film_id in accepted else "retained_remote"
+                for film_id, attempts in resolved.items():
+                    stamp = handoffs[film_id]
+                    if self._handoffs.get(film_id) != stamp:
+                        continue
+                    del self._handoffs[film_id]
+                    latest = attempts[-1]
+                    if latest.get("attempted_at") == stamp and latest.get("status") == "source_deep_scan_needed":
+                        outcomes[film_id] = "published"
+                    else:
+                        self._scan_resolutions[film_id] = (stamp, attempts)
+                        outcomes[film_id] = "retained_remote"
+            for film_id, outcome in outcomes.items():
                 print(f"deep_handoff_finished cr_film_id={film_id} outcome={outcome}", flush=True)
 
 
@@ -230,11 +235,29 @@ class PreparationScanState(StateStore):
         super().__init__(path)
         self.publisher = publisher
 
+    def _refresh_film(self, film_id: int) -> tuple[dict, bool]:
+        row = super().film(film_id)
+        pending, resolution = self.publisher.scan_status(film_id)
+        if resolution is not None:
+            stamp, attempts = resolution
+            latest = (row.get("attempts") or [{}])[-1]
+            # An old acknowledgement cannot replace attempts recorded
+            # locally after that handoff was queued.
+            if latest.get("attempted_at") == stamp and latest.get("status") == "source_deep_scan_needed":
+                row["attempts"] = attempts
+        return row, pending
+
+    def film(self, film_id: int) -> dict:
+        with self._lock:
+            row, _ = self._refresh_film(film_id)
+            return row
+
     def _save_attempt(self, film_id: int, event: str) -> None:
         self.publisher.record_attempt(film_id, self.film(film_id)["attempts"][-1])
 
     def deep_scan_ready(self, film_id: int, *, selection_policy: str, at: datetime | None = None) -> bool:
         with self._lock:
-            if self.publisher.handoff_pending(film_id):
+            _, pending = self._refresh_film(film_id)
+            if pending:
                 return False
             return super().deep_scan_ready(film_id, selection_policy=selection_policy, at=at)

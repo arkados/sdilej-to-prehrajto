@@ -1,4 +1,6 @@
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+import time
 import gzip
 import os
 import select
@@ -190,10 +192,10 @@ def test_preparation_deltas_preserve_concurrent_receipts_and_newer_source():
     first = {"status": "source_deep_scan_needed", "attempted_at": "2026-11-29T11:00:00+00:00"}
     second = {"status": "source_deep_scan_failed", "attempted_at": "2026-11-29T12:00:00+00:00"}
     state = {"schema_version": 1, "films": {"1": {"attempts": [second], "previous_target_id": "901"}}}
-    merged, accepted = merge_scan_attempts(json.dumps(state), {1: [first]}, {1: first["attempted_at"]})
-    assert not accepted
+    merged, resolved = merge_scan_attempts(json.dumps(state), {1: [first]}, {1: first["attempted_at"]})
+    assert resolved == {1: [first, second]}
     assert json.loads(merged)["films"]["1"] == {"attempts": [first, second], "previous_target_id": "901"}
-    assert merge_scan_attempts(merged, {1: [first]}, {}) == (merged, set())
+    assert merge_scan_attempts(merged, {1: [first]}, {}) == (merged, {})
 
 
 def queue_handoff(state, film):
@@ -328,3 +330,96 @@ def test_normal_prepare_entry_publishes_without_rewriting_worktree(tmp_path, mon
     assert cli.main() == 0
     assert (producer / MANIFEST).read_text() == ""
     assert SelectedSourceStore(clone(origin, tmp_path / "consumer") / MANIFEST).candidate(2).source_id == "123"
+
+
+@pytest.mark.parametrize("newer_local_handoff", [False, True])
+def test_remote_scan_result_after_non_fast_forward_updates_running_producer(
+    tmp_path, monkeypatch, preparation_repo, newer_local_handoff,
+):
+    origin = preparation_repo
+    producer = clone(origin, tmp_path / "producer")
+    other = clone(origin, tmp_path / "external")
+    film = Film(1, "slow", "Slow Film", None, 2000, 100, "en")
+    policy = discovery_policy(film)
+    old = "2026-11-29T12:00:00+00:00"
+    remote_time = "2026-11-29T12:10:00+00:00"
+    new = "2026-11-29T12:20:00+00:00"
+    local_times = iter([old, new])
+    monkeypatch.setattr("sdilej_to_prehrajto.state.now_iso", lambda: next(local_times))
+    ready_at = datetime.fromisoformat("2026-11-29T12:41:00+00:00")
+    before_ready = datetime.fromisoformat("2026-11-29T12:39:59+00:00")
+
+    first_started = Event()
+    allow_first = Event()
+    newer_push_started = Event()
+    allow_newer = Event()
+    first_rejected = Event()
+    real_run = subprocess.run
+    pushes = 0
+
+    def intercept(cmd, *args, **kwargs):
+        nonlocal pushes
+        scan_push = cmd[:2] == ["git", "push"] and current_thread().name == "_publish_scan"
+        if scan_push:
+            pushes += 1
+            if pushes == 1:
+                first_started.set()
+                assert allow_first.wait(10)
+            if pushes == 3:
+                newer_push_started.set()
+                assert allow_newer.wait(10)
+        result = real_run(cmd, *args, **kwargs)
+        if scan_push and pushes == 1 and result.returncode != 0:
+            first_rejected.set()
+        return result
+
+    monkeypatch.setattr("sdilej_to_prehrajto.git_state.subprocess.run", intercept)
+
+    def wait_for_latest(state, stamp):
+        deadline = time.monotonic() + 5
+        while time.monotonic() < deadline:
+            latest = state.snapshot(1)["attempts"][-1]
+            if latest["attempted_at"] == stamp:
+                return latest
+            time.sleep(0.01)
+        pytest.fail("The running preparation state did not adopt the durable scan result")
+
+    with PreparationPublisher(producer, producer / SCAN, producer / MANIFEST) as publisher:
+        running = PreparationScanState(producer / SCAN, publisher)
+        try:
+            queue_handoff(running, film)
+            assert first_started.wait(3)
+            remote_attempt = {
+                "attempted_at": remote_time,
+                "selection_policy": policy,
+                "status": "source_deep_scan_failed",
+            }
+            (other / SCAN).write_text(json.dumps({
+                "schema_version": 1, "films": {"1": {"attempts": [remote_attempt]}},
+            }))
+            git(other, "commit", "-am", "Concurrent deep result")
+            git(other, "push", "origin", "main")
+            if newer_local_handoff:
+                queue_handoff(running, film)
+            allow_first.set()
+            assert first_rejected.wait(3)
+
+            if newer_local_handoff:
+                assert newer_push_started.wait(5)
+                assert running.snapshot(1)["attempts"][-1]["attempted_at"] == new
+                assert not running.deep_scan_ready(1, selection_policy=policy, at=ready_at)
+            else:
+                assert wait_for_latest(running, remote_time) == remote_attempt
+                assert not running.deep_scan_ready(1, selection_policy=policy, at=before_ready)
+                assert running.deep_scan_ready(1, selection_policy=policy, at=ready_at)
+                assert running.deferred(1, selection_policy=policy, at=ready_at)
+        finally:
+            allow_first.set()
+            allow_newer.set()
+
+    reloaded = StateStore(clone(origin, tmp_path / "reloaded") / SCAN)
+    assert running.deep_scan_ready(1, selection_policy=policy, at=ready_at)
+    assert running.snapshot(1)["attempts"][-1] == reloaded.snapshot(1)["attempts"][-1]
+    assert reloaded.snapshot(1)["attempts"][-1]["attempted_at"] == (
+        new if newer_local_handoff else remote_time
+    )
