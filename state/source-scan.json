@@ -177701,16 +177701,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13:titles-v1:6d45dd22b54c27aa",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T13:29:39.769837+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:6d45dd22b54c27aa",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:53:27.767759+00:00"
         },
         {
@@ -177719,6 +177709,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6d45dd22b54c27aa",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-11-29T17:05:08.517440+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6d45dd22b54c27aa",
+          "reason": "Unrecognized search response; refusing empty result; title='The Thieves 2012 online | Sdilej.cz'; bytes=191539; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-11-29T17:05:36.042110+00:00"
         }
       ]
     },
@@ -224317,13 +224314,6 @@
     "35343": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No searchable title after source URL normalization",
-          "attempted_at": "2026-11-24T23:41:35.048535+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_matching_listing",
@@ -224342,6 +224332,13 @@
           "selection_policy": "compact-quality-v13:titles-v1:b615a7291977ec1e",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:54:07.124105+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b615a7291977ec1e",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T17:05:30.494239+00:00"
         }
       ]
     },
@@ -736985,5 +736982,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T17:05:26.183561+00:00"
+  "updated_at": "2026-11-29T17:05:36.042110+00:00"
 }
