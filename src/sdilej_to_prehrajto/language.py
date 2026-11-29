@@ -5,6 +5,7 @@ import os
 import subprocess
 import tempfile
 import threading
+import time
 from collections import defaultdict
 from multiprocessing.connection import Connection
 from pathlib import Path
@@ -101,7 +102,11 @@ class WhisperLanguageDetector:
                 process.kill()
             process.join(timeout=5)
 
-    def _start_worker(self) -> None:
+    @staticmethod
+    def _timeout(ceiling: float, deadline: float | None) -> float:
+        return ceiling if deadline is None else max(0, min(ceiling, deadline - time.monotonic()))
+
+    def _start_worker(self, deadline: float | None = None) -> None:
         context = multiprocessing.get_context("spawn")
         parent_connection, child_connection = context.Pipe()
         settings = {
@@ -120,17 +125,17 @@ class WhisperLanguageDetector:
         child_connection.close()
         self._worker_process = process
         self._worker_connection = parent_connection
-        message = self._receive_worker_message("Whisper model startup")
+        message = self._receive_worker_message("Whisper model startup", deadline)
         if message[0] != "ready":
             self._stop_worker()
             raise LanguageDetectionError(
                 f"Whisper model startup failed ({message[1]})"
             )
 
-    def _receive_worker_message(self, operation: str) -> tuple:
+    def _receive_worker_message(self, operation: str, deadline: float | None = None) -> tuple:
         assert self._worker_connection is not None
         try:
-            if not self._worker_connection.poll(self.inference_timeout_seconds):
+            if not self._worker_connection.poll(self._timeout(self.inference_timeout_seconds, deadline)):
                 self._stop_worker()
                 raise LanguageDetectionError(f"{operation} timed out")
             message = self._worker_connection.recv()
@@ -144,7 +149,7 @@ class WhisperLanguageDetector:
             raise LanguageDetectionError("Whisper worker returned invalid output")
         return message
 
-    def _transcribe(self, sample: Path) -> tuple[str, float]:
+    def _transcribe(self, sample: Path, deadline: float | None = None) -> tuple[str, float]:
         # Tests and callers may inject a lightweight model explicitly. Normal
         # production inference runs in a reusable child process with a hard
         # deadline because native Whisper code cannot be stopped by a thread.
@@ -158,7 +163,7 @@ class WhisperLanguageDetector:
         with self._worker_lock:
             if self._worker_process is None or not self._worker_process.is_alive():
                 self._stop_worker()
-                self._start_worker()
+                self._start_worker(deadline)
             assert self._worker_connection is not None
             try:
                 self._worker_connection.send(str(sample))
@@ -167,7 +172,7 @@ class WhisperLanguageDetector:
                 raise LanguageDetectionError(
                     "Whisper inference worker is unavailable"
                 ) from error
-            message = self._receive_worker_message("Whisper inference")
+            message = self._receive_worker_message("Whisper inference", deadline)
             if message[0] == "error":
                 self._stop_worker()
                 raise LanguageDetectionError(
@@ -178,13 +183,17 @@ class WhisperLanguageDetector:
                 raise LanguageDetectionError("Whisper worker returned invalid output")
             return str(message[1]), float(message[2])
 
-    def _detect_at(self, media_url: str, offset: int) -> tuple[str, float]:
+    def _detect_at(
+        self, media_url: str, offset: int, *, deadline: float | None = None,
+    ) -> tuple[str, float]:
         with tempfile.TemporaryDirectory() as temporary_directory:
             sample = Path(temporary_directory) / "sample.wav"
-            ffmpeg_timeout = max(
-                self.seconds + 30,
-                int(os.environ.get("WHISPER_FFMPEG_TIMEOUT_SECONDS", "120")),
+            ffmpeg_timeout = self._timeout(
+                max(self.seconds + 30, int(os.environ.get("WHISPER_FFMPEG_TIMEOUT_SECONDS", "120"))),
+                deadline,
             )
+            if ffmpeg_timeout <= 0:
+                raise AudioSampleError("Audio sampling budget exhausted")
             command = [
                 "ffmpeg",
                 "-y",
@@ -193,7 +202,7 @@ class WhisperLanguageDetector:
                 "-loglevel",
                 "error",
                 "-rw_timeout",
-                str(ffmpeg_timeout * 1_000_000),
+                str(max(1, int(ffmpeg_timeout * 1_000_000))),
                 "-ss",
                 str(offset),
                 "-t",
@@ -219,19 +228,20 @@ class WhisperLanguageDetector:
                 # Discovery handles this as a failed candidate. Suppress the
                 # original exception, whose command contains a session URL.
                 raise AudioSampleError(
-                    f"ffmpeg audio sampling timed out after {ffmpeg_timeout} seconds"
+                    f"ffmpeg audio sampling timed out after {ffmpeg_timeout:g} seconds"
                 ) from None
             if result.returncode != 0 or not sample.exists() or sample.stat().st_size == 0:
                 raise AudioSampleError("ffmpeg could not create an audio sample")
-            language, probability = self._transcribe(sample)
+            language, probability = self._transcribe(sample, deadline)
             if not language:
                 raise LanguageDetectionError("Whisper returned no language")
             return language, probability
 
-    def detect(self, media_url: str) -> tuple[str, float]:
-        return self._detect_at(
-            media_url, int(os.environ.get("WHISPER_SAMPLE_OFFSET", "180"))
-        )
+    def detect(self, media_url: str, *, deadline: float | None = None) -> tuple[str, float]:
+        offset = int(os.environ.get("WHISPER_SAMPLE_OFFSET", "180"))
+        if deadline is None:
+            return self._detect_at(media_url, offset)
+        return self._detect_at(media_url, offset, deadline=deadline)
 
     def detect_consensus(
         self,

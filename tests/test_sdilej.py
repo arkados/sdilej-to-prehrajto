@@ -1,12 +1,20 @@
+from concurrent.futures import ThreadPoolExecutor
+import json
+import subprocess
+from threading import Event
+
 import pytest
 import requests
 import traceback
 
+from sdilej_to_prehrajto.git_state import GitStatePersister
 from sdilej_to_prehrajto.language import AudioSampleError, LanguageDetectionError, WhisperLanguageDetector
 from sdilej_to_prehrajto.models import Candidate, Film, LanguageTier
-from sdilej_to_prehrajto.ranking import rank_candidates
+from sdilej_to_prehrajto.pipeline import SyncPipeline
+from sdilej_to_prehrajto.ranking import SELECTION_POLICY, discovery_policy, rank_candidates
 from sdilej_to_prehrajto.sdilej import (
     DeepScanRequired,
+    DiscoveryBackoffActive,
     DiscoveryThrottle,
     PremiumRequiredError,
     SdilejError,
@@ -17,6 +25,10 @@ from sdilej_to_prehrajto.sdilej import (
     parse_size,
     slugify,
 )
+
+from sdilej_to_prehrajto.sources import SelectedSourceStore
+from sdilej_to_prehrajto.state import StateStore
+from sdilej_to_prehrajto.subtitles import SubtitleQueue
 
 
 SEARCH_HTML = """
@@ -305,6 +317,206 @@ class FakeDetector:
     def detect(self, url: str) -> tuple[str, float]:
         self.seen.append(url)
         return ("cs", 0.99) if "id=20" in url else ("en", 0.99)
+
+
+def test_429_honors_retry_after_for_all_discovery_without_late_success_reset(monkeypatch):
+    clock = [100.0]
+    waits = []
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
+
+    def sleep(seconds):
+        waits.append(seconds)
+        clock[0] += seconds
+
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.sleep", sleep)
+    throttle = DiscoveryThrottle()
+
+    class LimitedSession(FakeSession):
+        def get(self, url, **_kwargs):
+            response = requests.Response()
+            response.url = url
+            response.status_code = 429
+            response.headers["Retry-After"] = "420"
+            return response
+
+    limited = SdilejProvider(LimitedSession(), None, discovery_throttle=throttle)
+
+    class LateSession(FakeSession):
+        def get(self, url, **kwargs):
+            with pytest.raises(SdilejError, match="HTTP 429"):
+                limited._get("https://sdilej.cz/10/film.mkv")
+            return super().get(url, **kwargs)
+
+    late = SdilejProvider(LateSession(), None, discovery_throttle=throttle)
+    healthy = SdilejProvider(FakeSession(), None, discovery_throttle=throttle)
+    film = Film(1, "film", "Film", None, 2000, 100, "en")
+    fast = SdilejProvider(
+        FakeSession(), None, discovery_throttle=throttle, fast_lane=True,
+        max_candidates=3, discovery_timeout_seconds=90,
+    )
+
+    assert late.search_by_quality("Film")
+    assert throttle.search_failures == 1
+    with pytest.raises(DiscoveryBackoffActive):
+        fast.discover(film)
+    assert fast.session.seen_urls == []
+    healthy._get("https://sdilej.cz/10/film.mkv")
+    assert waits == [2.0, 420.0]
+    healthy.search_by_quality("Film")
+    assert waits == [2.0, 420.0, 2.0]
+    assert throttle.search_failures == 0
+
+
+def test_fast_budget_is_shared_by_requests_and_media_probe(monkeypatch):
+    clock = [100.0]
+    timeouts = []
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
+
+    class Session(FakeSession):
+        def get(self, url, *, timeout):
+            timeouts.append(timeout)
+            clock[0] += 10
+            return super().get(url)
+
+    def slow_probe(_command, *, timeout, **_kwargs):
+        assert timeout == 20
+        clock[0] += timeout
+        raise subprocess.TimeoutExpired("ffprobe", timeout)
+
+    with monkeypatch.context() as context:
+        context.setattr("sdilej_to_prehrajto.sdilej.subprocess.run", slow_probe)
+        provider = SdilejProvider(
+            Session(), None, fast_lane=True,
+            max_candidates=3, discovery_timeout_seconds=50, request_gap_seconds=0,
+        )
+        with pytest.raises(DeepScanRequired, match="budget exhausted"):
+            provider.discover(Film(1, "film", "Film", None, 2000, 100, "en"))
+
+    assert timeouts == [45, 40, 30]
+
+
+def test_fast_uncertain_audio_hands_off_without_publishing(tmp_path):
+    class Detector:
+        def detect(self, _url, *, deadline):
+            assert deadline is not None
+            return "cs", 0.4
+
+        def detect_consensus(self, *_args, **_kwargs):
+            pytest.fail("The fast worker must leave audio consensus to a deep worker")
+
+    provider = SdilejProvider(
+        FakeSession(), Detector(), media_probe=lambda _url: {},
+        fast_lane=True, max_candidates=3, request_gap_seconds=0,
+    )
+    pipeline = SyncPipeline(
+        source_provider=provider, source_session=provider.session, target_session=None,
+        state=StateStore(tmp_path / "scan.json"),
+        selected_sources=SelectedSourceStore(tmp_path / "manifest.jsonl"),
+        subtitle_queue=SubtitleQueue(tmp_path / "subtitles.jsonl"),
+    )
+    film = Film(1, "film", "Film", None, 2000, 100, "en")
+    assert pipeline.prepare_sources([film], 1) == []
+    assert not pipeline.selected_sources.get(1)
+    assert pipeline.state.snapshot(1)["attempts"][-1]["status"] == "source_deep_scan_needed"
+    visited = len(provider.session.seen_urls)
+    assert pipeline.prepare_sources([film], 1) == []
+    assert len(provider.session.seen_urls) == visited
+
+
+def test_fast_manifest_is_consumable_before_slow_network_request_finishes(tmp_path):
+    def git(*args):
+        return subprocess.check_output(["git", *map(str, args)], stderr=subprocess.PIPE)
+
+    remote = tmp_path / "origin.git"
+    producer = tmp_path / "producer"
+    uploader = tmp_path / "uploader"
+    git("init", "--bare", "--initial-branch=main", remote)
+    git("clone", remote, producer)
+    git("-C", producer, "config", "user.name", "Test Uploader")
+    git("-C", producer, "config", "user.email", "uploader@example.test")
+    git("-C", producer, "commit", "--allow-empty", "-m", "Initialize production state")
+    git("-C", producer, "push", "origin", "main")
+    git("clone", remote, uploader)
+
+    entered = Event()
+    release = Event()
+
+    class SlowSession(FakeSession):
+        def get(self, *_args, **_kwargs):
+            entered.set()
+            assert release.wait(10)
+            raise requests.Timeout
+
+    class BoundedDetector(FakeDetector):
+        def detect(self, url, *, deadline=None):
+            assert deadline is not None
+            return super().detect(url)
+
+    def checkpointed_pipeline(workspace, provider, *, producer_lane=False):
+        manifest = workspace / "manifests/selected-sources.jsonl"
+        state_path = workspace / ("state/source-scan.json" if producer_lane else "state/sync.json")
+        persister = GitStatePersister(workspace, (manifest,)) if producer_lane else None
+        return SyncPipeline(
+            source_provider=provider, source_session=provider.session, target_session=None,
+            state=StateStore(state_path, on_persist=persister),
+            selected_sources=SelectedSourceStore(manifest),
+            subtitle_queue=SubtitleQueue(workspace / "plans/subtitle-followup.jsonl"),
+        )
+
+    throttle = DiscoveryThrottle()
+    fast_provider = SdilejProvider(
+        FakeSession(), BoundedDetector(), discovery_throttle=throttle,
+        fast_lane=True, max_candidates=3, discovery_timeout_seconds=90,
+        request_gap_seconds=0, media_probe=lambda _url: {},
+    )
+    slow_provider = SdilejProvider(
+        SlowSession(), None, discovery_throttle=throttle, request_gap_seconds=0,
+    )
+    fast = checkpointed_pipeline(producer, fast_provider, producer_lane=True)
+    slow = checkpointed_pipeline(producer, slow_provider, producer_lane=True)
+    slow.state = fast.state
+    slow.selected_sources = fast.selected_sources
+    difficult = Film(1, "slow", "Slow Film", None, 2000, 100, "en")
+    easy = Film(2, "film", "Film", None, 2000, 100, "en")
+    fast.state.record_attempt(1, {
+        "status": "source_deep_scan_needed", "selection_policy": discovery_policy(difficult),
+    })
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        slow_result = executor.submit(slow.prepare_sources, [difficult], 1, deep_scan_only=True)
+        try:
+            assert entered.wait(3)
+            fast_result = executor.submit(fast.prepare_sources, [difficult, easy], 1)
+            assert fast_result.result(timeout=3)[0]["selected"]["source_id"] == "20"
+            assert not slow_result.done()
+
+            # Use the same remote manifest read and planner as the real uploader.
+            upload_pipeline = checkpointed_pipeline(uploader, fast_provider)
+            manifest = GitStatePersister(uploader).read_remote_file("manifests/selected-sources.jsonl")
+            upload_pipeline.selected_sources.merge_jsonl(manifest)
+            assert upload_pipeline.build_plan([difficult, easy], 2, verified_only=True)[0][
+                "film"
+            ]["cr_film_id"] == 2
+            rows = [json.loads(line) for line in manifest.splitlines()]
+            assert [(row["cr_film_id"], row["selection_policy"]) for row in rows] == [
+                (2, SELECTION_POLICY)
+            ]
+            assert "sample_url" not in rows[0] and "download_url" not in rows[0]
+            assert not slow_result.done()
+        finally:
+            release.set()
+        assert slow_result.result(timeout=3) == []
+
+    fast.state.persist_external("flush")
+    restarted = tmp_path / "restarted"
+    git("clone", remote, restarted)
+    resumed = checkpointed_pipeline(restarted, fast_provider, producer_lane=True)
+    visited = len(fast_provider.session.seen_urls)
+    assert resumed.prepare_sources([difficult, easy], 2) == []
+    assert resumed.prepare_sources([difficult, easy], 2, deep_scan_only=True) == []
+    assert len(fast_provider.session.seen_urls) == visited
+    assert not resumed.selected_sources.get(1)
+    assert resumed.selected_sources.get(2)["source_id"] == "20"
+    assert resumed.state.snapshot(1)["attempts"][-1]["status"] == "source_deep_scan_failed"
 
 
 @pytest.mark.parametrize('strongest', [.730, .640])
