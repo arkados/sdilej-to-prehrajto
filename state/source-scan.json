@@ -16367,13 +16367,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
-          "attempted_at": "2026-11-29T14:51:05.728204+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search cooldown is active",
           "attempted_at": "2026-11-29T15:32:48.941922+00:00"
         },
         {
@@ -16382,6 +16375,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-11-29T16:08:40.062808+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-11-29T16:53:45.518909+00:00"
         }
       ]
     },
@@ -402551,16 +402551,6 @@
     "31815": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:14b683a509040a11",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T01:42:16.898453+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:14b683a509040a11",
@@ -402573,6 +402563,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:14b683a509040a11",
           "reason": "Unrecognized search response; refusing empty result; title='Joker Game 2015 online | Sdilej.cz'; bytes=191518; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T16:08:33.867411+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:14b683a509040a11",
+          "reason": "Unrecognized search response; refusing empty result; title='Joker Game 2015 online | Sdilej.cz'; bytes=191518; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-11-29T16:53:39.221001+00:00"
         }
       ]
     },
@@ -737010,5 +737007,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T16:43:37.235468+00:00"
+  "updated_at": "2026-11-29T16:53:45.518909+00:00"
 }
