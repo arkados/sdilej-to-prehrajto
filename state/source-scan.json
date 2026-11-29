@@ -502336,15 +502336,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-24T13:40:24.955634+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -502358,6 +502349,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-11-29T20:45:05.209179+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/iron-maze-1991/s/-6 (HTTP None)",
+          "attempted_at": "2026-11-29T23:24:44.858725+00:00"
         }
       ]
     },
@@ -736558,5 +736556,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T23:23:59.931989+00:00"
+  "updated_at": "2026-11-29T23:24:44.858725+00:00"
 }
