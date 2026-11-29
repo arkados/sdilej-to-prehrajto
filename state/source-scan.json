@@ -386891,16 +386891,6 @@
     "34696": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:382d6812b2920db1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T01:40:04.713972+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:382d6812b2920db1",
@@ -386913,6 +386903,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:382d6812b2920db1",
           "reason": "Unrecognized search response; refusing empty result; title='Chernobyl Zone Of Exclusion 2019 online | Sdilej.cz'; bytes=191875; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T16:23:35.636856+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:382d6812b2920db1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-11-29T16:59:47.793187+00:00"
         }
       ]
     },
@@ -538740,13 +538740,6 @@
     "35396": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No searchable title after source URL normalization",
-          "attempted_at": "2026-11-24T13:56:07.009611+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_matching_listing",
@@ -538765,6 +538758,13 @@
           "selection_policy": "compact-quality-v13:titles-v1:9883946f23c46cc4",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T01:46:58.758435+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:9883946f23c46cc4",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-11-29T16:59:46.215962+00:00"
         }
       ]
     },
@@ -737001,5 +737001,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-29T16:59:31.745776+00:00"
+  "updated_at": "2026-11-29T16:59:47.793187+00:00"
 }
