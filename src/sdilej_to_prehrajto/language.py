@@ -250,13 +250,15 @@ class WhisperLanguageDetector:
         *,
         initial: tuple[str, float] | None = None,
         preferred_language: str | None = None,
+        deadline: float | None = None,
     ) -> tuple[str, float]:
         """Resolve a filename/Whisper conflict from dispersed movie samples."""
         duration = max(int(duration_sec or 0), 900)
         fractions = (0.2, 0.45, 0.7) if self.deep_review else (0.25, 0.5, 0.75)
         offsets = [int(duration * fraction) for fraction in fractions]
+        detect_options = {"deadline": deadline} if deadline is not None else {}
         samples = ([initial] if initial else []) + [
-            self._detect_at(media_url, offset) for offset in offsets
+            self._detect_at(media_url, offset, **detect_options) for offset in offsets
         ]
         grouped: dict[str, list[float]] = defaultdict(list)
         for language, probability in samples:
