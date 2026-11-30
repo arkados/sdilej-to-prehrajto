@@ -400936,13 +400936,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/mayerling/s/-6 (HTTP None)",
-          "attempted_at": "2026-11-30T03:39:49.389668+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/mayerling/s/-6 (HTTP None)",
           "attempted_at": "2026-11-30T04:42:46.217850+00:00"
         },
         {
@@ -400954,6 +400947,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-30T06:13:39.748751+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-11-30T12:15:37.667077+00:00"
         }
       ]
     },
@@ -735955,5 +735955,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-30T12:10:35.667471+00:00"
+  "updated_at": "2026-11-30T12:15:37.667077+00:00"
 }
