@@ -21610,16 +21610,6 @@
     "22074": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-30T14:24:39.987013+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -21632,6 +21622,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-11-30T20:36:09.235126+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='A Jitra Jsou Zde Ticha online | Sdilej.cz'; bytes=191658; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-11-30T21:52:14.281529+00:00"
         }
       ]
     },
@@ -400562,16 +400559,6 @@
     "10996": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-30T14:44:20.113516+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -400584,6 +400571,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Mayerling 1968 online | Sdilej.cz'; bytes=191490; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-30T21:11:05.397099+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-11-30T21:52:36.814035+00:00"
         }
       ]
     },
@@ -735376,5 +735370,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-30T21:52:00.423529+00:00"
+  "updated_at": "2026-11-30T21:52:36.814035+00:00"
 }
