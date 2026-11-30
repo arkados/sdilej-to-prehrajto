@@ -541206,13 +541206,6 @@
     "32596": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-11-29T22:08:56.721994+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -541225,6 +541218,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Goddess Of Love 2015 online | Sdilej.cz'; bytes=191614; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-30T07:47:18.188731+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-11-30T10:10:15.607837+00:00"
         }
       ]
     },
@@ -736010,5 +736010,5 @@
       ]
     }
   },
-  "updated_at": "2026-11-30T10:10:00.556010+00:00"
+  "updated_at": "2026-11-30T10:10:15.607837+00:00"
 }
