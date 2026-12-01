@@ -169450,13 +169450,6 @@
     "14786": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Unrecognized search response; refusing empty result; title='Krakonos A Sklinkar Matej 1979 online | Sdilej.cz'; bytes=188723; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-11-22T14:32:07.843819+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "discovery_complete": true,
@@ -169474,6 +169467,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-27T11:57:47.242651+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-01T01:17:46.569004+00:00"
         }
       ]
     },
@@ -735175,5 +735175,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T01:17:42.390235+00:00"
+  "updated_at": "2026-12-01T01:17:46.569004+00:00"
 }
