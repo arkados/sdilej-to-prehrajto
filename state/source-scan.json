@@ -161153,16 +161153,6 @@
     "35287": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T08:51:14.251913+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -161175,6 +161165,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='White Roses 1910 online | Sdilej.cz'; bytes=189224; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-01T18:02:01.000344+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/white-roses-1910/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-01T19:05:45.804337+00:00"
         }
       ]
     },
@@ -733672,5 +733669,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T19:05:45.795180+00:00"
+  "updated_at": "2026-12-01T19:05:45.804337+00:00"
 }
