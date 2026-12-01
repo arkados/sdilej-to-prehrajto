@@ -21331,16 +21331,6 @@
     "32346": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-01T11:59:36.378153+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
@@ -21353,6 +21343,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-01T18:21:11.071804+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-01T19:35:00.243098+00:00"
         }
       ]
     },
@@ -160430,16 +160427,6 @@
     "30406": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T08:46:05.166921+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -160452,6 +160439,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/jethro-tulls-ian-anderson-thick-as-a-brick-live-in-iceland-2014/s/-6 (HTTP None)",
           "attempted_at": "2026-12-01T18:11:01.697169+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Jethro Tulls Ian Anderson Thick As A Brick Live In Iceland 2014 online | Sdilej.cz'; bytes=190211; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-01T19:35:00.242801+00:00"
         }
       ]
     },
@@ -343296,15 +343290,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-23T01:48:25.967234+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-25T08:47:36.428175+00:00"
         },
         {
@@ -343316,6 +343301,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-27T23:12:03.652157+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-01T19:35:01.181941+00:00"
         }
       ]
     },
@@ -733663,5 +733655,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T19:20:09.493410+00:00"
+  "updated_at": "2026-12-01T19:35:01.181941+00:00"
 }
