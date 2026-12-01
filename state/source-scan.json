@@ -466496,16 +466496,6 @@
     "9846": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T08:49:33.518803+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -466518,6 +466508,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Don Q online | Sdilej.cz'; bytes=188993; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-01T17:58:38.975260+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/don-q/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-01T19:03:40.707234+00:00"
         }
       ]
     },
@@ -733677,5 +733674,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T19:02:27.418425+00:00"
+  "updated_at": "2026-12-01T19:03:40.707234+00:00"
 }
