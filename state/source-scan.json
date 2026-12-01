@@ -562431,16 +562431,6 @@
     "20288": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T05:34:34.615748+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -562453,6 +562443,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Eye For An Eye 2025 online | Sdilej.cz'; bytes=189285; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-01T01:50:50.281004+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-01T02:58:48.174287+00:00"
         }
       ]
     },
@@ -735006,5 +735003,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T02:58:48.172601+00:00"
+  "updated_at": "2026-12-01T02:58:48.174287+00:00"
 }
