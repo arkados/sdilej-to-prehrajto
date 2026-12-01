@@ -311370,15 +311370,6 @@
     "22226": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T04:54:40.783573+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13",
@@ -311394,6 +311385,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-27T17:53:09.293162+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-01T13:54:46.867736+00:00"
         }
       ]
     },
@@ -734163,5 +734161,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-01T13:49:46.204384+00:00"
+  "updated_at": "2026-12-01T13:54:46.867736+00:00"
 }
