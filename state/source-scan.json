@@ -159033,16 +159033,6 @@
     "25301": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T09:38:00.631047+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -159055,6 +159045,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='James Bond The First 21 Years 1983 online | Sdilej.cz'; bytes=189600; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-02T10:06:28.170392+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='James Bond The First 21 Years 1983 online | Sdilej.cz'; bytes=189602; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-02T11:26:41.706876+00:00"
         }
       ]
     },
@@ -732445,5 +732442,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T11:16:45.677182+00:00"
+  "updated_at": "2026-12-02T11:26:41.706876+00:00"
 }
