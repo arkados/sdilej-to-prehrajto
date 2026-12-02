@@ -6526,13 +6526,6 @@
     "18607": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before source request",
-          "attempted_at": "2026-12-02T19:00:11.035695+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -6545,6 +6538,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/zootropolis-mesto-zvirat/s/-6 (HTTP None)",
           "attempted_at": "2026-12-02T19:52:05.340455+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-02T21:15:20.829897+00:00"
         }
       ]
     },
@@ -301244,13 +301244,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Candidate verification failed; no source was ruled out conclusively",
-          "attempted_at": "2026-12-02T17:44:38.541573+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-02T18:53:07.878282+00:00"
         },
@@ -301260,6 +301253,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-02T19:51:56.465547+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before verification completed",
+          "attempted_at": "2026-12-02T21:15:20.829364+00:00"
         }
       ]
     },
@@ -448959,13 +448959,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
-          "attempted_at": "2026-12-02T14:20:38.825009+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-02T17:47:07.749537+00:00"
         },
         {
@@ -448974,6 +448967,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-02T19:51:54.498034+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before verification completed",
+          "attempted_at": "2026-12-02T21:15:20.830728+00:00"
         }
       ]
     },
@@ -731651,5 +731651,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T21:13:57.982938+00:00"
+  "updated_at": "2026-12-02T21:15:20.830728+00:00"
 }
