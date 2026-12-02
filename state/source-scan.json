@@ -192777,16 +192777,6 @@
     "14729": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T10:00:57.128501+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -192799,6 +192789,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/going-postal-2008/s/-6 (HTTP None)",
           "attempted_at": "2026-12-02T19:55:50.993255+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Going Postal online | Sdilej.cz'; bytes=189140; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-02T22:15:09.900820+00:00"
         }
       ]
     },
@@ -492600,13 +492597,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/urmel-aus-dem-eis-2006/s/-6 (HTTP None)",
-          "attempted_at": "2026-12-02T17:07:00.032392+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Impyho Zazracny Ostrov 2006 online | Sdilej.cz'; bytes=189455; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-02T18:44:32.579541+00:00"
         },
@@ -492616,6 +492606,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/impyho-zazracny-ostrov/s/-6 (HTTP None)",
           "attempted_at": "2026-12-02T19:53:21.422606+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-02T22:15:09.145254+00:00"
         }
       ]
     },
@@ -731627,5 +731624,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T22:15:05.160296+00:00"
+  "updated_at": "2026-12-02T22:15:09.900820+00:00"
 }
