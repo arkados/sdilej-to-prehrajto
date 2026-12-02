@@ -159302,15 +159302,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-24T20:31:04.298499+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -159324,6 +159315,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-11-30T20:19:31.382662+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/pohadky-naruby/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-02T20:02:11.453349+00:00"
         }
       ]
     },
@@ -731705,5 +731703,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T20:01:56.700062+00:00"
+  "updated_at": "2026-12-02T20:02:11.453349+00:00"
 }
