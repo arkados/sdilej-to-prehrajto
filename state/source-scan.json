@@ -192747,13 +192747,6 @@
     "14729": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog source availability needs deep review",
-          "attempted_at": "2026-11-30T20:17:10.465813+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -192766,6 +192759,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Going Postal online | Sdilej.cz'; bytes=189140; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-02T22:15:09.900820+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Going Postal online | Sdilej.cz'; bytes=189138; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-02T23:23:45.722205+00:00"
         }
       ]
     },
@@ -648934,15 +648934,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-23T11:45:22.874392+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -648959,6 +648950,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T11:29:02.009676+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-02T23:23:47.083776+00:00"
         }
       ]
     },
@@ -731560,5 +731558,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T23:23:41.015193+00:00"
+  "updated_at": "2026-12-02T23:23:47.083776+00:00"
 }
