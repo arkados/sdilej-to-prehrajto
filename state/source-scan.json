@@ -21520,13 +21520,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
-          "attempted_at": "2026-12-02T03:23:15.965214+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-02T03:58:19.609502+00:00"
         },
         {
@@ -21535,6 +21528,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-02T04:35:01.834279+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-02T05:47:59.556050+00:00"
         }
       ]
     },
@@ -159911,16 +159911,6 @@
     "16989": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T09:36:38.463125+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -159933,6 +159923,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='The Cleaner 2015 online | Sdilej.cz'; bytes=189222; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-02T04:34:56.504343+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='The Cleaner 2015 online | Sdilej.cz'; bytes=189222; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-02T05:47:49.964765+00:00"
         }
       ]
     },
@@ -732868,5 +732865,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T05:42:49.272517+00:00"
+  "updated_at": "2026-12-02T05:47:59.556050+00:00"
 }
