@@ -6526,16 +6526,6 @@
     "18607": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-02T04:22:33.745673+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -6548,6 +6538,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-02T11:16:45.677182+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-02T12:02:45.717703+00:00"
         }
       ]
     },
@@ -162139,13 +162136,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='No Other Way To Say It 2017 online | Sdilej.cz'; bytes=189453; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-12-02T07:47:17.393281+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='No Other Way To Say It 2017 online | Sdilej.cz'; bytes=189453; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-02T09:56:27.329391+00:00"
         },
         {
@@ -162154,6 +162144,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='No Other Way To Say It 2017 online | Sdilej.cz'; bytes=189455; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-02T11:06:39.169130+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='No Other Way To Say It 2017 online | Sdilej.cz'; bytes=189455; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-02T12:02:45.334239+00:00"
         }
       ]
     },
@@ -732342,5 +732339,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-02T11:55:49.582764+00:00"
+  "updated_at": "2026-12-02T12:02:45.717703+00:00"
 }
