@@ -322176,16 +322176,6 @@
     "15050": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-26T13:31:43.172168+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13",
@@ -322198,6 +322188,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "Unrecognized search response; refusing empty result; title='Mutation On Mars 2021 online | Sdilej.cz'; bytes=191642; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-11-29T01:46:42.468445+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-03T23:46:49.658397+00:00"
         }
       ]
     },
@@ -728692,5 +728689,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T23:46:47.667968+00:00"
+  "updated_at": "2026-12-03T23:46:49.658397+00:00"
 }
