@@ -501906,13 +501906,6 @@
     "5816": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Candidate limit reached before verification completed",
-          "attempted_at": "2026-11-27T12:28:48.226381+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -501928,6 +501921,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-01T01:26:09.410815+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Vlci Lov 2022 online | Sdilej.cz'; bytes=189161; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-03T17:41:24.815801+00:00"
         }
       ]
     },
@@ -729209,5 +729209,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T17:37:24.377486+00:00"
+  "updated_at": "2026-12-03T17:41:24.815801+00:00"
 }
