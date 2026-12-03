@@ -6520,13 +6520,6 @@
     "18607": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search cooldown is active",
-          "attempted_at": "2026-12-03T00:43:52.292395+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_matching_listing",
@@ -6542,6 +6535,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Discovery deadline expired before source request",
           "attempted_at": "2026-12-03T07:21:41.712990+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-03T07:31:53.191473+00:00"
         }
       ]
     },
@@ -730475,5 +730475,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T07:26:45.934223+00:00"
+  "updated_at": "2026-12-03T07:31:53.191473+00:00"
 }
