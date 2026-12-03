@@ -313775,15 +313775,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-23T20:11:13.038726+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -313800,6 +313791,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T20:46:46.088028+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-03T14:56:12.211753+00:00"
         }
       ]
     },
@@ -447580,13 +447578,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
-          "attempted_at": "2026-12-03T11:23:55.105977+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-03T12:30:36.573869+00:00"
         },
         {
@@ -447595,6 +447586,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Discovery deadline expired before source request",
           "attempted_at": "2026-12-03T13:27:06.993076+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/policajt-v-africe/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-03T14:55:43.100956+00:00"
         }
       ]
     },
@@ -729584,5 +729582,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T14:52:12.211482+00:00"
+  "updated_at": "2026-12-03T14:56:12.211753+00:00"
 }
