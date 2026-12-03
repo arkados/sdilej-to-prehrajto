@@ -594382,13 +594382,6 @@
     "24473": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Request failed for https://sdilej.cz/divoka-krev-2002/s/-6 (HTTP None)",
-          "attempted_at": "2026-11-23T22:54:26.669253+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -594407,6 +594400,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T22:48:20.664610+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-03T19:46:28.971216+00:00"
         }
       ]
     },
@@ -729163,5 +729163,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T19:46:16.610678+00:00"
+  "updated_at": "2026-12-03T19:46:28.971216+00:00"
 }
