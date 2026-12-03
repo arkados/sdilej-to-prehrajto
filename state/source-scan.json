@@ -447280,13 +447280,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before source request",
-          "attempted_at": "2026-12-03T13:27:06.993076+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/policajt-v-africe/s/-6 (HTTP None)",
           "attempted_at": "2026-12-03T14:55:43.100956+00:00"
         },
@@ -447296,6 +447289,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-03T17:14:14.537665+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-03T18:44:24.551524+00:00"
         }
       ]
     },
@@ -729184,5 +729184,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T18:40:13.169909+00:00"
+  "updated_at": "2026-12-03T18:44:24.551524+00:00"
 }
