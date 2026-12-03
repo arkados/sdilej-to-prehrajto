@@ -147019,13 +147019,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before source request",
-          "attempted_at": "2026-12-03T13:01:57.894815+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='The Beatles The Making Of Sgt Pepper 1992 online | Sdilej.cz'; bytes=216034; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Invasion S02e01 2023 Krev A Zlato Ucitelka 2016 Ahsoka S01e08 Cz Dab Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
           "attempted_at": "2026-12-03T13:38:51.988009+00:00"
         },
@@ -147035,6 +147028,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='The Beatles The Making Of Sgt Pepper 1992 online | Sdilej.cz'; bytes=189749; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T15:01:15.589132+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-beatles-the-making-of-sgt-pepper-1992/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-03T17:15:16.661033+00:00"
         }
       ]
     },
@@ -353930,13 +353930,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='2 2019 online | Sdilej.cz'; bytes=189014; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-12-03T12:56:57.894456+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='2 2019 online | Sdilej.cz'; bytes=189014; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T13:55:07.204077+00:00"
         },
         {
@@ -353945,6 +353938,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='2 2019 online | Sdilej.cz'; bytes=189014; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T16:41:06.116914+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-03T17:15:32.307920+00:00"
         }
       ]
     },
@@ -729320,5 +729323,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T17:14:14.537665+00:00"
+  "updated_at": "2026-12-03T17:15:32.307920+00:00"
 }
