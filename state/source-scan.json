@@ -86105,13 +86105,6 @@
     "35360": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Request failed for https://sdilej.cz/az-zahrmi-2020/s/-6 (HTTP None)",
-          "attempted_at": "2026-11-23T22:01:52.947161+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -86130,6 +86123,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T22:42:20.656807+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-03T18:40:13.169909+00:00"
         }
       ]
     },
@@ -729184,5 +729184,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T18:39:13.889600+00:00"
+  "updated_at": "2026-12-03T18:40:13.169909+00:00"
 }
