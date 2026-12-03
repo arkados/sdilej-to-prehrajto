@@ -241874,15 +241874,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-23T21:09:00.088987+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -241899,6 +241890,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T21:38:00.659933+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-03T17:12:38.703888+00:00"
         }
       ]
     },
@@ -300091,13 +300089,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Candidate verification failed; no source was ruled out conclusively",
-          "attempted_at": "2026-12-03T12:27:14.335401+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/novy-svet/s/-6 (HTTP None)",
           "attempted_at": "2026-12-03T13:47:48.222093+00:00"
         },
@@ -300107,6 +300098,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Discovery deadline expired before search completed",
           "attempted_at": "2026-12-03T16:21:00.165068+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Candidate verification failed; no source was ruled out conclusively",
+          "attempted_at": "2026-12-03T17:12:40.075769+00:00"
         }
       ]
     },
@@ -607312,15 +607310,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-23T21:09:34.561357+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -607337,6 +607326,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T21:38:36.268281+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog source availability needs deep review",
+          "attempted_at": "2026-12-03T17:12:53.460782+00:00"
         }
       ]
     },
@@ -729349,5 +729345,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T17:12:23.546594+00:00"
+  "updated_at": "2026-12-03T17:12:53.460782+00:00"
 }
