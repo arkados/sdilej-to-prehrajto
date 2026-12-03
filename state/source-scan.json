@@ -177099,15 +177099,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-24T21:47:08.092171+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -177121,6 +177112,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Discovery deadline expired before source request",
           "attempted_at": "2026-11-30T23:55:36.767243+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/mammoth-2009/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-03T10:34:13.289930+00:00"
         }
       ]
     },
@@ -730032,5 +730030,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T10:34:02.452845+00:00"
+  "updated_at": "2026-12-03T10:34:13.289930+00:00"
 }
