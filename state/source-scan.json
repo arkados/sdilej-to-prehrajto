@@ -6523,13 +6523,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/zootropolis-mesto-zvirat/s/-6 (HTTP None)",
-          "attempted_at": "2026-12-03T08:27:02.508017+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Zootropolis Mesto Zvirat online | Sdilej.cz'; bytes=189390; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T09:43:53.802334+00:00"
         },
@@ -6539,6 +6532,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-03T10:49:06.910329+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-03T11:49:56.019313+00:00"
         }
       ]
     },
@@ -176839,16 +176839,6 @@
     "24105": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T11:31:20.914555+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -176861,6 +176851,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Bleeder 1999 online | Sdilej.cz'; bytes=189138; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T10:14:51.728271+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Bleeder 1999 online | Sdilej.cz'; bytes=189140; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-03T11:49:56.018968+00:00"
         }
       ]
     },
@@ -729955,5 +729952,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T11:49:55.378648+00:00"
+  "updated_at": "2026-12-03T11:49:56.019313+00:00"
 }
