@@ -339077,13 +339077,6 @@
     "25886": {
       "attempts": [
         {
-          "status": "source_discovery_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Unrecognized search response; refusing empty result; title='Prevrat 2007 online | Sdilej.cz'; bytes=188345; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-11-23T22:08:48.102275+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -339102,6 +339095,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T22:45:21.583257+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Fast discovery budget exhausted",
+          "attempted_at": "2026-12-03T19:19:20.910599+00:00"
         }
       ]
     },
@@ -729174,5 +729174,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T19:14:20.599008+00:00"
+  "updated_at": "2026-12-03T19:19:20.910599+00:00"
 }
