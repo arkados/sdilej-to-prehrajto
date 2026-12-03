@@ -147162,13 +147162,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before source request",
-          "attempted_at": "2026-12-03T07:46:51.199027+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='The Beatles The Making Of Sgt Pepper 1992 online | Sdilej.cz'; bytes=189747; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T08:51:27.454041+00:00"
         },
@@ -147178,6 +147171,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='The Beatles The Making Of Sgt Pepper 1992 online | Sdilej.cz'; bytes=189747; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T10:04:00.689383+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-beatles-the-making-of-sgt-pepper-1992/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-03T12:15:05.290006+00:00"
         }
       ]
     },
@@ -332463,15 +332463,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-23T18:26:17.688792+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -332488,6 +332479,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T19:15:09.425929+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-03T12:15:03.151565+00:00"
         }
       ]
     },
@@ -729945,5 +729943,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T12:15:00.423953+00:00"
+  "updated_at": "2026-12-03T12:15:05.290006+00:00"
 }
