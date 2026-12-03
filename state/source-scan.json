@@ -38311,13 +38311,6 @@
     "871": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Candidate limit reached before verification completed",
-          "attempted_at": "2026-11-27T11:32:35.627299+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -38333,6 +38326,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-01T00:02:44.351569+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Mars Express 2023 online | Sdilej.cz'; bytes=189245; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-03T14:25:16.174158+00:00"
         }
       ]
     },
@@ -729620,5 +729620,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T14:10:14.324558+00:00"
+  "updated_at": "2026-12-03T14:25:16.174158+00:00"
 }
