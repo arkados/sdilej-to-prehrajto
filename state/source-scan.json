@@ -6516,16 +6516,6 @@
     "18607": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-03T12:31:02.139236+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -6538,6 +6528,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-03T19:09:19.984863+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-03T20:00:16.559273+00:00"
         }
       ]
     },
@@ -21483,16 +21480,6 @@
     "22074": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-03T12:34:47.358814+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -21505,6 +21492,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-03T18:59:28.797794+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-03T20:00:10.867443+00:00"
         }
       ]
     },
@@ -447184,13 +447178,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/policajt-v-africe/s/-6 (HTTP None)",
-          "attempted_at": "2026-12-03T14:55:43.100956+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-03T17:14:14.537665+00:00"
         },
@@ -447200,6 +447187,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-03T18:44:24.551524+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Candidate verification failed; no source was ruled out conclusively",
+          "attempted_at": "2026-12-03T20:00:07.051802+00:00"
         }
       ]
     },
@@ -729021,5 +729015,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T19:58:00.437850+00:00"
+  "updated_at": "2026-12-03T20:00:16.559273+00:00"
 }
