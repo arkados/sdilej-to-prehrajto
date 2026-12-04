@@ -6509,13 +6509,6 @@
     "18607": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before source request",
-          "attempted_at": "2026-12-04T17:49:56.333058+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -6528,6 +6521,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-04T19:31:13.665818+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/zootopia-2016/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-04T20:51:06.001794+00:00"
         }
       ]
     },
@@ -727223,5 +727223,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T20:50:58.003466+00:00"
+  "updated_at": "2026-12-04T20:51:06.001794+00:00"
 }
