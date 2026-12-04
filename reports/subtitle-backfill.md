@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T09:23:03.331381+00:00
+Poslední aktualizace (UTC): 2026-12-04T09:23:14.213810+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2290,7 +2290,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Tales of Halloween (2015) SD CZ Titulky](https://prehraj.to/tales-of-halloween-2015-sd-cz-titulky-mp4/cc836cc47e762493) (ID 29736454) | [Sdílej 13554704](https://sdilej.cz/13554704/tales.of.halloween.2015.web-dl.x264-rarbg.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:07:28.471187+00:00 |
 | [Tallulah (2016) 720p CZ Titulky](https://prehraj.to/tallulah-2016-720p-cz-titulky-mkv/26692e31a3b5f805) (ID 30533248) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.748277+00:00 |
 | [Tamasha (2015) SD CZ Titulky](https://prehraj.to/tamasha-2015-sd-cz-titulky-mp4/e11ceddd4b37b21a) (ID 30481928) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.748076+00:00 |
-| [Tanec s vlky (1990) 1080p CZ Titulky](https://prehraj.to/tanec-s-vlky-1990-1080p-cz-titulky-mkv/7db493d40ae81eff) (ID 29181024) | [Sdílej 24747285](https://sdilej.cz/24747285/tanec-s-vlky-1990-cz.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:26:07.427956+00:00 |
+| [Tanec s vlky (1990) 1080p CZ Titulky](https://prehraj.to/tanec-s-vlky-1990-1080p-cz-titulky-mkv/7db493d40ae81eff) (ID 29181024) | [Sdílej 24747285](https://sdilej.cz/24747285/tanec-s-vlky-1990-cz.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:23:14.213685+00:00 |
 | [Tanec s vášní: Rozbal to! (2008) 1080p CZ Titulky](https://prehraj.to/tanec-s-vasni-rozbal-to-2008-1080p-cz-titulky-mp4/c1fb415aa63333fe) (ID 30582208) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.748609+00:00 |
 | [Tanec v temnotách (2000) SD CZ Titulky](https://prehraj.to/tanec-v-temnotach-2000-sd-cz-titulky-avi/85ee678592491076) (ID 29182720) | [Sdílej 11741516](https://sdilej.cz/11741516/tanec-v-temnotach-deneuve-2000-cz-titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:26:32.781142+00:00 |
 | [Tanki (2018) 720p CZ Titulky](https://prehraj.to/tanki-2018-720p-cz-titulky-mkv/a76b365e67195443) (ID 30966460) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.754921+00:00 |
