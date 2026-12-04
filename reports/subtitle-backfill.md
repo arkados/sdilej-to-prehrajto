@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-04T09:25:53.586835+00:00
+Poslední aktualizace (UTC): 2026-12-04T09:26:03.501301+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -361,7 +361,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Bílá odvaha (2024) 1080p CZ Titulky](https://prehraj.to/bila-odvaha-2024-1080p-cz-titulky-mkv/580fd5d7eceff25f) (ID 30902819) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.752282+00:00 |
 | [Bílá vrána (2018) 1080p CZ Titulky](https://prehraj.to/bila-vrana-2018-1080p-cz-titulky-mkv/12b66300926a393b) (ID 29805290) | [Sdílej 12786760](https://sdilej.cz/12786760/bila-vrana-the-white-crow-2018-1080p-x264-cz-dabing.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:19:37.591737+00:00 |
 | [Bílý tygr (2021) 1080p CZ Titulky](https://prehraj.to/bily-tygr-2021-1080p-cz-titulky-mp4/66f66a35b222fcfd) (ID 30037338) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.745374+00:00 |
-| [Být či nebýt (1942) 1080p CZ Titulky](https://prehraj.to/byt-ci-nebyt-1942-1080p-cz-titulky-mkv/ede885353090d3eb) (ID 29212505) | [Sdílej 34501012](https://sdilej.cz/34501012/byt-ci-nebyt-1942-cz-titulky-1080p-fhd.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T02:28:45.992093+00:00 |
+| [Být či nebýt (1942) 1080p CZ Titulky](https://prehraj.to/byt-ci-nebyt-1942-1080p-cz-titulky-mkv/ede885353090d3eb) (ID 29212505) | [Sdílej 34501012](https://sdilej.cz/34501012/byt-ci-nebyt-1942-cz-titulky-1080p-fhd.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:26:03.501189+00:00 |
 | [Bělyj tigr (2012) 720p CZ Titulky](https://prehraj.to/belyj-tigr-2012-720p-cz-titulky-mp4/4ae43e0bf7fe3242) (ID 29981131) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.745092+00:00 |
 | [CUBE (2021) 1080p CZ Titulky](https://prehraj.to/cube-2021-1080p-cz-titulky-mkv/ed60260e5cf3ce9c) (ID 30466134) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.747962+00:00 |
 | [Cabin Fever (2016) 720p CZ Titulky](https://prehraj.to/cabin-fever-2016-720p-cz-titulky-mkv/7bea019354ada034) (ID 30433338) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-04T09:13:32.747678+00:00 |
