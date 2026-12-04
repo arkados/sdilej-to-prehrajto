@@ -21246,13 +21246,6 @@
     "32346": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
-          "reason": "Source search cooldown is active",
-          "attempted_at": "2026-12-03T21:33:31.620755+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -21268,6 +21261,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
           "reason": "Source search needs deep review",
           "attempted_at": "2026-12-04T04:43:11.096685+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-04T05:34:02.457434+00:00"
         }
       ]
     },
@@ -396137,13 +396137,6 @@
     "10996": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before source request",
-          "attempted_at": "2026-12-04T03:18:55.964212+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -396156,6 +396149,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Discovery deadline expired before search completed",
           "attempted_at": "2026-12-04T04:43:54.751450+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Mayerling 1968 online | Sdilej.cz'; bytes=189180; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-04T05:34:02.457161+00:00"
         }
       ]
     },
@@ -728271,5 +728271,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-04T05:34:01.749717+00:00"
+  "updated_at": "2026-12-04T05:34:02.457434+00:00"
 }
