@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T01:36:33.728170+00:00
+Poslední aktualizace (UTC): 2026-12-05T01:36:44.682184+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1813,7 +1813,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 113. Dů
 | [Popeye's Revenge (2025) 1080p CZ Titulky](https://prehraj.to/popeye-s-revenge-2025-1080p-cz-titulky-mkv/5a471340e717fe3b) (ID 31369557) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.355597+00:00 |
 | [Porco Rosso (1992) 1080p CZ Titulky](https://prehraj.to/porco-rosso-1992-1080p-cz-titulky-mkv/9dad0ee34af177f9) (ID 29336328) | [Sdílej 32535114](https://sdilej.cz/32535114/-animerg-porco-rosso-1992-crimson-pig-multi-audio-1080p-x265-pseudo-.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:17:40.376059+00:00 |
 | [Pornfluenceři (2022) 1080p CZ Titulky](https://prehraj.to/pornfluenceri-2022-1080p-cz-titulky-mp4/6a1bea1b087140af) (ID 30893748) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.349570+00:00 |
-| [Pornografický vztah (1999) SD CZ Titulky](https://prehraj.to/pornograficky-vztah-1999-sd-cz-titulky-mp4/12be045773f1af37) (ID 29381772) | [Sdílej 33315588](https://sdilej.cz/33315588/1999-pornograficky-vztah-drama-romanticky-psychologicky-77-francie-svycarsko-belgie-lucembursko-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T20:26:45.566677+00:00 |
+| [Pornografický vztah (1999) SD CZ Titulky](https://prehraj.to/pornograficky-vztah-1999-sd-cz-titulky-mp4/12be045773f1af37) (ID 29381772) | [Sdílej 33315588](https://sdilej.cz/33315588/1999-pornograficky-vztah-drama-romanticky-psychologicky-77-francie-svycarsko-belgie-lucembursko-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:36:44.682057+00:00 |
 | [Porodní bába (2015) SD CZ Titulky](https://prehraj.to/porodni-baba-2015-sd-cz-titulky-avi/2721f55c52d5baec) (ID 30250814) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.342857+00:00 |
 | [Pose (2026) 1080p CZ Titulky](https://prehraj.to/pose-2026-1080p-cz-titulky-mkv/16f6fc58a043cce6) (ID 30417731) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.344150+00:00 |
 | [Posedlá kontrolou (2025) 1080p CZ Titulky](https://prehraj.to/posedla-kontrolou-2025-1080p-cz-titulky-mp4/cb9490a669054a3a) (ID 29747271) | [Sdílej 30831027](https://sdilej.cz/30831027/control-freak-2025-cz-titulky-v-obraze.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:11:55.755189+00:00 |
