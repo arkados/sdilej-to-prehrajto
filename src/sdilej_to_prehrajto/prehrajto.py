@@ -440,12 +440,35 @@ def upload_present_after_baseline(
     )
 
 
+def accepted_gateway_response(response):
+    if response.status_code not in (200, 201):
+        return False
+    headers = getattr(response, "headers", {})
+    content_type = headers.get("Content-Type", "").lower()
+    if "text/html" in content_type:
+        return False
+    if "application/json" in content_type:
+        payload = response.json()
+        if not isinstance(payload, dict):
+            return False
+        files = payload.get("files", [])
+        records = [payload, *(files if isinstance(files, list) else [])]
+        for record in records:
+            if isinstance(record, dict) and (
+                record.get("error") or record.get("errors") or record.get("success") is False
+                or record.get("status") in ("error", "failed", "fail")
+            ):
+                return False
+    return True
+
+
 @dataclass(frozen=True)
 class UploadResult:
     video_id: str
     size_bytes: int
     source_bytes_read: int
     completed: bool = True
+    http_status: int | None = None
 
 
 def relay_upload(
@@ -456,6 +479,8 @@ def relay_upload(
     description: str = "",
     *,
     on_prepared: Callable[[str, int], None] | None = None,
+    on_allocating: Callable[[], None] | None = None,
+    require_gateway_receipt: bool = False,
     upload_requester: Callable[..., requests.Response] | None = None,
     stall_timeout_seconds: float = 300,
     monitor_interval_seconds: float = 10,
@@ -473,7 +498,7 @@ def relay_upload(
     mime_type = candidate.mime_type or mimetypes.guess_type(upload_name)[0]
     mime_type = mime_type or "application/octet-stream"
 
-    baseline_count = uploaded_video_count(target_session)
+    baseline_count = None if require_gateway_receipt else uploaded_video_count(target_session)
     source_response = source_session.get(
         candidate.download_url,
         headers={
@@ -492,6 +517,8 @@ def relay_upload(
                 f"Source download returned HTTP {source_response.status_code}"
             )
         size = response_total_size(source_response)
+        if on_allocating:
+            on_allocating()
         video_id, prepared = prepare_video(
             target_session,
             upload_name=upload_name,
@@ -548,7 +575,7 @@ def relay_upload(
                     ) from upload_result["error"]
                 response = upload_result["response"]
                 break
-            if reader.position < size:
+            if require_gateway_receipt or reader.position < size:
                 if time.monotonic() - reader.last_progress_at >= stall_timeout_seconds:
                     raise PrehrajtoError(
                         "Relay upload made no progress before timeout",
@@ -598,6 +625,10 @@ def relay_upload(
                 f"Source ended after {reader.position} of {size} bytes",
                 target_video_id=video_id,
             )
+        if require_gateway_receipt:
+            if not accepted_gateway_response(response):
+                raise PrehrajtoError("Gateway rejected upload receipt", target_video_id=video_id)
+            return UploadResult(video_id, size, reader.position, http_status=response.status_code)
         rename_video(target_session, video_id, display_name)
         confirmation_deadline = time.monotonic() + confirmation_timeout_seconds
         while not upload_confirmed_after_baseline(

@@ -11,6 +11,8 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Callable
 
+import requests
+
 from .models import Candidate, Film, LanguageTier
 from .prehrajto import (
     PrehrajtoError,
@@ -169,6 +171,13 @@ class SyncPipeline:
             # all upload shards receive runnable work from farther in the queue.
             if self.state.actively_claimed(film.cr_film_id):
                 continue
+            if verified_only:
+                checkpoint = self.state.snapshot(film.cr_film_id)
+                if not checkpoint.get("prepared") and (
+                    checkpoint.get("allocation_intent") or checkpoint.get("previous_target_id")
+                    or any(attempt.get("target_video_id") for attempt in checkpoint.get("attempts", ()))
+                ):
+                    continue
             cached = self.selected_sources.candidate(film.cr_film_id)
             if self.state.deferred(
                 film.cr_film_id,
@@ -516,6 +525,14 @@ class SyncPipeline:
             prepared = checkpoint.get("prepared")
             if prepared:
                 video_id = str(prepared["target_video_id"])
+                if receipt := prepared.get("transfer_receipt"):
+                    upload = self._upload_record(
+                        row, candidate, video_id=video_id, size_bytes=int(prepared["size_bytes"]),
+                        completion_evidence="relay_completed",
+                    )
+                    upload["transfer_receipt"] = receipt
+                    self._finish_success(film, candidate, row, upload, target_session)
+                    continue
                 name = row["display_name"]
                 # The portal's title search can time out even when the first
                 # page visibly confirms the exact completed upload.
@@ -565,48 +582,13 @@ class SyncPipeline:
                         },
                     )
                 continue
-            existing_name = row["display_name"]
-            try:
-                existing_video_id = self._target_id_by_name(target_session, existing_name)
-                if not existing_video_id and existing_name == display_name(film, candidate):
-                    legacy_name = display_name(film, candidate, preserve_title=True)
-                    if legacy_name != existing_name:
-                        existing_name = legacy_name
-                        existing_video_id = self._target_id_by_name(target_session, existing_name)
-            except PrehrajtoError:
-                self.state.record_attempt(film.cr_film_id, {
-                    "status": "target_lookup_failed", "permanent": False,
-                    "source_id": candidate.source_id,
-                    "reason": "Existing target lookup failed; upload deferred",
-                })
-                continue
-            if existing_video_id:
-                if self._existing_target_complete(
-                    target_session, existing_video_id, existing_name
-                ):
-                    upload = self._upload_record(
-                        row,
-                        candidate,
-                        video_id=existing_video_id,
-                        size_bytes=int(candidate.size_bytes or 0),
-                        completion_evidence="reconciled_existing_film",
-                    )
-                    self._finish_success(film, candidate, row, upload, target_session)
-                else:
-                    self.state.record_target_processing(
-                        film.cr_film_id,
-                        video_id=existing_video_id,
-                        size=int(candidate.size_bytes or 0),
-                        source_id=candidate.source_id,
-                    )
-                continue
             if not prepared:
                 previous_id = checkpoint.get("previous_target_id") or next((attempt.get("target_video_id") for attempt in reversed(checkpoint.get("attempts", [])) if attempt.get("target_video_id")), None)
-                if previous_id:
+                if previous_id or checkpoint.get("allocation_intent"):
                     self.state.record_attempt(film.cr_film_id, {
                         "status": "target_requires_review", "permanent": False,
                         "source_id": candidate.source_id, "target_video_id": previous_id,
-                        "reason": "Previous target ID exists; automatic reupload blocked",
+                        "reason": "Ledger records an earlier allocation; automatic reupload blocked",
                     })
                     continue
             refresh = getattr(self.source_provider, "refresh_approved", None)
@@ -660,6 +642,8 @@ class SyncPipeline:
                     candidate,
                     row["display_name"],
                     film.description,
+                    require_gateway_receipt=True,
+                    on_allocating=lambda film_id=film.cr_film_id: self.state.record_allocation_intent(film_id),
                     on_prepared=lambda video_id, size, film_id=film.cr_film_id: (
                         self.state.record_prepared(film_id, video_id, size)
                     ),
@@ -715,8 +699,22 @@ class SyncPipeline:
                 size_bytes=result.size_bytes,
                 completion_evidence="relay_completed",
             )
+            status = getattr(result, "http_status", None)
+            if status is not None:
+                upload["transfer_receipt"] = {
+                    "target_video_id": result.video_id,
+                    "size_bytes": result.size_bytes,
+                    "source_bytes_read": result.source_bytes_read,
+                    "http_status": status,
+                }
+                self.state.record_transfer_receipt(film.cr_film_id, upload["transfer_receipt"])
             if result.completed:
                 self._finish_success(film, candidate, row, upload, target_session)
+                if status is not None:
+                    try:
+                        rename_video(target_session, result.video_id, row["display_name"])
+                    except (PrehrajtoError, requests.RequestException) as error:
+                        print(f"target_rename_deferred video_id={result.video_id} error={type(error).__name__}", flush=True)
             else:
                 self.state.record_target_processing(
                     film.cr_film_id,
