@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:12:26.482241+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:12:34.085613+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1894,7 +1894,7 @@ Kontrol: 113; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvo
 | [Písečný ptáček (1965) SD CZ Titulky](https://prehraj.to/pisecny-ptacek-1965-sd-cz-titulky-mkv/fcecd8e81eed14f0) (ID 30478947) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.323648+00:00 |
 | [Pět ďáblů (2022) 1080p CZ Titulky](https://prehraj.to/pet-dablu-2022-1080p-cz-titulky-mp4/db4dbd4d052184b6) (ID 29564106) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.318513+00:00 |
 | [Přebytečná zátěž (2018) SD CZ Titulky](https://prehraj.to/prebytecna-zatez-2018-sd-cz-titulky-avi/3485a5f944b6aecf) (ID 30749254) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.324857+00:00 |
-| [Přední linie (2011) SD CZ Titulky](https://prehraj.to/predni-linie-2011-sd-cz-titulky-mp4/c87757728860c807) (ID 29394657) | [Sdílej 34710405](https://sdilej.cz/34710405/predni-linie-2011-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T02:49:27.304083+00:00 |
+| [Přední linie (2011) SD CZ Titulky](https://prehraj.to/predni-linie-2011-sd-cz-titulky-mp4/c87757728860c807) (ID 29394657) | [Sdílej 34710405](https://sdilej.cz/34710405/predni-linie-2011-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:12:34.085487+00:00 |
 | [Přešlapy z lásky (2025) 1080p CZ Titulky](https://prehraj.to/preslapy-z-lasky-2025-1080p-cz-titulky-mp4/96b06dc5a1bf5412) (ID 30441898) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.323445+00:00 |
 | [Přežít může jen jeden (1995) SD CZ Titulky](https://prehraj.to/prezit-muze-jen-jeden-1995-sd-cz-titulky-mkv/5da02756873b830e) (ID 30621759) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.324351+00:00 |
 | [Přišla za mnou (2023) 720p CZ Titulky](https://prehraj.to/prisla-za-mnou-2023-720p-cz-titulky-mkv/f6e1c634d8021267) (ID 31012679) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.328533+00:00 |
