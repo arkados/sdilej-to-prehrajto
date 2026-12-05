@@ -435255,13 +435255,6 @@
     "11090": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Request failed for https://sdilej.cz/proc-zit-a-proc-umirat-1972/s/-6 (HTTP None)",
-          "attempted_at": "2026-11-27T08:31:27.838151+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -435277,6 +435270,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-01T16:00:18.633260+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Una Ragione Per Vivere E Una Per Morire 1972 online | Sdilej.cz'; bytes=189812; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-05T20:42:34.693983+00:00"
         }
       ]
     },
@@ -724753,5 +724753,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T20:40:20.560210+00:00"
+  "updated_at": "2026-12-05T20:42:34.693983+00:00"
 }
