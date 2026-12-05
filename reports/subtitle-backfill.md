@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:36:58.674577+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:37:05.962264+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1746,7 +1746,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 181. Dů
 | [Paranormal Activity: Next of Kin (2021) 1080p CZ Titulky](https://prehraj.to/paranormal-activity-next-of-kin-2021-1080p-cz-titulky-mp4/b2d59477e5d385c0) (ID 30387383) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.305105+00:00 |
 | [Parasyte: Part 1 (2014) 1080p CZ Titulky](https://prehraj.to/parasyte-part-1-2014-1080p-cz-titulky-mkv/5566de55fec27d8e) (ID 31465361) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.318961+00:00 |
 | [Parazit z chlaďáku (2026) 4K CZ Titulky](https://prehraj.to/parazit-z-chladaku-2026-4k-cz-titulky-mkv/08036b151de6ef92) (ID 29911970) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.300543+00:00 |
-| [Pardon, nezastihli jsme vás (2019) 720p CZ Titulky](https://prehraj.to/pardon-nezastihli-jsme-vas-2019-720p-cz-titulky-mkv/9eb618883236ecba) (ID 29560434) | [Sdílej 34176971](https://sdilej.cz/34176971/2019-pardon-nezastihli-jsme-vas-drama-76-cztit..mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T12:03:44.791339+00:00 |
+| [Pardon, nezastihli jsme vás (2019) 720p CZ Titulky](https://prehraj.to/pardon-nezastihli-jsme-vas-2019-720p-cz-titulky-mkv/9eb618883236ecba) (ID 29560434) | [Sdílej 34176971](https://sdilej.cz/34176971/2019-pardon-nezastihli-jsme-vas-drama-76-cztit..mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:37:05.962143+00:00 |
 | [Partyzánka (2024) 1080p CZ Titulky](https://prehraj.to/partyzanka-2024-1080p-cz-titulky-mkv/30ce887351bb1d8f) (ID 30276454) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.303473+00:00 |
 | [Patema nohama vzhůru (2013) 720p CZ Titulky](https://prehraj.to/patema-nohama-vzhuru-2013-720p-cz-titulky-mkv/31d0fabae6052c17) (ID 30880159) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.311772+00:00 |
 | [Paterson (2016) SD CZ Titulky](https://prehraj.to/paterson-2016-sd-cz-titulky-mkv/14feaa2a0f273f3d) (ID 30024191) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.301942+00:00 |
