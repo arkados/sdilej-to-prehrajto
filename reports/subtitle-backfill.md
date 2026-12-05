@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T01:36:57.688710+00:00
+Poslední aktualizace (UTC): 2026-12-05T01:37:07.781696+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1448,7 +1448,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 113. Dů
 | [Miles Davis – Zrod cool-jazzu (2019) 1080p CZ Titulky](https://prehraj.to/miles-davis-zrod-cool-jazzu-2019-1080p-cz-titulky-mp4/a6f5ec5657b5ba40) (ID 30037177) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.341939+00:00 |
 | [Milfs vs. Zombies (2015) SD CZ Titulky](https://prehraj.to/milfs-vs-zombies-2015-sd-cz-titulky-mkv/2ebc8b57b29b02ae) (ID 29904306) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.340088+00:00 |
 | [Milion mil daleko (2023) 4K CZ Titulky](https://prehraj.to/milion-mil-daleko-2023-4k-cz-titulky-mkv/e38dd91c3a134f04) (ID 30489394) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.344747+00:00 |
-| [Milovaná (2010) 1080p CZ Titulky](https://prehraj.to/milovana-2010-1080p-cz-titulky-mkv/b85d1bd0fef86acf) (ID 29382058) | [Sdílej 20917147](https://sdilej.cz/20917147/till.det.som.ar.vackert.2010.1080p.web-dl.dd5.1.h.264-pfxcpi.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T20:27:02.375281+00:00 |
+| [Milovaná (2010) 1080p CZ Titulky](https://prehraj.to/milovana-2010-1080p-cz-titulky-mkv/b85d1bd0fef86acf) (ID 29382058) | [Sdílej 20917147](https://sdilej.cz/20917147/till.det.som.ar.vackert.2010.1080p.web-dl.dd5.1.h.264-pfxcpi.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:37:07.781580+00:00 |
 | [Miluju Tě, blbečku (2020) 1080p CZ Titulky](https://prehraj.to/miluju-te-blbecku-2020-1080p-cz-titulky-mkv/4bae9c92a5099505) (ID 30923578) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.350493+00:00 |
 | [Ministranti (2025) 1080p CZ Titulky](https://prehraj.to/ministranti-2025-1080p-cz-titulky-mkv/80d3be75247f9c94) (ID 29676188) | [Sdílej 33479712](https://sdilej.cz/33479712/ministranci-2025-1080p-web-dl-x264-odkaz-na-titulky.mkv.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:38:31.183897+00:00 |
 | [Minnal Murali (2021) 1080p CZ Titulky](https://prehraj.to/minnal-murali-2021-1080p-cz-titulky-mkv/cb5c92a1b6ae49f1) (ID 31050363) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:26:01.353727+00:00 |
