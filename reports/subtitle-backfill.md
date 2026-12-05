@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:13:44.695281+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:13:51.931963+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -597,7 +597,7 @@ Kontrol: 113; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvo
 | [Downrange (2018) SD CZ Titulky](https://prehraj.to/downrange-2018-sd-cz-titulky-mp4/91c531ae05b32ae5) (ID 29720076) | [Sdílej 34774302](https://sdilej.cz/34774302/downrange-2018-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:54:32.863479+00:00 |
 | [Dracula (1931) SD CZ Titulky](https://prehraj.to/dracula-1931-sd-cz-titulky-avi/9ec9f4e02cbafdfb) (ID 29377121) | [Sdílej 32585697](https://sdilej.cz/32585697/dracula-1931-cz-titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:35:58.115112+00:00 |
 | [Dracula 2: Vzkříšení (2003) 1080p CZ Titulky](https://prehraj.to/dracula-2-vzkriseni-2003-1080p-cz-titulky-mp4/b8db91d7c18d32f9) (ID 30400782) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.323135+00:00 |
-| [Dragon Ball Super: Broly (2018) 720p CZ Titulky](https://prehraj.to/dragon-ball-super-broly-2018-720p-cz-titulky-mp4/61f5d2a382919ad5) (ID 29396899) | [Sdílej 13724972](https://sdilej.cz/13724972/dragon-ball-super-movie-broly-2018-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T02:50:41.266734+00:00 |
+| [Dragon Ball Super: Broly (2018) 720p CZ Titulky](https://prehraj.to/dragon-ball-super-broly-2018-720p-cz-titulky-mp4/61f5d2a382919ad5) (ID 29396899) | [Sdílej 13724972](https://sdilej.cz/13724972/dragon-ball-super-movie-broly-2018-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:13:51.931835+00:00 |
 | [Dragon Ball Z: Bardock - The Father of Goku (1990) 1080p CZ Titulky](https://prehraj.to/dragon-ball-z-bardock-the-father-of-goku-1990-1080p-cz-titulky-mp4/536f172a4a8cc246) (ID 29559509) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.318471+00:00 |
 | [Dragon Ball Z: The History of Trunks (1993) 1080p CZ Titulky](https://prehraj.to/dragon-ball-z-the-history-of-trunks-1993-1080p-cz-titulky-mp4/ee15ad84afc48a27) (ID 29559537) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.318479+00:00 |
 | [Dragon Nest: Warriors' Dawn (2014) SD CZ Titulky](https://prehraj.to/dragon-nest-warriors-dawn-2014-sd-cz-titulky-mp4/71b6c45efc52cc53) (ID 29331098) | [Sdílej 34900012](https://sdilej.cz/34900012/dragon-nest-warriors-dawn-2014-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:24:55.742656+00:00 |
