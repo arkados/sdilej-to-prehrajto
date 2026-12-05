@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T01:07:32.102807+00:00
+Poslední aktualizace (UTC): 2026-12-05T01:07:45.126567+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -537,7 +537,7 @@ Kontrol: 19; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Der Hauptmann (2017) 1080p CZ Titulky](https://prehraj.to/der-hauptmann-2017-1080p-cz-titulky-mkv/2d00419b76ae23d2) (ID 30878138) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.711105+00:00 |
 | [Der siebente Kontinent (1989) SD CZ Titulky](https://prehraj.to/der-siebente-kontinent-1989-sd-cz-titulky-mkv/31d3b4c98f019637) (ID 31194457) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.715981+00:00 |
 | [Desert Warrior (2026) 1080p CZ Titulky](https://prehraj.to/desert-warrior-2026-1080p-cz-titulky-mp4/615473ce1792c7f2) (ID 30754847) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.709580+00:00 |
-| [Deset kánoí (2006) SD CZ Titulky](https://prehraj.to/deset-kanoi-2006-sd-cz-titulky-avi/5d7558ba06f99f4c) (ID 29256878) | [Sdílej 25837816](https://sdilej.cz/25837816/deset-kanoi-2006-aus-dobrodruzny-komedie-drama-valecny.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T11:02:00.191977+00:00 |
+| [Deset kánoí (2006) SD CZ Titulky](https://prehraj.to/deset-kanoi-2006-sd-cz-titulky-avi/5d7558ba06f99f4c) (ID 29256878) | [Sdílej 25837816](https://sdilej.cz/25837816/deset-kanoi-2006-aus-dobrodruzny-komedie-drama-valecny.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:07:45.126442+00:00 |
 | [Deset malých černoušků (1965) SD CZ Titulky](https://prehraj.to/deset-malych-cernousku-1965-sd-cz-titulky-avi/77b425dc3e950fdc) (ID 30168747) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.705690+00:00 |
 | [Desierto (2015) SD CZ Titulky](https://prehraj.to/desierto-2015-sd-cz-titulky-mp4/2efb6859c0625175) (ID 30923740) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.712340+00:00 |
 | [Detective Dee: Čtyři nebeští králové (2018) SD CZ Titulky](https://prehraj.to/detective-dee-ctyri-nebesti-kralove-2018-sd-cz-titulky-mp4/c093e78374290137) (ID 29251837) | [Sdílej 34713642](https://sdilej.cz/34713642/detective-dee-ctyri-nebesti-kralove-2018-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:06:28.217261+00:00 |
