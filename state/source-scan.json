@@ -182107,16 +182107,6 @@
     "26189": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T10:09:49.904270+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -182132,6 +182122,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-02T20:04:55.050232+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T09:59:09.734410+00:00"
         }
       ]
     },
@@ -185692,13 +185689,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before search completed",
-          "attempted_at": "2026-12-05T06:11:14.897567+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Policejni Inspektorka 1980 online | Sdilej.cz'; bytes=215693; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Nikdo Deliver Us 2023 Ahsoka S01e08 Cz Batman Beckham S01e01 Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
           "attempted_at": "2026-12-05T07:37:19.682506+00:00"
         },
@@ -185708,6 +185698,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Policejni Inspektorka 1980 online | Sdilej.cz'; bytes=215732; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Osada S02 Invasion Ahsoka S01e08 Cz Dab Daryl Dixon S01e04 The Last Of Us Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
           "attempted_at": "2026-12-05T08:45:50.061608+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Policejni Inspektorka 1980 online | Sdilej.cz'; bytes=215714; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Kriminalka Andel S05e06 Ahsoka S01e03 Andel The Creator Oppenheimer Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
+          "attempted_at": "2026-12-05T09:59:05.329089+00:00"
         }
       ]
     },
@@ -725150,5 +725147,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T09:57:56.220795+00:00"
+  "updated_at": "2026-12-05T09:59:09.734410+00:00"
 }
