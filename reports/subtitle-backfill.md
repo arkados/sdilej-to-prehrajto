@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:47:30.075395+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:47:41.340378+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1146,7 +1146,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 181. Dů
 | [Journey to the West: Demon Chapter (2017) SD CZ Titulky](https://prehraj.to/journey-to-the-west-demon-chapter-2017-sd-cz-titulky-mp4/6ba85bdd5bf019a6) (ID 29938773) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.301546+00:00 |
 | [Jsem s tebou (2004) SD CZ Titulky](https://prehraj.to/jsem-s-tebou-2004-sd-cz-titulky-mp4/8fbc9f39ecdcba67) (ID 29261675) | [Sdílej 34751375](https://sdilej.cz/34751375/jsem-s-tebou-2004-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:08:16.566250+00:00 |
 | [Jsem všechny dívky (2021) 1080p CZ Titulky](https://prehraj.to/jsem-vsechny-divky-2021-1080p-cz-titulky-mkv/c3517e25fe480e25) (ID 31045494) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.315911+00:00 |
-| [Jsme jedné krve: Malcolm X a Muhammad Ali (2021) 1080p CZ Titulky](https://prehraj.to/jsme-jedne-krve-malcolm-x-a-muhammad-ali-2021-1080p-cz-titulky-mp4/3ddd0b6f5abaca0f) (ID 29586922) | [Sdílej 34730700](https://sdilej.cz/34730700/jsme-jedne-krve-malcolm-x-a-muhammad-ali-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T12:13:16.750354+00:00 |
+| [Jsme jedné krve: Malcolm X a Muhammad Ali (2021) 1080p CZ Titulky](https://prehraj.to/jsme-jedne-krve-malcolm-x-a-muhammad-ali-2021-1080p-cz-titulky-mp4/3ddd0b6f5abaca0f) (ID 29586922) | [Sdílej 34730700](https://sdilej.cz/34730700/jsme-jedne-krve-malcolm-x-a-muhammad-ali-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:47:41.340263+00:00 |
 | [Juan de los Muertos (2011) SD CZ Titulky](https://prehraj.to/juan-de-los-muertos-2011-sd-cz-titulky-avi/33d750412ae1c434) (ID 31373814) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.318487+00:00 |
 | [Judas Priest: Epitaph (2013) 1080p CZ Titulky](https://prehraj.to/judas-priest-epitaph-2013-1080p-cz-titulky-mp4/7e9dc8cd6926d398) (ID 31029015) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.315397+00:00 |
 | [Julia X (2011) 1080p CZ Titulky](https://prehraj.to/julia-x-2011-1080p-cz-titulky-mp4/0c024a61baf0f6f0) (ID 31047973) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.316087+00:00 |
