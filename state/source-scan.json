@@ -548719,13 +548719,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/creators-the-past-2020/s/-6 (HTTP None)",
-          "attempted_at": "2026-12-01T02:31:03.163117+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Creators The Past online | Sdilej.cz'; bytes=189243; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-01T03:34:04.390730+00:00"
         },
@@ -548738,6 +548731,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-01T04:15:36.897648+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog source availability needs deep review",
+          "attempted_at": "2026-12-05T08:46:38.469203+00:00"
         }
       ]
     },
@@ -725590,5 +725590,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T08:46:24.806337+00:00"
+  "updated_at": "2026-12-05T08:46:38.469203+00:00"
 }
