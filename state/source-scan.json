@@ -349313,16 +349313,6 @@
     "20623": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T01:07:17.149639+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13",
@@ -349335,6 +349325,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "Request failed for https://sdilej.cz/spinavej-kseft-2016/s/-6 (HTTP None)",
           "attempted_at": "2026-11-29T13:07:50.478828+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T06:29:45.642696+00:00"
         }
       ]
     },
@@ -472270,16 +472267,6 @@
     "11732": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T01:17:13.932164+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13",
@@ -472295,6 +472282,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-29T13:08:29.408570+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T06:29:53.897662+00:00"
         }
       ]
     },
@@ -489189,15 +489183,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-24T11:40:48.344201+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "media_rejected",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -489214,6 +489199,13 @@
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-29T13:08:03.528527+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T06:29:49.594746+00:00"
         }
       ]
     },
@@ -726472,5 +726464,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T06:29:39.729456+00:00"
+  "updated_at": "2026-12-05T06:29:53.897662+00:00"
 }
