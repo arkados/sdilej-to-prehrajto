@@ -162496,16 +162496,6 @@
     "24983": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T11:33:22.199525+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -162521,6 +162511,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-03T12:31:39.251697+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog source availability needs deep review",
+          "attempted_at": "2026-12-05T10:03:16.803485+00:00"
         }
       ]
     },
@@ -165963,13 +165960,6 @@
     "31511": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-01T00:01:06.224165+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -165985,6 +165975,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-03T12:20:16.110689+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T10:03:08.683523+00:00"
         }
       ]
     },
@@ -205852,13 +205849,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='Havrania Cesta 1962 online | Sdilej.cz'; bytes=189285; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-12-03T10:28:59.825527+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Havrania Cesta 1962 online | Sdilej.cz'; bytes=189287; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-03T11:29:49.557105+00:00"
         },
@@ -205871,6 +205861,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-03T12:27:34.134959+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog source availability needs deep review",
+          "attempted_at": "2026-12-05T10:03:12.816301+00:00"
         }
       ]
     },
@@ -725002,5 +724999,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T10:03:06.810966+00:00"
+  "updated_at": "2026-12-05T10:03:16.803485+00:00"
 }
