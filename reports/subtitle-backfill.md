@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:20:46.439209+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:20:55.624727+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1925,7 +1925,7 @@ Kontrol: 113; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvo
 | [Raja 1918 (2007) 1080p CZ Titulky](https://prehraj.to/raja-1918-2007-1080p-cz-titulky-mkv/d457eed4661b5ba2) (ID 31370519) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.331471+00:00 |
 | [Rampage (2009) SD CZ Titulky](https://prehraj.to/rampage-2009-sd-cz-titulky-mp4/b88dd7abf2937d75) (ID 29996473) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.321299+00:00 |
 | [Rampant (2018) SD CZ Titulky](https://prehraj.to/rampant-2018-sd-cz-titulky-mp4/c9b898d54c788bc2) (ID 30224718) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.322099+00:00 |
-| [Rande na oko (2020) 1080p CZ Titulky](https://prehraj.to/rande-na-oko-2020-1080p-cz-titulky-mp4/b312d76d695945f4) (ID 29430070) | [Sdílej 31626274](https://sdilej.cz/31626274/rande-na-oko-2020-en-cs-subtitles-1080p-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T02:58:37.814513+00:00 |
+| [Rande na oko (2020) 1080p CZ Titulky](https://prehraj.to/rande-na-oko-2020-1080p-cz-titulky-mp4/b312d76d695945f4) (ID 29430070) | [Sdílej 31626274](https://sdilej.cz/31626274/rande-na-oko-2020-en-cs-subtitles-1080p-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:20:55.624591+00:00 |
 | [Randál (2023) 1080p CZ Titulky](https://prehraj.to/randal-2023-1080p-cz-titulky-mkv/03b892ae7ac5f842) (ID 30430090) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.323363+00:00 |
 | [Raptus (2025) 1080p CZ Titulky](https://prehraj.to/raptus-2025-1080p-cz-titulky-mkv/8ffdc6b86c70be4a) (ID 30573775) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.324041+00:00 |
 | [Ravage (2020) 720p CZ Titulky](https://prehraj.to/ravage-2020-720p-cz-titulky-mp4/17fab1c1a9869c06) (ID 29659107) | [Sdílej 34732167](https://sdilej.cz/34732167/ravage-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:33:59.066795+00:00 |
