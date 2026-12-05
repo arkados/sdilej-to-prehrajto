@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T01:07:07.938841+00:00
+Poslední aktualizace (UTC): 2026-12-05T01:07:15.991497+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2118,7 +2118,7 @@ Kontrol: 19; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Sky Sharks (2020) 720p CZ Titulky](https://prehraj.to/sky-sharks-2020-720p-cz-titulky-avi/2f93327dc917ef65) (ID 30400523) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.707234+00:00 |
 | [Skylines (2020) 1080p CZ Titulky](https://prehraj.to/skylines-2020-1080p-cz-titulky-avi/81741f7678263e4b) (ID 30799214) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.710277+00:00 |
 | [Skřítek (2005) 1080p CZ Titulky](https://prehraj.to/skritek-2005-1080p-cz-titulky-mp4/9beb355764c2de76) (ID 31051521) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.715266+00:00 |
-| [Sladké dětství (2020) SD CZ Titulky](https://prehraj.to/sladke-detstvi-2020-sd-cz-titulky-mp4/c7e1de765dc3ea79) (ID 29256766) | [Sdílej 34732105](https://sdilej.cz/34732105/sladke-detstvi-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T11:01:33.710891+00:00 |
+| [Sladké dětství (2020) SD CZ Titulky](https://prehraj.to/sladke-detstvi-2020-sd-cz-titulky-mp4/c7e1de765dc3ea79) (ID 29256766) | [Sdílej 34732105](https://sdilej.cz/34732105/sladke-detstvi-2020-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:07:15.991393+00:00 |
 | [Slayer: War at the Warfield (2003) 720p CZ Titulky](https://prehraj.to/slayer-war-at-the-warfield-2003-720p-cz-titulky-mp4/356a786d7708700f) (ID 31040937) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.714809+00:00 |
 | [Slet čarodějnic (2020) 1080p CZ Titulky](https://prehraj.to/slet-carodejnic-2020-1080p-cz-titulky-mp4/8f5d25a168b918cf) (ID 30582623) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.708569+00:00 |
 | [Slib (2014) SD CZ Titulky](https://prehraj.to/slib-2014-sd-cz-titulky-avi/06e40acfb4af1b6c) (ID 29399692) | [Sdílej 28142034](https://sdilej.cz/28142034/slib-obietnica-2014-titulky-cz.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T02:51:51.338471+00:00 |
