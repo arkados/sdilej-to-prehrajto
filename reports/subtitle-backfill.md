@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T01:12:44.553751+00:00
+Poslední aktualizace (UTC): 2026-12-05T01:12:54.208972+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1183,7 +1183,7 @@ Kontrol: 19; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Když Nietzsche plakal (2007) 1080p CZ Titulky](https://prehraj.to/kdyz-nietzsche-plakal-2007-1080p-cz-titulky-mkv/1e390d618b88a804) (ID 30579847) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.708527+00:00 |
 | [Když se vrací vlci (2024) 1080p CZ Titulky](https://prehraj.to/kdyz-se-vraci-vlci-2024-1080p-cz-titulky-mkv/2153bb98f79f1959) (ID 29925461) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.704144+00:00 |
 | [Keeper (2025) 1080p CZ Titulky](https://prehraj.to/keeper-2025-1080p-cz-titulky-mp4/2b41fd23c3d7b224) (ID 29927515) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.704214+00:00 |
-| [Keeper of Darkness (2015) 1080p CZ Titulky](https://prehraj.to/keeper-of-darkness-2015-1080p-cz-titulky-mkv/b055d3c3f5d25f54) (ID 29284602) | [Sdílej 10328546](https://sdilej.cz/10328546/keeper-of-darkness-2015-chinese-1080p-bluray-x264-dts-jyk.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-27T11:06:24.715271+00:00 |
+| [Keeper of Darkness (2015) 1080p CZ Titulky](https://prehraj.to/keeper-of-darkness-2015-1080p-cz-titulky-mkv/b055d3c3f5d25f54) (ID 29284602) | [Sdílej 10328546](https://sdilej.cz/10328546/keeper-of-darkness-2015-chinese-1080p-bluray-x264-dts-jyk.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:12:54.208856+00:00 |
 | [Kes (1970) 1080p CZ Titulky](https://prehraj.to/kes-1970-1080p-cz-titulky-mkv/aafaae88ad2ec5b3) (ID 29289637) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.700503+00:00 |
 | [Kesari (2019) 1080p CZ Titulky](https://prehraj.to/kesari-2019-1080p-cz-titulky-mp4/7d6ff763167ba819) (ID 30102560) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.705390+00:00 |
 | [Kevin Hart: Irresponsible (2019) 1080p CZ Titulky](https://prehraj.to/kevin-hart-irresponsible-2019-1080p-cz-titulky-mp4/c0a9a1ceffee349c) (ID 30545498) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T01:04:01.708241+00:00 |
