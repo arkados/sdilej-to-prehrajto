@@ -551208,16 +551208,6 @@
     "26441": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T06:30:52.688968+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -551233,6 +551223,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-01T05:55:13.334791+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T08:48:52.494082+00:00"
         }
       ]
     },
@@ -570903,13 +570900,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='Kapitan Trueno A Svaty Gral 2011 online | Sdilej.cz'; bytes=189558; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-12-01T07:02:42.144160+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Kapitan Trueno A Svaty Gral online | Sdilej.cz'; bytes=189453; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-01T08:05:42.721790+00:00"
         },
@@ -570922,6 +570912,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-01T09:08:54.839667+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T08:48:54.188700+00:00"
         }
       ]
     },
@@ -725482,5 +725479,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T08:48:50.206009+00:00"
+  "updated_at": "2026-12-05T08:48:54.188700+00:00"
 }
