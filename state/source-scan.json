@@ -6504,13 +6504,6 @@
     "18607": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search needs deep review",
-          "attempted_at": "2026-12-05T09:37:52.292555+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -6523,6 +6516,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-05T11:08:41.029180+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-05T12:23:37.037241+00:00"
         }
       ]
     },
@@ -185542,13 +185545,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='Policejni Inspektorka 1980 online | Sdilej.cz'; bytes=215693; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Nikdo Deliver Us 2023 Ahsoka S01e08 Cz Batman Beckham S01e01 Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
-          "attempted_at": "2026-12-05T07:37:19.682506+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Policejni Inspektorka 1980 online | Sdilej.cz'; bytes=215732; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Osada S02 Invasion Ahsoka S01e08 Cz Dab Daryl Dixon S01e04 The Last Of Us Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
           "attempted_at": "2026-12-05T08:45:50.061608+00:00"
         },
@@ -185558,6 +185554,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Policejni Inspektorka 1980 online | Sdilej.cz'; bytes=215714; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Kriminalka Andel S05e06 Ahsoka S01e03 Andel The Creator Oppenheimer Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
           "attempted_at": "2026-12-05T09:59:05.329089+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-05T12:23:25.953985+00:00"
         }
       ]
     },
@@ -444445,13 +444448,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Candidate verification failed; no source was ruled out conclusively",
-          "attempted_at": "2026-12-05T07:51:02.411078+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-05T08:52:27.370465+00:00"
         },
@@ -444461,6 +444457,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-05T10:18:14.807720+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-05T12:23:26.920374+00:00"
         }
       ]
     },
@@ -724790,5 +724793,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T11:33:15.952752+00:00"
+  "updated_at": "2026-12-05T12:23:37.037241+00:00"
 }
