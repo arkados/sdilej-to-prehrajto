@@ -50,18 +50,15 @@ def test_reconciliation_outage_preserves_target_and_continues(tmp_path, monkeypa
         plan.append({"film": film.to_dict(), "display_name": f"Film {i}", "needs_czech_subtitles": False})
     if stage == "prepared":
         state.record_prepared(1, "777", 100)
-    lookups = iter(
-        [PrehrajtoError("lookup unavailable"), "888"]
-        if stage == "prepared" else [None, PrehrajtoError("lookup unavailable"), "888"]
-    )
     def lookup(*_args):
-        result = next(lookups)
-        if isinstance(result, Exception):
-            raise result
-        return result
+        raise PrehrajtoError("lookup unavailable")
+
     relays = []
-    def relay(*_args, **kwargs):
-        relays.append(1)
+    def relay(_target, _source, candidate, *_args, **kwargs):
+        relays.append(candidate.source_id)
+        if candidate.source_id == "2":
+            kwargs["on_prepared"]("888", 100)
+            return UploadResult("888", 100, 100)
         if stage == "relay_prepared":
             kwargs["on_prepared"]("777", 100)
         raise PrehrajtoError("relay interrupted", target_video_id="777")
@@ -79,11 +76,11 @@ def test_reconciliation_outage_preserves_target_and_continues(tmp_path, monkeypa
         assert saved["prepared"]["target_video_id"] == "777"
     assert "failure" in events
     assert state.uploaded(2)
-    assert len(relays) == (0 if stage == "prepared" else 1)
+    assert len(relays) == (1 if stage == "prepared" else 2)
     # Even a forced retry cannot create another upload for the known target.
     monkeypatch.setattr(pipeline, "_target_id_by_name", lambda *_: None)
     pipeline.execute(plan[:1])
-    assert len(relays) == (0 if stage == "prepared" else 1)
+    assert len(relays) == (1 if stage == "prepared" else 2)
 
 
 @pytest.mark.parametrize("completed", [False, True])
@@ -123,6 +120,7 @@ def test_latin_upload_name_does_not_duplicate_existing_original_title(tmp_path, 
     )
     film = Film(1, "no-mercy", "언니", None, 2019, 94, "ko", search_titles=("No Mercy",))
     pipeline._selected[1] = Candidate("10", "https://sdilej.cz/10/film.mkv", "No Mercy", width=1920)
+    state.record_success(1, {"target_video_id": "777", "display_name": "언니 (2019) 1080p CZ Titulky"})
     lookups = []
 
     def lookup(_session, name):
@@ -135,68 +133,70 @@ def test_latin_upload_name_does_not_duplicate_existing_original_title(tmp_path, 
     pipeline.execute([{
         "film": film.to_dict(), "display_name": "No Mercy (2019) 1080p CZ Titulky", "needs_czech_subtitles": False,
     }])
-    assert lookups == ["No Mercy (2019) 1080p CZ Titulky", "언니 (2019) 1080p CZ Titulky"]
+    assert lookups == []
     assert state.snapshot(1)["upload"]["target_video_id"] == "777"
 
 
-@pytest.mark.parametrize("existing,error,previous", [("777", False, False), (None, True, False), (None, False, True)])
-def test_duplicate_guard_never_relays_or_renames(tmp_path, monkeypatch, existing, error, previous):
-    from sdilej_to_prehrajto.prehrajto import PrehrajtoError
-    state = StateStore(tmp_path / 'state.json')
-    if previous:
-        state.record_attempt(1, {'status': 'upload_failed', 'target_video_id': '777'})
+@pytest.mark.parametrize("guard", ["completed", "previous_id", "allocation_intent"])
+def test_duplicate_guard_never_queries_or_relays(tmp_path, monkeypatch, guard):
+    state = StateStore(tmp_path / "state.json")
+    if guard == "completed":
+        state.record_success(1, {"target_video_id": "777"})
+    elif guard == "previous_id":
+        state.record_attempt(1, {"status": "upload_failed", "target_video_id": "777"})
+    else:
+        state.record_allocation_intent(1)
     pipeline = SyncPipeline(source_provider=object(), source_session=object(), target_session=object(),
-        state=state, subtitle_queue=SubtitleQueue(tmp_path / 'subs.jsonl'),
-        selected_sources=SelectedSourceStore(tmp_path / 'sources.jsonl'))
-    pipeline._selected[1] = Candidate('10', 'https://sdilej.cz/10/x', 'Film', size_bytes=100)
-    def lookup(*_args):
-        if error:
-            raise PrehrajtoError('offline')
-        return existing
-    monkeypatch.setattr(pipeline, '_target_id_by_name', lookup)
-    monkeypatch.setattr(pipeline, '_target_confirmed', lambda *_: False)
+        state=state, subtitle_queue=SubtitleQueue(tmp_path / "subs.jsonl"),
+        selected_sources=SelectedSourceStore(tmp_path / "sources.jsonl"))
+    pipeline._selected[1] = Candidate("10", "https://sdilej.cz/10/x", "Film", size_bytes=100)
+
     def forbidden(*_args, **_kwargs):
-        pytest.fail('Must not upload or modify existing target')
-    monkeypatch.setattr('sdilej_to_prehrajto.pipeline.relay_upload', forbidden)
-    monkeypatch.setattr('sdilej_to_prehrajto.pipeline.rename_video', forbidden)
-    film = Film(1, 'film', 'Film', None, 2000, 100, 'en')
-    pipeline._execute_shard([{'film': film.to_dict(), 'display_name': 'Film', 'needs_czech_subtitles': False}],
-        pipeline.source_session, pipeline.target_session, 'worker')
-    assert not state.uploaded(1)
-    if previous:
-        assert state.deferred(1)
-        assert not state.snapshot(1).get('claim')
+        pytest.fail("A durable ledger guard must not cause a network request")
+
+    monkeypatch.setattr(pipeline, "_target_id_by_name", forbidden)
+    monkeypatch.setattr("sdilej_to_prehrajto.pipeline.relay_upload", forbidden)
+    monkeypatch.setattr("sdilej_to_prehrajto.pipeline.rename_video", forbidden)
+    film = Film(1, "film", "Film", None, 2000, 100, "en")
+    pipeline._execute_shard([{"film": film.to_dict(), "display_name": "Film", "needs_czech_subtitles": False}],
+        pipeline.source_session, pipeline.target_session, "worker")
+    assert state.uploaded(1) == (guard == "completed")
 
 
-@pytest.mark.parametrize("recent", [True, False])
-def test_known_prepared_target_is_completed_without_broad_name_search(tmp_path, monkeypatch, recent):
-    state = StateStore(tmp_path / 'state.json')
-    state.record_prepared(1, '777', 100)
+def test_fresh_film_uses_gateway_receipt_despite_listing_outage(tmp_path, monkeypatch):
+    from requests import HTTPError, Response
 
-    class TargetSession:
-        def get(self, _url, *, params, timeout):
-            assert recent
-            assert params == {"selectedFolderId": "-1", "filterIsDeleted": "0"}
-            response = Response()
-            response.status_code = 200
-            response._content = b'<h3 id="snippet-uploadedVideoListing-videoName-777">Film</h3>'
-            return response
-
+    state = StateStore(tmp_path / "state.json")
     pipeline = SyncPipeline(source_provider=object(), source_session=object(), target_session=object(),
-        state=state, subtitle_queue=SubtitleQueue(tmp_path / 'subs.jsonl'),
-        selected_sources=SelectedSourceStore(tmp_path / 'sources.jsonl'))
-    pipeline._selected[1] = Candidate('10', 'https://sdilej.cz/10/x', 'Film', size_bytes=100)
-    if not recent:
-        state.film(1)["prepared"]["prepared_at"] = "2000-01-01T00:00:00+00:00"
-    def forbidden(*_args, **_kwargs):
-        pytest.fail('A known, completed ID must not scan the entire target library or upload again')
-    monkeypatch.setattr(pipeline, '_target_completed_and_named', forbidden if recent else lambda *_: True)
-    pipeline.target_session = TargetSession()
-    monkeypatch.setattr(pipeline, '_target_id_by_name', forbidden)
-    monkeypatch.setattr('sdilej_to_prehrajto.pipeline.relay_upload', forbidden)
-    film = Film(1, 'film', 'Film', None, 2000, 100, 'en')
-    pipeline.execute([{'film': film.to_dict(), 'display_name': 'Film', 'needs_czech_subtitles': False}])
-    assert state.snapshot(1)['upload']['target_video_id'] == '777'
+        state=state, subtitle_queue=SubtitleQueue(tmp_path / "subs.jsonl"),
+        selected_sources=SelectedSourceStore(tmp_path / "sources.jsonl"))
+    film = Film(1, "film", "Film", None, 2000, 100, "en")
+    pipeline._selected[1] = Candidate("10", "https://sdilej.cz/10/x", "Film", size_bytes=100)
+    calls = []
+
+    def offline(*_args):
+        calls.append("offline")
+        response = Response()
+        response.status_code = 504
+        raise HTTPError(response=response)
+
+    def relay(*_args, require_gateway_receipt, on_allocating, on_prepared):
+        assert require_gateway_receipt
+        on_allocating()
+        assert StateStore(state.path).snapshot(1)["allocation_intent"]
+        on_prepared("777", 100)
+        return UploadResult("777", 100, 100, http_status=201)
+
+    monkeypatch.setattr(pipeline, "_target_id_by_name", offline)
+    monkeypatch.setattr("sdilej_to_prehrajto.pipeline.rename_video", offline)
+    monkeypatch.setattr("sdilej_to_prehrajto.pipeline.relay_upload", relay)
+    pipeline.execute([{"film": film.to_dict(), "display_name": "Film", "needs_czech_subtitles": False}])
+    saved = StateStore(state.path).snapshot(1)
+    assert saved["upload"]["transfer_receipt"] == {
+        "target_video_id": "777", "size_bytes": 100, "source_bytes_read": 100, "http_status": 201,
+    }
+    assert calls == ["offline"]
+    assert "allocation_intent" not in saved
 
 
 def test_prepare_replaces_candidate_from_old_selection_policy(tmp_path) -> None:
@@ -606,7 +606,7 @@ def test_execute_distributes_rows_across_four_session_shards(
     used_sources = []
 
     def fake_relay(
-        _target, source, candidate, _name, _description, *, on_prepared
+        _target, source, candidate, _name, _description, *, on_prepared, **_options
     ):
         used_sources.append(source)
         on_prepared(candidate.source_id, 100)
@@ -865,6 +865,7 @@ def test_execute_keeps_existing_processing_video_pending(
         lambda *_args, **_kwargs: pytest.fail("processing video must not be reuploaded"),
     )
 
+    state.record_prepared(1, "777", 123)
     pipeline.execute(plan)
 
     assert state.pending_prepared(1)

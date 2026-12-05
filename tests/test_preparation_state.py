@@ -142,7 +142,7 @@ def test_fast_verified_source_reaches_single_uploader_while_deep_push_is_blocked
 
     relays = []
 
-    def relay(_target, _source, candidate, _name, _description, *, on_prepared):
+    def relay(_target, _source, candidate, _name, _description, *, on_prepared, **_options):
         assert candidate.source_id == "123"
         relays.append(candidate.source_id)
         on_prepared("456", candidate.size_bytes)
