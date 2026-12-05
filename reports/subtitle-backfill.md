@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:49:58.031029+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:50:05.572116+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -557,7 +557,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 181. Dů
 | [Dirty Angels (2024) 1080p CZ Titulky](https://prehraj.to/dirty-angels-2024-1080p-cz-titulky-mkv/fa6c335e2f8da21f) (ID 30413288) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.305358+00:00 |
 | [Dirty Hands (2026) 1080p CZ Titulky](https://prehraj.to/dirty-hands-2026-1080p-cz-titulky-mkv/69936e343df5c46a) (ID 30959010) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.314392+00:00 |
 | [Disturbing the Peace (2020) 1080p CZ Titulky](https://prehraj.to/disturbing-the-peace-2020-1080p-cz-titulky-mkv/bab780f889282e1e) (ID 30857585) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.311041+00:00 |
-| [Divoký Paňdžáb (2024) 720p CZ Titulky](https://prehraj.to/divoky-pandzab-2024-720p-cz-titulky-mp4/0f27d43c2e71b0ca) (ID 29607761) | [Sdílej 34725084](https://sdilej.cz/34725084/divoky-pandzab-2024-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T12:15:39.412201+00:00 |
+| [Divoký Paňdžáb (2024) 720p CZ Titulky](https://prehraj.to/divoky-pandzab-2024-720p-cz-titulky-mp4/0f27d43c2e71b0ca) (ID 29607761) | [Sdílej 34725084](https://sdilej.cz/34725084/divoky-pandzab-2024-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:50:05.571994+00:00 |
 | [Divoký Stomp (2007) SD CZ Titulky](https://prehraj.to/divoky-stomp-2007-sd-cz-titulky-mkv/a4de82efb97e641b) (ID 30367917) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.304903+00:00 |
 | [Dnes v noci v lese nikdo nespí (2020) 1080p CZ Titulky](https://prehraj.to/dnes-v-noci-v-lese-nikdo-nespi-2020-1080p-cz-titulky-mkv/8dbbca61b8229dd3) (ID 30930693) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.313432+00:00 |
 | [Dnes v noci v lese nikdo nespí 2 (2021) 1080p CZ Titulky](https://prehraj.to/dnes-v-noci-v-lese-nikdo-nespi-2-2021-1080p-cz-titulky-mkv/0a27bec82d89a140) (ID 30946805) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.314013+00:00 |
