@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:38:40.443132+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:38:49.863656+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2336,7 +2336,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 181. Dů
 | [The Beta Test (2021) 1080p CZ Titulky](https://prehraj.to/the-beta-test-2021-1080p-cz-titulky-mp4/a5779b40ccdaeff3) (ID 29607672) | [Sdílej 34772650](https://sdilej.cz/34772650/the-beta-test-2021-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T12:15:31.104473+00:00 |
 | [The Binge (2020) 1080p CZ Titulky](https://prehraj.to/the-binge-2020-1080p-cz-titulky-mp4/c2b7dfe6d9f80258) (ID 29721157) | [Sdílej 34773234](https://sdilej.cz/34773234/the-binge-2020-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:55:54.886998+00:00 |
 | [The Boat (2018) 1080p CZ Titulky](https://prehraj.to/the-boat-2018-1080p-cz-titulky-mkv/77b99845dd157225) (ID 31397189) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.318827+00:00 |
-| [The Bombing of Wall Street (2018) SD CZ Titulky](https://prehraj.to/the-bombing-of-wall-street-2018-sd-cz-titulky-mp4/c5a1153aa4e4f050) (ID 29562079) | [Sdílej 34736187](https://sdilej.cz/34736187/the-bombing-of-wall-street-2018-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T12:05:13.312457+00:00 |
+| [The Bombing of Wall Street (2018) SD CZ Titulky](https://prehraj.to/the-bombing-of-wall-street-2018-sd-cz-titulky-mp4/c5a1153aa4e4f050) (ID 29562079) | [Sdílej 34736187](https://sdilej.cz/34736187/the-bombing-of-wall-street-2018-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:38:49.863540+00:00 |
 | [The Breach (2022) 1080p CZ Titulky](https://prehraj.to/the-breach-2022-1080p-cz-titulky-mp4/f763edf0479ebe34) (ID 30979798) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.314765+00:00 |
 | [The Bride (2017) 1080p CZ Titulky](https://prehraj.to/the-bride-2017-1080p-cz-titulky-mkv/afab17fe979ec8a9) (ID 31470019) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.318993+00:00 |
 | [The Call Up (2016) SD CZ Titulky](https://prehraj.to/the-call-up-2016-sd-cz-titulky-avi/a600fb4c9c2664b8) (ID 30870703) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:31:02.311481+00:00 |
