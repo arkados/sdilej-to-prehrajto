@@ -408807,13 +408807,6 @@
     "6535": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Candidate limit reached before verification completed",
-          "attempted_at": "2026-11-27T15:57:37.697008+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -408829,6 +408822,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-01T10:50:28.302568+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/odna/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-05T15:15:42.773441+00:00"
         }
       ]
     },
@@ -724966,5 +724966,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T15:13:49.137687+00:00"
+  "updated_at": "2026-12-05T15:15:42.773441+00:00"
 }
