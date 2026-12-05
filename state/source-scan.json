@@ -248002,13 +248002,6 @@
     "28080": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-01T05:50:02.112190+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -248024,6 +248017,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-05T13:53:26.455556+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T19:53:28.669575+00:00"
         }
       ]
     },
@@ -425457,13 +425457,6 @@
     "14468": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Unrecognized search response; refusing empty result; title='Doc West online | Sdilej.cz'; bytes=188259; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-11-27T06:47:44.475892+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -425479,6 +425472,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-01T15:30:04.300268+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-05T19:53:28.267113+00:00"
         }
       ]
     },
@@ -724989,5 +724992,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T19:52:10.776008+00:00"
+  "updated_at": "2026-12-05T19:53:28.669575+00:00"
 }
