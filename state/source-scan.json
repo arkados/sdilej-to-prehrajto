@@ -6508,13 +6508,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
-          "attempted_at": "2026-12-05T01:00:01.724049+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-05T02:18:13.330546+00:00"
         },
         {
@@ -6526,6 +6519,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-05T03:03:54.035203+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-05T09:37:52.292555+00:00"
         }
       ]
     },
@@ -725159,5 +725159,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T09:27:50.927050+00:00"
+  "updated_at": "2026-12-05T09:37:52.292555+00:00"
 }
