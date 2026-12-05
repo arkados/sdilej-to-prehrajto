@@ -247923,15 +247923,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T00:15:25.677812+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "no_search_results",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -247945,6 +247936,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-01T05:50:02.112190+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='The Pee Wee 3d The Winter That Changed My Life 2012 online | Sdilej.cz'; bytes=189959; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-05T12:48:37.390787+00:00"
         }
       ]
     },
@@ -724824,5 +724822,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T12:41:42.324421+00:00"
+  "updated_at": "2026-12-05T12:48:37.390787+00:00"
 }
