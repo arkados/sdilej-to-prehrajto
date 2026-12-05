@@ -401932,13 +401932,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:111f17446debd00c",
-          "reason": "Unrecognized search response; refusing empty result; title='Aelita Queen Of Mars 1924 online | Sdilej.cz'; bytes=191728; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-11-29T15:56:31.658987+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:111f17446debd00c",
           "reason": "Discovery deadline expired before search completed",
           "attempted_at": "2026-11-29T16:58:43.796708+00:00"
         },
@@ -401951,6 +401944,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:111f17446debd00c",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-29T18:10:23.021544+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:111f17446debd00c",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T07:45:08.574548+00:00"
         }
       ]
     },
@@ -724450,16 +724450,6 @@
     "35581": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:titles-v1:e241c933f81d951b",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T01:53:03.915729+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:e241c933f81d951b",
@@ -724475,6 +724465,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:e241c933f81d951b",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-29T17:05:22.164782+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:e241c933f81d951b",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T07:45:06.554963+00:00"
         }
       ]
     },
@@ -726143,5 +726140,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T07:45:04.537497+00:00"
+  "updated_at": "2026-12-05T07:45:08.574548+00:00"
 }
