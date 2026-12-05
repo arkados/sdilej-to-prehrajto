@@ -138710,17 +138710,19 @@
       }
     },
     "15672": {
-      "attempts": [],
+      "attempts": [
+        {
+          "status": "target_processing",
+          "source_id": "30402335",
+          "target_video_id": "31757753",
+          "permanent": false,
+          "attempted_at": "2026-12-05T17:18:54.182571+00:00"
+        }
+      ],
       "last_plan": {
         "source_id": "30402335",
         "display_name": "Long Lost Christmas (2022) 720p",
         "planned_at": "2026-12-05T17:13:50.440847+00:00"
-      },
-      "claim": {
-        "worker_id": "2de7db40a82c46d5a112772a1b761da1-shard-0",
-        "claimed_at": "2026-12-05T17:17:04.512305+00:00",
-        "lease_expires_at": "2026-12-05T23:17:04.512305+00:00",
-        "run_id": "47518228353"
       },
       "previous_target_id": "31757753",
       "prepared": {
@@ -523260,5 +523262,5 @@
       }
     }
   },
-  "updated_at": "2026-12-05T17:17:08.524536+00:00"
+  "updated_at": "2026-12-05T17:18:54.182587+00:00"
 }
