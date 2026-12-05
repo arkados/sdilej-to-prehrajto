@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-05T18:12:19.383332+00:00
+Poslední aktualizace (UTC): 2026-12-05T18:12:26.482241+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -854,7 +854,7 @@ Kontrol: 113; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvo
 | [Gaua (2025) 1080p CZ Titulky](https://prehraj.to/gaua-2025-1080p-cz-titulky-mkv/c1cad02e0cadbbd8) (ID 30923824) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.326606+00:00 |
 | [Generace Zombies (2023) SD CZ Titulky](https://prehraj.to/generace-zombies-2023-sd-cz-titulky-mkv/b60fb85abd91b918) (ID 30619023) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.324338+00:00 |
 | [Geomgaek (2020) 1080p CZ Titulky](https://prehraj.to/geomgaek-2020-1080p-cz-titulky-mkv/3923dd4af370e51a) (ID 29468294) | [Sdílej 15095618](https://sdilej.cz/15095618/geomgaek.2020-the.swordsman.sktit.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T03:04:33.725807+00:00 |
-| [George Michael: Freedom (2017) 1080p CZ Titulky](https://prehraj.to/george-michael-freedom-2017-1080p-cz-titulky-mp4/a9afcb03560f32b0) (ID 29394134) | [Sdílej 34774695](https://sdilej.cz/34774695/george-michael-freedom-2017-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T02:49:19.212903+00:00 |
+| [George Michael: Freedom (2017) 1080p CZ Titulky](https://prehraj.to/george-michael-freedom-2017-1080p-cz-titulky-mp4/a9afcb03560f32b0) (ID 29394134) | [Sdílej 34774695](https://sdilej.cz/34774695/george-michael-freedom-2017-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:12:26.482106+00:00 |
 | [Get Away (2024) 1080p CZ Titulky](https://prehraj.to/get-away-2024-1080p-cz-titulky-mkv/64c67ecc692ed9ad) (ID 30372447) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.322915+00:00 |
 | [Ghost House (2017) 720p CZ Titulky](https://prehraj.to/ghost-house-2017-720p-cz-titulky-avi/5119888048f2d797) (ID 30390114) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.323040+00:00 |
 | [Ghost Killer (2024) 1080p CZ Titulky](https://prehraj.to/ghost-killer-2024-1080p-cz-titulky-mkv/95240e3d04bb1efa) (ID 31228755) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-05T18:08:30.330809+00:00 |
