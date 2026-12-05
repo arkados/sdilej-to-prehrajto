@@ -159379,13 +159379,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='Jethro Tulls Ian Anderson Thick As A Brick Live In Iceland 2014 online | Sdilej.cz'; bytes=190211; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-12-01T19:35:00.242801+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/jethro-tulls-ian-anderson-thick-as-a-brick-live-in-iceland/s/-6 (HTTP None)",
           "attempted_at": "2026-12-01T21:10:35.915187+00:00"
         },
@@ -159398,6 +159391,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-01T21:49:47.733667+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T08:51:37.537095+00:00"
         }
       ]
     },
@@ -432786,16 +432786,6 @@
     "11428": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-27T08:49:04.145902+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -432811,6 +432801,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-01T21:50:53.919380+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-05T08:51:40.578293+00:00"
         }
       ]
     },
@@ -725335,5 +725332,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-05T08:51:35.674703+00:00"
+  "updated_at": "2026-12-05T08:51:40.578293+00:00"
 }
