@@ -11103,15 +11103,6 @@
         {
           "status": "no_acceptable_source",
           "permanent": false,
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-25T08:24:31.165787+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
           "empty_reason": "no_matching_listing",
           "discovery_complete": true,
           "search_response_validated": true,
@@ -11125,6 +11116,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search needs deep review",
           "attempted_at": "2026-12-01T17:11:44.650790+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-06T02:10:17.571249+00:00"
         }
       ]
     },
@@ -21229,13 +21230,6 @@
     "32346": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
-          "reason": "Catalog source availability needs deep review",
-          "attempted_at": "2026-12-05T19:57:25.250164+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -21251,6 +21245,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-12-06T02:02:57.510172+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
+          "reason": "Request failed for https://sdilej.cz/eega/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-06T02:10:02.969157+00:00"
         }
       ]
     },
@@ -724390,5 +724391,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T02:09:03.269940+00:00"
+  "updated_at": "2026-12-06T02:10:17.571249+00:00"
 }
