@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:35:51.206082+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:35:59.384836+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -29,7 +29,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [1920 Bitwa Warszawska (2011) 720p CZ Titulky](https://prehraj.to/1920-bitwa-warszawska-2011-720p-cz-titulky-mp4/a5a3cdbaf58eabaa) (ID 31372997) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.289910+00:00 |
 | [1922 (2017) 720p CZ Titulky](https://prehraj.to/1922-2017-720p-cz-titulky-avi/31309e7ef78ffaa2) (ID 31372845) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.289865+00:00 |
 | [1944 (2015) 1080p CZ Titulky](https://prehraj.to/1944-2015-1080p-cz-titulky-mkv/6d2665fe263975fd) (ID 31372279) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.289595+00:00 |
-| [1BR (2019) 1080p CZ Titulky](https://prehraj.to/1br-2019-1080p-cz-titulky-mkv/5e3b89f44bab2fa7) (ID 29688992) | [Sdílej 13377582](https://sdilej.cz/13377582/1br.2019.1080p.web-dl.h264.ac3-evo.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:44:12.222090+00:00 |
+| [1BR (2019) 1080p CZ Titulky](https://prehraj.to/1br-2019-1080p-cz-titulky-mkv/5e3b89f44bab2fa7) (ID 29688992) | [Sdílej 13377582](https://sdilej.cz/13377582/1br.2019.1080p.web-dl.h264.ac3-evo.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:35:59.384706+00:00 |
 | [20.0 Megaquake (2022) SD CZ Titulky](https://prehraj.to/20-0-megaquake-2022-sd-cz-titulky-mp4/8f0322e0a9504d0b) (ID 29295641) | [Sdílej 34760691](https://sdilej.cz/34760691/20.0-megaquake-2022-sk-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:16:26.286676+00:00 |
 | [200 metrů (2020) 1080p CZ Titulky](https://prehraj.to/200-metru-2020-1080p-cz-titulky-mp4/3affe035c9175021) (ID 30040571) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.268442+00:00 |
 | [2000 Meters to Andriivka (2025) 1080p CZ Titulky](https://prehraj.to/2000-meters-to-andriivka-2025-1080p-cz-titulky-mkv/5fb4a9c09b1986ee) (ID 31372438) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.289662+00:00 |
