@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:14:36.845334+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:14:45.043126+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1770,7 +1770,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Pečovatel (2014) 1080p CZ Titulky](https://prehraj.to/pecovatel-2014-1080p-cz-titulky-mkv/9a5e8f6437c03b70) (ID 30886560) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.646486+00:00 |
 | [Phantasm IV: Oblivion (1998) 1080p CZ Titulky](https://prehraj.to/phantasm-iv-oblivion-1998-1080p-cz-titulky-mp4/5262582f0b422e54) (ID 29723303) | [Sdílej 34783709](https://sdilej.cz/34783709/phantasm-iv-oblivion-1998-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:57:00.479000+00:00 |
 | [Phantom (2013) 4K CZ Titulky.mkv](https://prehraj.to/phantom-2013-4k-cz-titulky-mkv/17f3cd9d6cf104e1) (ID 29650273) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.633773+00:00 |
-| [Phantom (2015) SD CZ Titulky](https://prehraj.to/phantom-2015-sd-cz-titulky-mp4/9097442586fc0a3b) (ID 29615023) | [Sdílej 34775805](https://sdilej.cz/34775805/phantom-2015-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:17:29.917615+00:00 |
+| [Phantom (2015) SD CZ Titulky](https://prehraj.to/phantom-2015-sd-cz-titulky-mp4/9097442586fc0a3b) (ID 29615023) | [Sdílej 34775805](https://sdilej.cz/34775805/phantom-2015-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:14:45.043009+00:00 |
 | [Phenomena (1985) 1080p CZ Titulky](https://prehraj.to/phenomena-1985-1080p-cz-titulky-mkv/66c204110bb4b76b) (ID 30900890) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.646893+00:00 |
 | [Phil (2019) 1080p CZ Titulky](https://prehraj.to/phil-2019-1080p-cz-titulky-mp4/bbe55f5635d61a35) (ID 29526645) | [Sdílej 34773646](https://sdilej.cz/34773646/phil-2019-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:33:04.167518+00:00 |
 | [Piková dáma (2019) SD CZ Titulky](https://prehraj.to/pikova-dama-2019-sd-cz-titulky-mkv/f6154c6495866b01) (ID 30771494) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.644458+00:00 |
