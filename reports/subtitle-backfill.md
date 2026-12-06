@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:49:18.114547+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:49:27.671276+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1741,7 +1741,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Papírový život (2021) 1080p CZ Titulky](https://prehraj.to/papirovy-zivot-2021-1080p-cz-titulky-mp4/f9f8a72792f7a411) (ID 29220346) | [Sdílej 34729011](https://sdilej.cz/34729011/papirovy-zivot-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:25:32.598694+00:00 |
 | [Paradise City (2019) SD CZ Titulky](https://prehraj.to/paradise-city-2019-sd-cz-titulky-avi/a3960111d027f033) (ID 29818623) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.263170+00:00 |
 | [Paradise v plamenech (2019) 1080p CZ Titulky](https://prehraj.to/paradise-v-plamenech-2019-1080p-cz-titulky-mp4/ff885716a15d5121) (ID 30040420) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.268434+00:00 |
-| [Paradox (2016) 1080p CZ Titulky](https://prehraj.to/paradox-2016-1080p-cz-titulky-mp4/bb4a8e887841423f) (ID 29733276) | [Sdílej 34737704](https://sdilej.cz/34737704/paradox-2016-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:01:35.670691+00:00 |
+| [Paradox (2016) 1080p CZ Titulky](https://prehraj.to/paradox-2016-1080p-cz-titulky-mp4/bb4a8e887841423f) (ID 29733276) | [Sdílej 34737704](https://sdilej.cz/34737704/paradox-2016-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:49:27.671091+00:00 |
 | [Paranormal Activity: Next of Kin (2021) 1080p CZ Titulky](https://prehraj.to/paranormal-activity-next-of-kin-2021-1080p-cz-titulky-mp4/b2d59477e5d385c0) (ID 30387383) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.270721+00:00 |
 | [Parasyte: Part 1 (2014) 1080p CZ Titulky](https://prehraj.to/parasyte-part-1-2014-1080p-cz-titulky-mkv/5566de55fec27d8e) (ID 31465361) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.291512+00:00 |
 | [Parazit z chlaďáku (2026) 4K CZ Titulky](https://prehraj.to/parazit-z-chladaku-2026-4k-cz-titulky-mkv/08036b151de6ef92) (ID 29911970) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.265104+00:00 |
