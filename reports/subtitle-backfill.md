@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:42:28.855340+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:42:38.834435+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1262,7 +1262,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Kulky Spravedlnosti (2019) 1080p CZ Titulky](https://prehraj.to/kulky-spravedlnosti-2019-1080p-cz-titulky-mp4/929d935b71e6db53) (ID 29911357) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.264908+00:00 |
 | [Kurt Cobain: Montage of Heck (2015) 720p CZ Titulky](https://prehraj.to/kurt-cobain-montage-of-heck-2015-720p-cz-titulky-mkv/d3a13da3fdd1fee1) (ID 31194537) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.287632+00:00 |
 | [Kuwaresma (2019) 1080p CZ Titulky](https://prehraj.to/kuwaresma-2019-1080p-cz-titulky-mp4/ce64f8d0f9b55b2d) (ID 29850998) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.263335+00:00 |
-| [Kuře melancholik (1999) SD CZ Titulky](https://prehraj.to/kure-melancholik-1999-sd-cz-titulky-avi/44ec618802772a13) (ID 29717529) | [Sdílej 35068780](https://sdilej.cz/35068780/kure-melancholik.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:52:56.598749+00:00 |
+| [Kuře melancholik (1999) SD CZ Titulky](https://prehraj.to/kure-melancholik-1999-sd-cz-titulky-avi/44ec618802772a13) (ID 29717529) | [Sdílej 35068780](https://sdilej.cz/35068780/kure-melancholik.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:42:38.834313+00:00 |
 | [Kyberpeklo: Jak odhalit zneužívání na internetu (2022) SD CZ Titulky](https://prehraj.to/kyberpeklo-jak-odhalit-zneuzivani-na-internetu-2022-sd-cz-titulky-mkv/f39fd4b8ee0d38a5) (ID 29262983) | [Sdílej 34842907](https://sdilej.cz/34842907/cyber-hell-exposing-an-internet-horror-2022-dokumentarni-krimi-jizni-korea-cz-titulky.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:16:25.100494+00:00 |
 | [Kámoši (2022) 1080p CZ Titulky](https://prehraj.to/kamosi-2022-1080p-cz-titulky-mp4/be3ea61bf549d42a) (ID 30299617) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.269954+00:00 |
 | [Kóma (2019) 1080p CZ Titulky](https://prehraj.to/koma-2019-1080p-cz-titulky-mkv/f0f88fb1ca3c3207) (ID 30960535) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.283345+00:00 |
