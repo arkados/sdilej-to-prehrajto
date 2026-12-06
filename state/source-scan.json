@@ -21403,16 +21403,6 @@
     "22074": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-06T08:17:55.295052+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -21425,6 +21415,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search cooldown is active",
           "attempted_at": "2026-12-06T14:58:34.611658+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-06T16:09:34.611434+00:00"
         }
       ]
     },
@@ -109956,13 +109953,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='Michael Jackson The Legend Continues 1988 online | Sdilej.cz'; bytes=189749; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-12-06T13:12:15.627664+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Michael Jackson The Legend Continues 1988 online | Sdilej.cz'; bytes=216028; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Lupin Vriskot 6 2023 Meduza Deluxe Loki S01e04 Nikdo Te Nezachrani Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
           "attempted_at": "2026-12-06T13:43:59.642525+00:00"
         },
@@ -109972,6 +109962,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Michael Jackson The Legend Continues 1988 online | Sdilej.cz'; bytes=216106; notice=Kvalita Vše 4K 1080p+ 720p+ Uživatelé také hledají: Mission Imposible Mission Impossible Odplata Bratrstvo Nesmrtelnych Equalizer 2014 Pretizeni Přejdi na roční plán a ušetři! 🎁 ROČNÍ PLÁN = 1 MĚSÍC ZDARMA Platíš jen ~137 Kč/měs. místo 149 Kč Zbývající dny měsíčního plánu: - Hodnota zbývajících dní: - Cena ročního plánu: - K doplacení: - Načítám informace... ✅ Přejít na roční plán Možná později",
           "attempted_at": "2026-12-06T14:55:12.247100+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Michael Jackson The Legend Continues 1988 online | Sdilej.cz'; bytes=189749; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-06T16:09:29.493561+00:00"
         }
       ]
     },
@@ -723937,5 +723934,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T15:34:26.424195+00:00"
+  "updated_at": "2026-12-06T16:09:34.611434+00:00"
 }
