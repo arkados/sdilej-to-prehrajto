@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:20:55.943083+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:21:04.200687+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -429,7 +429,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Cizí oči (1981) 1080p CZ Titulky](https://prehraj.to/cizi-oci-1981-1080p-cz-titulky-mkv/ad6fae4b71b4b32e) (ID 29578873) | [Sdílej 28527253](https://sdilej.cz/28527253/cizi-oci-eyes-of-a-stranger-1981-fhd-.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:45:07.588170+00:00 |
 | [Clara (2018) SD CZ Titulky](https://prehraj.to/clara-2018-sd-cz-titulky-mkv/e34b2249266f3b5d) (ID 29631340) | [Sdílej 12083199](https://sdilej.cz/12083199/clara-2018-web-dlrip-cz-tit.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:20:35.689513+00:00 |
 | [Clear Cut (2024) 720p CZ Titulky](https://prehraj.to/clear-cut-2024-720p-cz-titulky-mp4/ab83a817a6c97c2e) (ID 29904826) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.634710+00:00 |
-| [Clementine (2019) SD CZ Titulky](https://prehraj.to/clementine-2019-sd-cz-titulky-mp4/b6498d84ba059ae3) (ID 29642593) | [Sdílej 13852261](https://sdilej.cz/13852261/clementine.2019.web-dl.x264-fgt.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:25:22.014991+00:00 |
+| [Clementine (2019) SD CZ Titulky](https://prehraj.to/clementine-2019-sd-cz-titulky-mp4/b6498d84ba059ae3) (ID 29642593) | [Sdílej 13852261](https://sdilej.cz/13852261/clementine.2019.web-dl.x264-fgt.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:21:04.200558+00:00 |
 | [Cloclo (2012) SD CZ Titulky](https://prehraj.to/cloclo-2012-sd-cz-titulky-mp4/4684cc43b2258c02) (ID 30889627) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.646685+00:00 |
 | [Clown (2019) 1080p CZ Titulky](https://prehraj.to/clown-2019-1080p-cz-titulky-mkv/81e7716c4c9f3b0e) (ID 30448522) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.641053+00:00 |
 | [Co jsme udělali slepicím (1978) 1080p CZ Titulky](https://prehraj.to/co-jsme-udelali-slepicim-1978-1080p-cz-titulky-mp4/dc53c0177d7d54d7) (ID 30476717) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.641341+00:00 |
