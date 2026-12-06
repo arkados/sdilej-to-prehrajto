@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:07:55.782468+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:08:08.398036+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1845,7 +1845,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [Pozdě na hněv (2016) SD CZ Titulky](https://prehraj.to/pozde-na-hnev-2016-sd-cz-titulky-mp4/ff86476c7956e21d) (ID 31094011) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.629821+00:00 |
 | [Poznamenaní (1948) SD CZ Titulky](https://prehraj.to/poznamenani-1948-sd-cz-titulky-avi/ea2fbc32bfd5425d) (ID 31194843) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.630237+00:00 |
 | [Pozvání (2026) 1440p CZ Titulky](https://prehraj.to/pozvani-2026-1440p-cz-titulky-mkv/9e01221f9a3d4d61) (ID 31027047) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.629001+00:00 |
-| [Požehnání (2021) SD CZ Titulky](https://prehraj.to/pozehnani-2021-sd-cz-titulky-avi/3906a26d23e1f6d3) (ID 29785951) | [Sdílej 24242950](https://sdilej.cz/24242950/benediction.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:18:00.867595+00:00 |
+| [Požehnání (2021) SD CZ Titulky](https://prehraj.to/pozehnani-2021-sd-cz-titulky-avi/3906a26d23e1f6d3) (ID 29785951) | [Sdílej 24242950](https://sdilej.cz/24242950/benediction.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:08:08.397904+00:00 |
 | [Požár (2021) 1080p CZ Titulky](https://prehraj.to/pozar-2021-1080p-cz-titulky-mkv/4fa9d3649a82e6c2) (ID 30781479) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.625902+00:00 |
 | [Požáry (2010) SD CZ Titulky](https://prehraj.to/pozary-2010-sd-cz-titulky-mkv/b5fb466d02e5e32a) (ID 29278839) | [Sdílej 14010999](https://sdilej.cz/14010999/incendies.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:11:17.920054+00:00 |
 | [Pramen panny (1960) 1080p CZ Titulky](https://prehraj.to/pramen-panny-1960-1080p-cz-titulky-mkv/7e1ce4846d09ed3a) (ID 29179268) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.615863+00:00 |
