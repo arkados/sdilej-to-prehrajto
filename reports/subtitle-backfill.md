@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:26:46.161504+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:26:52.997850+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1697,7 +1697,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Opičí Král 2 (2016) SD CZ Titulky](https://prehraj.to/opici-kral-2-2016-sd-cz-titulky-mp4/fe8fd3411741f183) (ID 29934306) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.636366+00:00 |
 | [Orang Ikan (2024) 1080p CZ Titulky](https://prehraj.to/orang-ikan-2024-1080p-cz-titulky-mkv/3b3bcd5d2451f674) (ID 31249414) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.653477+00:00 |
 | [Orlando (1992) 1080p CZ Titulky](https://prehraj.to/orlando-1992-1080p-cz-titulky-mp4/8eb23d1a316941cc) (ID 31028382) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.650649+00:00 |
-| [Osamělí vlci (2019) 1080p CZ Titulky](https://prehraj.to/osameli-vlci-2019-1080p-cz-titulky-mkv/485b0ab0d1f3f27b) (ID 29655964) | [Sdílej 17308103](https://sdilej.cz/17308103/osameli-vlci-lone-wolves-2019-1080p-cz-titl.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:32:09.689583+00:00 |
+| [Osamělí vlci (2019) 1080p CZ Titulky](https://prehraj.to/osameli-vlci-2019-1080p-cz-titulky-mkv/485b0ab0d1f3f27b) (ID 29655964) | [Sdílej 17308103](https://sdilej.cz/17308103/osameli-vlci-lone-wolves-2019-1080p-cz-titl.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:26:52.997725+00:00 |
 | [Osiris (2025) 1080p CZ Titulky](https://prehraj.to/osiris-2025-1080p-cz-titulky-mkv/9f05af37503344b9) (ID 31373172) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.654350+00:00 |
 | [Osmá noc (2021) 1080p CZ Titulky](https://prehraj.to/osma-noc-2021-1080p-cz-titulky-mp4/3a4ea5d9034a28e4) (ID 29914467) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.635397+00:00 |
 | [Ostap Bender. The Empire's Gold (2021) 720p CZ Titulky](https://prehraj.to/ostap-bender-the-empire-s-gold-2021-720p-cz-titulky-mp4/bcd4980be1e59eed) (ID 31421682) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.655259+00:00 |
