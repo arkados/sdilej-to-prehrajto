@@ -393808,13 +393808,6 @@
     "10996": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-06T13:41:49.233324+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -393830,6 +393823,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search needs deep review",
           "attempted_at": "2026-12-06T19:52:45.506335+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Mayerling 1968 online | Sdilej.cz'; bytes=189182; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-06T20:12:47.949293+00:00"
         }
       ]
     },
@@ -723892,5 +723892,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T19:57:45.505734+00:00"
+  "updated_at": "2026-12-06T20:12:47.949293+00:00"
 }
