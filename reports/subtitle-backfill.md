@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:30:11.952042+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:30:19.403917+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -923,7 +923,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Hardcore Never Dies (2023) 1080p CZ Titulky](https://prehraj.to/hardcore-never-dies-2023-1080p-cz-titulky-mp4/8441ee55ed9068ac) (ID 29674776) | [Sdílej 34725933](https://sdilej.cz/34725933/hardcore-never-dies-2023-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:37:19.741172+00:00 |
 | [Harold a Maude (1971) 1080p CZ Titulky](https://prehraj.to/harold-a-maude-1971-1080p-cz-titulky-mkv/3f925d20214ae1d5) (ID 30765164) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.644410+00:00 |
 | [Harpoon (2019) 1080p CZ Titulky](https://prehraj.to/harpoon-2019-1080p-cz-titulky-mkv/1bf2db896994fdeb) (ID 30740972) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.643989+00:00 |
-| [Harriet (2019) SD CZ Titulky](https://prehraj.to/harriet-2019-sd-cz-titulky-mp4/a5baaee104411b2a) (ID 29672979) | [Sdílej 34695153](https://sdilej.cz/34695153/harriet-2019-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:36:26.540726+00:00 |
+| [Harriet (2019) SD CZ Titulky](https://prehraj.to/harriet-2019-sd-cz-titulky-mp4/a5baaee104411b2a) (ID 29672979) | [Sdílej 34695153](https://sdilej.cz/34695153/harriet-2019-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:30:19.403800+00:00 |
 | [Hasee Toh Phasee (2014) SD CZ Titulky](https://prehraj.to/hasee-toh-phasee-2014-sd-cz-titulky-mp4/d94a50c1052b78a2) (ID 29562725) | [Sdílej 34776933](https://sdilej.cz/34776933/hasee-toh-phasee-2014-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:39:19.256442+00:00 |
 | [Hatched (2021) 1080p CZ Titulky](https://prehraj.to/hatched-2021-1080p-cz-titulky-mkv/c15f08673a97d610) (ID 29914981) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.635452+00:00 |
 | [Hatchet (2006) SD CZ Titulky](https://prehraj.to/hatchet-2006-sd-cz-titulky-mp4/ed511f0ec0d40fe3) (ID 29916659) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.635606+00:00 |
