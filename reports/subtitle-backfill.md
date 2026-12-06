@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:27:16.964199+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:27:24.385312+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -379,7 +379,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Captain Hook: The Cursed Tides (2025) 720p CZ Titulky](https://prehraj.to/captain-hook-the-cursed-tides-2025-720p-cz-titulky-mp4/678ec1e2332eede9) (ID 31042082) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.651199+00:00 |
 | [Captive State (2019) 4K CZ Titulky](https://prehraj.to/captive-state-2019-4k-cz-titulky-mkv/4bc67c083ffe4295) (ID 31036301) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.651038+00:00 |
 | [Cargo (2017) 720p CZ Titulky](https://prehraj.to/cargo-2017-720p-cz-titulky-mkv/4f18dd41129a501f) (ID 30302934) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.639205+00:00 |
-| [Carnaval (2021) 1080p CZ Titulky](https://prehraj.to/carnaval-2021-1080p-cz-titulky-mp4/8f3c8f810b229479) (ID 29656573) | [Sdílej 34731482](https://sdilej.cz/34731482/carnaval-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:32:49.799001+00:00 |
+| [Carnaval (2021) 1080p CZ Titulky](https://prehraj.to/carnaval-2021-1080p-cz-titulky-mp4/8f3c8f810b229479) (ID 29656573) | [Sdílej 34731482](https://sdilej.cz/34731482/carnaval-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:27:24.385194+00:00 |
 | [Carnifex (2022) 1080p CZ Titulky](https://prehraj.to/carnifex-2022-1080p-cz-titulky-mkv/5b7276964a06c83c) (ID 30959587) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.649551+00:00 |
 | [Carrie Pilby (2017) 1080p CZ Titulky](https://prehraj.to/carrie-pilby-2017-1080p-cz-titulky-mp4/3d8283cf15969e3e) (ID 30123501) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.637844+00:00 |
 | [Casanova '70 (1965) 1080p CZ Titulky](https://prehraj.to/casanova-70-1965-1080p-cz-titulky-mp4/82dd2846efd41eb7) (ID 30916731) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.647583+00:00 |
