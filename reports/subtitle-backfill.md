@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:45:28.730455+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:45:36.672352+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1973,7 +1973,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Roger Waters: The Wall (2014) 1080p CZ Titulky](https://prehraj.to/roger-waters-the-wall-2014-1080p-cz-titulky-avi/9386ceb9b629f18b) (ID 31050107) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.286262+00:00 |
 | [Rogue Hostage (2021) SD CZ Titulky](https://prehraj.to/rogue-hostage-2021-sd-cz-titulky-mkv/f1f67d27465998cc) (ID 30633004) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.273357+00:00 |
 | [Rogue Warfare (2019) SD CZ Titulky](https://prehraj.to/rogue-warfare-2019-sd-cz-titulky-mp4/29ec98d00f164275) (ID 30939366) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.282053+00:00 |
-| [Rok, kdy jsem začala masturbovat (2022) 1080p CZ Titulky](https://prehraj.to/rok-kdy-jsem-zacala-masturbovat-2022-1080p-cz-titulky-mp4/bbdfbd2beaa38b58) (ID 29722723) | [Sdílej 34726868](https://sdilej.cz/34726868/rok-kdy-jsem-zacala-masturbovat-2022-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:56:40.614625+00:00 |
+| [Rok, kdy jsem začala masturbovat (2022) 1080p CZ Titulky](https://prehraj.to/rok-kdy-jsem-zacala-masturbovat-2022-1080p-cz-titulky-mp4/bbdfbd2beaa38b58) (ID 29722723) | [Sdílej 34726868](https://sdilej.cz/34726868/rok-kdy-jsem-zacala-masturbovat-2022-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:45:36.672226+00:00 |
 | [Roklina (2025) 1080p CZ Titulky](https://prehraj.to/roklina-2025-1080p-cz-titulky-mkv/b10d70574009d130) (ID 31046331) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.285813+00:00 |
 | [Ronaldo (2015) SD CZ Titulky](https://prehraj.to/ronaldo-2015-sd-cz-titulky-mkv/646469ea143ffed3) (ID 30293318) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.269844+00:00 |
 | [Ronaldo vs. Messi: Face Off! (2017) 1080p CZ Titulky](https://prehraj.to/ronaldo-vs-messi-face-off-2017-1080p-cz-titulky-mp4/57adab814b4959b1) (ID 30578004) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.272449+00:00 |
