@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:18:52.207291+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:19:05.390237+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1867,7 +1867,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Proti přírodě (2014) 1080p CZ Titulky](https://prehraj.to/proti-prirode-2014-1080p-cz-titulky-mp4/66fd2542e287a0b8) (ID 30066066) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.637540+00:00 |
 | [Provokatéři (2024) 4K CZ Titulky](https://prehraj.to/provokateri-2024-4k-cz-titulky-mkv/d41d2a9be63b447f) (ID 30595222) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.642547+00:00 |
 | [Proximity (2020) SD CZ Titulky](https://prehraj.to/proximity-2020-sd-cz-titulky-avi/9dcf14f03dc9cd80) (ID 30406609) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.640422+00:00 |
-| [Proč jsem se jen ženil (2007) 1080p CZ Titulky](https://prehraj.to/proc-jsem-se-jen-zenil-2007-1080p-cz-titulky-mp4/d00c4f2fc10b53ee) (ID 29638103) | [Sdílej 32449354](https://sdilej.cz/32449354/why-did-i-get-married-2007-eng1080p-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:22:50.270776+00:00 |
+| [Proč jsem se jen ženil (2007) 1080p CZ Titulky](https://prehraj.to/proc-jsem-se-jen-zenil-2007-1080p-cz-titulky-mp4/d00c4f2fc10b53ee) (ID 29638103) | [Sdílej 32449354](https://sdilej.cz/32449354/why-did-i-get-married-2007-eng1080p-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:19:05.390102+00:00 |
 | [První muži na měsíci (1964) 1080p CZ Titulky](https://prehraj.to/prvni-muzi-na-mesici-1964-1080p-cz-titulky-mkv/971b9b08e0730c2e) (ID 29366588) | [Sdílej 17636997](https://sdilej.cz/17636997/first.men.in.the.moon.1964.remastered.1080p.bluray.dd5.1.hevc.x265.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:31:24.652890+00:00 |
 | [Prvotní světlo (2018) 1080p CZ Titulky](https://prehraj.to/prvotni-svetlo-2018-1080p-cz-titulky-mkv/378f69152a622a74) (ID 30447140) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.641044+00:00 |
 | [Présumé coupable (2011) 720p CZ Titulky](https://prehraj.to/presume-coupable-2011-720p-cz-titulky-avi/565a6e3b27656485) (ID 29440619) | [Sdílej 15151822](https://sdilej.cz/15151822/obvineny-presume-coupable-guilty-2011-.-bdrip.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:22:08.303101+00:00 |
