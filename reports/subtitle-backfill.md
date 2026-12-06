@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:16:27.444287+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:16:41.019820+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1675,7 +1675,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [Om Shanti Om (2007) 720p CZ Titulky](https://prehraj.to/om-shanti-om-2007-720p-cz-titulky-mp4/13bb7cb924f661f1) (ID 29314549) | [Sdílej 34751266](https://sdilej.cz/34751266/om-shanti-om-2007-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:21:29.936603+00:00 |
 | [Omlouvám se! (2013) SD CZ Titulky](https://prehraj.to/omlouvam-se-2013-sd-cz-titulky-mp4/0f6afaebd2838e33) (ID 30695444) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.625275+00:00 |
 | [Omniscient Reader: The Prophecy (2025) 1080p CZ Titulky](https://prehraj.to/omniscient-reader-the-prophecy-2025-1080p-cz-titulky-mkv/d5a19ece60dee2e7) (ID 31468947) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.631797+00:00 |
-| [Omukade (2026) 1080p CZ Titulky](https://prehraj.to/omukade-2026-1080p-cz-titulky-mp4/d314a1788a35b7ca) (ID 29221022) | [Sdílej 34909938](https://sdilej.cz/34909938/omukade-2026-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:25:51.006208+00:00 |
+| [Omukade (2026) 1080p CZ Titulky](https://prehraj.to/omukade-2026-1080p-cz-titulky-mp4/d314a1788a35b7ca) (ID 29221022) | [Sdílej 34909938](https://sdilej.cz/34909938/omukade-2026-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:16:41.019700+00:00 |
 | [One Direction: This Is Us (2013) SD CZ Titulky](https://prehraj.to/one-direction-this-is-us-2013-sd-cz-titulky-mp4/a75aadf19d9bd698) (ID 30926502) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.627623+00:00 |
 | [One Mile: Chapter One (2026) 1080p CZ Titulky](https://prehraj.to/one-mile-chapter-one-2026-1080p-cz-titulky-mkv/f1452b33771916cb) (ID 30617797) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.624811+00:00 |
 | [One More Shot (2024) 720p CZ Titulky](https://prehraj.to/one-more-shot-2024-720p-cz-titulky-mkv/e9c2f44e9819bced) (ID 29967909) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.620412+00:00 |
