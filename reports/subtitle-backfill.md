@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:18:07.649957+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:18:15.508549+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1225,7 +1225,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [Kos (2024) 1080p CZ Titulky](https://prehraj.to/kos-2024-1080p-cz-titulky-mp4/7f0b9a563faa7a1e) (ID 30504257) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.624033+00:00 |
 | [Kosh SD CZ Titulky](https://prehraj.to/kosh-sd-cz-titulky-mp4/f034feea2465f1a1) (ID 30442829) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.623572+00:00 |
 | [Kozara (1962) SD CZ Titulky](https://prehraj.to/kozara-1962-sd-cz-titulky-mp4/5bdc5ef801e8d00d) (ID 29355142) | [Sdílej 34699946](https://sdilej.cz/34699946/kozara-1962-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:30:17.233358+00:00 |
-| [Kočičky (2020) 1080p CZ Titulky](https://prehraj.to/kocicky-2020-1080p-cz-titulky-mp4/020b6904a7b0311c) (ID 30647101) | [Sdílej 34712572](https://sdilej.cz/34712572/kocicky-2020-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:27:32.215988+00:00 |
+| [Kočičky (2020) 1080p CZ Titulky](https://prehraj.to/kocicky-2020-1080p-cz-titulky-mp4/020b6904a7b0311c) (ID 30647101) | [Sdílej 34712572](https://sdilej.cz/34712572/kocicky-2020-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:18:15.508423+00:00 |
 | [Kočičí odysea (2024) 1080p CZ Titulky](https://prehraj.to/kocici-odysea-2024-1080p-cz-titulky-mkv/eb5aca06a2875658) (ID 31154588) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.629903+00:00 |
 | [Kožené kalhoty v St. Tropez (1980) SD CZ Titulky](https://prehraj.to/kozene-kalhoty-v-st-tropez-1980-sd-cz-titulky-mkv/2404541c7bd2cb67) (ID 31162507) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.629990+00:00 |
 | [Kraj světa (2019) 1080p CZ Titulky](https://prehraj.to/kraj-sveta-2019-1080p-cz-titulky-mkv/9f6d9430b261e90b) (ID 30625517) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.624874+00:00 |
