@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:11:37.383820+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:11:45.208066+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2008,7 +2008,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [Samantha Darko (2009) 1080p CZ Titulky](https://prehraj.to/samantha-darko-2009-1080p-cz-titulky-mkv/51acfcf77594b9cc) (ID 30524195) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.624105+00:00 |
 | [Samsara (2011) SD CZ Titulky](https://prehraj.to/samsara-2011-sd-cz-titulky-avi/cae0d93b18fa4f4e) (ID 31392042) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.631462+00:00 |
 | [Samurai Marathon (2019) SD CZ Titulky](https://prehraj.to/samurai-marathon-2019-sd-cz-titulky-mp4/46e18343a6a9b2d8) (ID 30478898) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.623846+00:00 |
-| [Samuraj - Musaši Mijamoto: Souboj na ostrově Ganrjú (1956) SD CZ Titulky](https://prehraj.to/samuraj-musasi-mijamoto-souboj-na-ostrove-ganrju-1956-sd-cz-titulky-mp4/aed7498ebad752ae) (ID 29846766) | [Sdílej 34756127](https://sdilej.cz/34756127/samuraj-musasi-mijamoto-souboj-na-ostrove-ganrju-1956-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:21:41.988806+00:00 |
+| [Samuraj - Musaši Mijamoto: Souboj na ostrově Ganrjú (1956) SD CZ Titulky](https://prehraj.to/samuraj-musasi-mijamoto-souboj-na-ostrove-ganrju-1956-sd-cz-titulky-mp4/aed7498ebad752ae) (ID 29846766) | [Sdílej 34756127](https://sdilej.cz/34756127/samuraj-musasi-mijamoto-souboj-na-ostrove-ganrju-1956-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:11:45.207949+00:00 |
 | [Sanam Re (2016) SD CZ Titulky](https://prehraj.to/sanam-re-2016-sd-cz-titulky-mp4/8fc18c80b2bdb916) (ID 30911420) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.627213+00:00 |
 | [Sanatorium pod Klepsydrą (1973) 720p CZ Titulky](https://prehraj.to/sanatorium-pod-klepsydra-1973-720p-cz-titulky-mkv/76eb575138bb311e) (ID 31088940) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.629775+00:00 |
 | [Sandy Wexler (2017) SD CZ Titulky](https://prehraj.to/sandy-wexler-2017-sd-cz-titulky-mp4/024c43829f549150) (ID 30387240) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.622919+00:00 |
