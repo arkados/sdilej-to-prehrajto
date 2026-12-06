@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:11:10.258120+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:11:19.794469+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2042,7 +2042,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [Sebevražedný oddíl: Rozpoutané peklo (2018) SD CZ Titulky](https://prehraj.to/sebevrazedny-oddil-rozpoutane-peklo-2018-sd-cz-titulky-avi/a1443e558f0b4543) (ID 30887521) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.626746+00:00 |
 | [Secret Weapon (2019) SD CZ Titulky](https://prehraj.to/secret-weapon-2019-sd-cz-titulky-mp4/d075d73605a09888) (ID 30455246) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.623695+00:00 |
 | [Secrets in the Sky: The Untold Story of Skunk Works (2019) 1080p CZ Titulky](https://prehraj.to/secrets-in-the-sky-the-untold-story-of-skunk-works-2019-1080p-cz-titulky-mp4/d97cb97bc77e91f8) (ID 30064235) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.620990+00:00 |
-| [Sedlák (2019) 720p CZ Titulky](https://prehraj.to/sedlak-2019-720p-cz-titulky-mp4/6b72ee4f346efa22) (ID 29828988) | [Sdílej 34733869](https://sdilej.cz/34733869/sedlak-2019-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:21:13.249259+00:00 |
+| [Sedlák (2019) 720p CZ Titulky](https://prehraj.to/sedlak-2019-720p-cz-titulky-mp4/6b72ee4f346efa22) (ID 29828988) | [Sdílej 34733869](https://sdilej.cz/34733869/sedlak-2019-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:11:19.794338+00:00 |
 | [Sedm dní odplaty (2010) 1080p CZ Titulky](https://prehraj.to/sedm-dni-odplaty-2010-1080p-cz-titulky-mkv/ec78df6dc0b4d8ad) (ID 29819976) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.618475+00:00 |
 | [Sedm pěstí (1978) 1080p CZ Titulky](https://prehraj.to/sedm-pesti-1978-1080p-cz-titulky-mkv/c830aa8c67c51290) (ID 30309238) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.622318+00:00 |
 | [Sedm samurajů (1954) SD CZ Titulky](https://prehraj.to/sedm-samuraju-1954-sd-cz-titulky-avi/4053412073e3d4a0) (ID 30910800) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.627185+00:00 |
