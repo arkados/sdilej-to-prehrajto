@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:26:28.928414+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:26:39.567715+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1631,7 +1631,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Nostalgie (1983) 720p CZ Titulky](https://prehraj.to/nostalgie-1983-720p-cz-titulky-mkv/374a462c09d8c518) (ID 30998767) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.650123+00:00 |
 | [Nowhere Safe (2014) 1080p CZ Titulky](https://prehraj.to/nowhere-safe-2014-1080p-cz-titulky-mp4/1131d01bcc656dd0) (ID 29993082) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.636970+00:00 |
 | [Noční klid (2023) 1080p CZ Titulky](https://prehraj.to/nocni-klid-2023-1080p-cz-titulky-mkv/d041867268bc8cf8) (ID 29269961) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.631323+00:00 |
-| [Noční režisér (2022) 1080p CZ Titulky](https://prehraj.to/nocni-reziser-2022-1080p-cz-titulky-mp4/585faa73383ca079) (ID 29654506) | [Sdílej 34726965](https://sdilej.cz/34726965/nocni-reziser-2022-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:31:54.091836+00:00 |
+| [Noční režisér (2022) 1080p CZ Titulky](https://prehraj.to/nocni-reziser-2022-1080p-cz-titulky-mp4/585faa73383ca079) (ID 29654506) | [Sdílej 34726965](https://sdilej.cz/34726965/nocni-reziser-2022-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:26:39.567579+00:00 |
 | [Noční směna (2014) 1080p CZ Titulky](https://prehraj.to/nocni-smena-2014-1080p-cz-titulky-mp4/c0f4ce21dcb1d6f4) (ID 29968763) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.636753+00:00 |
 | [Nymfomanka, část II. (2013) SD CZ Titulky](https://prehraj.to/nymfomanka-cast-ii-2013-sd-cz-titulky-mkv/260057aa5f0a099a) (ID 29133738) | [Sdílej 31061813](https://sdilej.cz/31061813/nymfomanka-cast-ii-nymph-maniac-2-2013-.mkv) | Česká stopa je obrazová, pouze vynucená nebo v nepodporovaném formátu. | 2026-12-04T09:20:11.066264+00:00 |
 | [Nádech (2022) 1080p CZ Titulky](https://prehraj.to/nadech-2022-1080p-cz-titulky-mkv/d328a18999adcc8b) (ID 30393114) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.640175+00:00 |
