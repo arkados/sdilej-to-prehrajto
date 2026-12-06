@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:19:31.467440+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:19:45.291970+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -613,7 +613,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [Dvojitý milenec (2017) SD CZ Titulky](https://prehraj.to/dvojity-milenec-2017-sd-cz-titulky-avi/ca730e0fead0c614) (ID 29992396) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.620578+00:00 |
 | [Dvojník (2004) 1080p CZ Titulky](https://prehraj.to/dvojnik-2004-1080p-cz-titulky-mkv/eb3c864f93b3a884) (ID 31008718) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.628837+00:00 |
 | [Dvě ku jedné (2024) 1080p CZ Titulky](https://prehraj.to/dve-ku-jedne-2024-1080p-cz-titulky-mkv/f645dd41a5a68c81) (ID 30920388) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.627423+00:00 |
-| [Dvě čarodějnice (2021) SD CZ Titulky](https://prehraj.to/dve-carodejnice-2021-sd-cz-titulky-avi/a8083f044b52b223) (ID 29753485) | [Sdílej 22953239](https://sdilej.cz/22953239/two.witches.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:29:01.226976+00:00 |
+| [Dvě čarodějnice (2021) SD CZ Titulky](https://prehraj.to/dve-carodejnice-2021-sd-cz-titulky-avi/a8083f044b52b223) (ID 29753485) | [Sdílej 22953239](https://sdilej.cz/22953239/two.witches.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:19:45.291842+00:00 |
 | [Dynastie Ga'a (2024) 720p CZ Titulky](https://prehraj.to/dynastie-ga-a-2024-720p-cz-titulky-mp4/7e8444f19c1358bb) (ID 31332972) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.630754+00:00 |
 | [Dálniční hlídka (2019) 4K CZ Titulky](https://prehraj.to/dalnicni-hlidka-2019-4k-cz-titulky-mkv/2814e8c9b4087bcd) (ID 29400538) | [Sdílej 11927098](https://sdilej.cz/11927098/the.highwaymen.2019.2160p.webrip.x264-deflate.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:18:11.928177+00:00 |
 | [Dáma ze Šanghaje (1947) 4K CZ Titulky](https://prehraj.to/dama-ze-sanghaje-1947-4k-cz-titulky-mkv/6993267b50c81802) (ID 31222118) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.630401+00:00 |
