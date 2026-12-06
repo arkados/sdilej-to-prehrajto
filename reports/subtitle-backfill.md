@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:49:57.040162+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:50:13.827250+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -944,7 +944,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Hellfire (2026) 4K CZ Titulky](https://prehraj.to/hellfire-2026-4k-cz-titulky-mkv/d2ad46d7f873b54d) (ID 30471129) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.271696+00:00 |
 | [Hellhound (2024) 1080p CZ Titulky](https://prehraj.to/hellhound-2024-1080p-cz-titulky-mkv/adcbe023cd499b14) (ID 31039304) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.285387+00:00 |
 | [Hello World (2019) 1080p CZ Titulky](https://prehraj.to/hello-world-2019-1080p-cz-titulky-mp4/ef8e68a8310e045a) (ID 30102963) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.268736+00:00 |
-| [Helloween (2025) 1080p CZ Titulky](https://prehraj.to/helloween-2025-1080p-cz-titulky-avi/289eb6e92cf9dd41) (ID 29734063) | [Sdílej 32212844](https://sdilej.cz/32212844/helloween-2025-cz-titulky-vlozeny-ac-3-5.1-1080p.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:02:44.681610+00:00 |
+| [Helloween (2025) 1080p CZ Titulky](https://prehraj.to/helloween-2025-1080p-cz-titulky-avi/289eb6e92cf9dd41) (ID 29734063) | [Sdílej 32212844](https://sdilej.cz/32212844/helloween-2025-cz-titulky-vlozeny-ac-3-5.1-1080p.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:50:13.827103+00:00 |
 | [Hellphone (2007) 1080p CZ Titulky](https://prehraj.to/hellphone-2007-1080p-cz-titulky-mkv/ced24344b8b4840e) (ID 31188671) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.287454+00:00 |
 | [Hellraiser II: Svázaný s peklem (1988) 1080p CZ Titulky](https://prehraj.to/hellraiser-ii-svazany-s-peklem-1988-1080p-cz-titulky-mp4/bb1050c9309cfac8) (ID 30283634) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.269809+00:00 |
 | [Hellraiser: Revelations (2011) 1080p CZ Titulky](https://prehraj.to/hellraiser-revelations-2011-1080p-cz-titulky-mp4/9ca63fa436a9a820) (ID 30765620) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.276014+00:00 |
