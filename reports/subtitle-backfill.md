@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:13:56.223164+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:14:03.887217+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -191,7 +191,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Awaken the Shadowman (2017) SD CZ Titulky](https://prehraj.to/awaken-the-shadowman-2017-sd-cz-titulky-mkv/781806e2ded2c4ac) (ID 30424004) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.640751+00:00 |
 | [Azrael (2024) 1080p CZ Titulky](https://prehraj.to/azrael-2024-1080p-cz-titulky-mkv/2fc5a3ce9a9588db) (ID 30379469) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.640031+00:00 |
 | [Ašoka (2001) SD CZ Titulky](https://prehraj.to/asoka-2001-sd-cz-titulky-mp4/3ae647b318928418) (ID 29236389) | [Sdílej 34903495](https://sdilej.cz/34903495/asoka-2001-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:04:28.255233+00:00 |
-| [Až do poslední smrti (2019) 1080p CZ Titulky](https://prehraj.to/az-do-posledni-smrti-2019-1080p-cz-titulky-mp4/4937041ca14a46a2) (ID 29613447) | [Sdílej 34764110](https://sdilej.cz/34764110/az-do-posledni-smrti-2019-sk-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:16:41.876723+00:00 |
+| [Až do poslední smrti (2019) 1080p CZ Titulky](https://prehraj.to/az-do-posledni-smrti-2019-1080p-cz-titulky-mp4/4937041ca14a46a2) (ID 29613447) | [Sdílej 34764110](https://sdilej.cz/34764110/az-do-posledni-smrti-2019-sk-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:14:03.887103+00:00 |
 | [Až na dno (2025) 1080p CZ Titulky](https://prehraj.to/az-na-dno-2025-1080p-cz-titulky-mkv/16ccc5474b623425) (ID 30371141) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.639880+00:00 |
 | [Až na vrchol (2015) SD CZ Titulky](https://prehraj.to/az-na-vrchol-2015-sd-cz-titulky-avi/d6ad0819f6bcb762) (ID 30931000) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.648361+00:00 |
 | [Až na věky (2024) 1080p CZ Titulky](https://prehraj.to/az-na-veky-2024-1080p-cz-titulky-mp4/b8e0b025dbc56392) (ID 30030557) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.637198+00:00 |
