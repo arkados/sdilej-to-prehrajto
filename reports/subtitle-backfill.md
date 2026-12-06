@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:31:29.143266+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:31:37.414084+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1206,7 +1206,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Klíčem je strach (1972) 1080p CZ Titulky](https://prehraj.to/klicem-je-strach-1972-1080p-cz-titulky-mkv/0dd2ffa831f18dac) (ID 30210863) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.638296+00:00 |
 | [Knackningar (2021) 1080p CZ Titulky](https://prehraj.to/knackningar-2021-1080p-cz-titulky-mp4/5e49aa3c79de3ede) (ID 30300979) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.639187+00:00 |
 | [Knoflíkáři (1997) 1080p CZ Titulky](https://prehraj.to/knoflikari-1997-1080p-cz-titulky-mkv/f7765e47e787ca7e) (ID 29427702) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.632596+00:00 |
-| [Knězovy děti (2013) 1080p CZ Titulky](https://prehraj.to/knezovy-deti-2013-1080p-cz-titulky-mp4/ccfc423ad46db384) (ID 29676052) | [Sdílej 27941343](https://sdilej.cz/27941343/knazove-deti-2013.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:38:07.537386+00:00 |
+| [Knězovy děti (2013) 1080p CZ Titulky](https://prehraj.to/knezovy-deti-2013-1080p-cz-titulky-mp4/ccfc423ad46db384) (ID 29676052) | [Sdílej 27941343](https://sdilej.cz/27941343/knazove-deti-2013.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:31:37.413962+00:00 |
 | [Kobiety mafii 2 (2019) 1080p CZ Titulky](https://prehraj.to/kobiety-mafii-2-2019-1080p-cz-titulky-mkv/325dbbac561ba242) (ID 29936545) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.636479+00:00 |
 | [Koe no katači (2016) 1080p CZ Titulky](https://prehraj.to/koe-no-kataci-2016-1080p-cz-titulky-mkv/9965e33ac049c36f) (ID 29115694) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.630999+00:00 |
 | [Kokuhaku (2010) 1080p CZ Titulky](https://prehraj.to/kokuhaku-2010-1080p-cz-titulky-mkv/b2c99d3e607ebcba) (ID 29560872) | [Sdílej 7861515](https://sdilej.cz/7861515/kokuhaku-confessions.2010.1080p.bluray.x264.dts-ceske-titulky.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:19:19.548205+00:00 |
