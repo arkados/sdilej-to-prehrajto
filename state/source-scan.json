@@ -329016,13 +329016,6 @@
     "31284": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Candidate limit reached before verification completed",
-          "attempted_at": "2026-11-27T23:42:12.329779+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -329038,6 +329031,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-01T22:56:11.647733+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Blind War 2022 online | Sdilej.cz'; bytes=189180; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-06T03:43:58.433657+00:00"
         }
       ]
     },
@@ -724399,5 +724399,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T03:33:56.994541+00:00"
+  "updated_at": "2026-12-06T03:43:58.433657+00:00"
 }
