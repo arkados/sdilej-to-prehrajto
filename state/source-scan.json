@@ -21202,13 +21202,6 @@
     "32346": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
-          "reason": "Request failed for https://sdilej.cz/eega/s/-6 (HTTP None)",
-          "attempted_at": "2026-12-06T02:10:02.969157+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -21224,6 +21217,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
           "reason": "Source search needs deep review",
           "attempted_at": "2026-12-06T08:59:25.175472+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-06T08:59:31.892558+00:00"
         }
       ]
     },
@@ -724201,5 +724201,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-06T08:59:25.175472+00:00"
+  "updated_at": "2026-12-06T08:59:31.892558+00:00"
 }
