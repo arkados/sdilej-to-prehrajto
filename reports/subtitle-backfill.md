@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:35:05.277960+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:35:14.847218+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2891,7 +2891,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Špičák (2009) 1080p CZ Titulky](https://prehraj.to/spicak-2009-1080p-cz-titulky-mkv/2cb3c15432e6c848) (ID 29178166) | [Sdílej 33034247](https://sdilej.cz/33034247/dogtooth-2009-1080p-bluray-x265-afm72-.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:22:39.337046+00:00 |
 | [Šrám (2014) SD CZ Titulky](https://prehraj.to/sram-2014-sd-cz-titulky-mp4/f45f77e32f6688e9) (ID 31415656) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.291223+00:00 |
 | [Šumař na střeše (1971) 1080p CZ Titulky](https://prehraj.to/sumar-na-strese-1971-1080p-cz-titulky-mkv/a3fd50a0fe0b67a5) (ID 29195039) | [Sdílej 30832586](https://sdilej.cz/30832586/fiddler-on-the-roof-1971-1080p-x265-10bit-tigole-.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:24:16.589259+00:00 |
-| [Švejk bourá Německo (1943) SD CZ Titulky](https://prehraj.to/svejk-boura-nemecko-1943-sd-cz-titulky-mp4/9b789097687f305a) (ID 29688069) | [Sdílej 34705807](https://sdilej.cz/34705807/svejk-boura-nemecko-1943-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:43:10.919011+00:00 |
+| [Švejk bourá Německo (1943) SD CZ Titulky](https://prehraj.to/svejk-boura-nemecko-1943-sd-cz-titulky-mp4/9b789097687f305a) (ID 29688069) | [Sdílej 34705807](https://sdilej.cz/34705807/svejk-boura-nemecko-1943-cz.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:35:14.847070+00:00 |
 | [Švábi (1996) 4K CZ Titulky](https://prehraj.to/svabi-1996-4k-cz-titulky-mkv/4805506667a74ccf) (ID 31224187) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.288194+00:00 |
 | [Švédská teorie lásky (2015) 1080p CZ Titulky](https://prehraj.to/svedska-teorie-lasky-2015-1080p-cz-titulky-mp4/f14c80243df657a5) (ID 30125189) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.268850+00:00 |
 | [Švýcarák (2016) 720p CZ Titulky](https://prehraj.to/svycarak-2016-720p-cz-titulky-mkv/609b6be4d32304fb) (ID 30058349) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.268539+00:00 |
