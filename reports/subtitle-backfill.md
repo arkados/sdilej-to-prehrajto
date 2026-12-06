@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:17:09.218382+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:17:20.555275+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2729,7 +2729,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [White Girl Apokalypse (2021) 1080p CZ Titulky](https://prehraj.to/white-girl-apokalypse-2021-1080p-cz-titulky-mp4/dcac5428deb73bb1) (ID 30144975) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.637977+00:00 |
 | [White Snake (2019) SD CZ Titulky](https://prehraj.to/white-snake-2019-sd-cz-titulky-mp4/5974bf55b217e800) (ID 30682613) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.643276+00:00 |
 | [Whitney: Být sama sebou (2017) SD CZ Titulky](https://prehraj.to/whitney-byt-sama-sebou-2017-sd-cz-titulky-mp4/32b4e64c7034fe55) (ID 30070747) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.637581+00:00 |
-| [Who am I - žádný systém není bezpečný (2014) SD CZ Titulky](https://prehraj.to/who-am-i-zadny-system-neni-bezpecny-2014-sd-cz-titulky-avi/e37446b594b3d25d) (ID 29633458) | [Sdílej 8425095](https://sdilej.cz/8425095/who-am-i-kein-system-ist-sicher.2014.german.ac3.webrip.xvid-srt.sk.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:20:52.131905+00:00 |
+| [Who am I - žádný systém není bezpečný (2014) SD CZ Titulky](https://prehraj.to/who-am-i-zadny-system-neni-bezpecny-2014-sd-cz-titulky-avi/e37446b594b3d25d) (ID 29633458) | [Sdílej 8425095](https://sdilej.cz/8425095/who-am-i-kein-system-ist-sicher.2014.german.ac3.webrip.xvid-srt.sk.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:17:20.555140+00:00 |
 | [Wilkołak (2018) 1080p CZ Titulky](https://prehraj.to/wilkolak-2018-1080p-cz-titulky-mkv/33c37eba28447507) (ID 31376001) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.654474+00:00 |
 | [Willow Creek (2013) 1080p CZ Titulky](https://prehraj.to/willow-creek-2013-1080p-cz-titulky-mp4/67bcb4c0ff26609e) (ID 30394873) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.640200+00:00 |
 | [Winter on Fire: Ukraine's Fight for Freedom (2015) 720p CZ Titulky](https://prehraj.to/winter-on-fire-ukraine-s-fight-for-freedom-2015-720p-cz-titulky-mp4/845307b1042b6a85) (ID 31363610) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:13:05.653897+00:00 |
