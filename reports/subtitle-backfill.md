@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:45:10.732246+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:45:17.956018+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1387,7 +1387,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Malum (2023) 1080p CZ Titulky](https://prehraj.to/malum-2023-1080p-cz-titulky-mp4/19a18f5509132661) (ID 30389383) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.270741+00:00 |
 | [Malá Anastázie (2020) 720p CZ Titulky](https://prehraj.to/mala-anastazie-2020-720p-cz-titulky-avi/df972dec42d5cbcb) (ID 30658901) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.273903+00:00 |
 | [Malá sokolnice (2016) SD CZ Titulky](https://prehraj.to/mala-sokolnice-2016-sd-cz-titulky-mp4/de055969302a99d6) (ID 31372515) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.289684+00:00 |
-| [Malé oslavy (2008) 1080p CZ Titulky](https://prehraj.to/male-oslavy-2008-1080p-cz-titulky-mp4/623a3a1744fe702a) (ID 29721574) | [Sdílej 34781269](https://sdilej.cz/34781269/male-oslavy-2008-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:56:13.826238+00:00 |
+| [Malé oslavy (2008) 1080p CZ Titulky](https://prehraj.to/male-oslavy-2008-1080p-cz-titulky-mp4/623a3a1744fe702a) (ID 29721574) | [Sdílej 34781269](https://sdilej.cz/34781269/male-oslavy-2008-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:45:17.955871+00:00 |
 | [Malí muži (2016) 1080p CZ Titulky](https://prehraj.to/mali-muzi-2016-1080p-cz-titulky-mkv/9523294f745f3bde) (ID 30108261) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.268791+00:00 |
 | [Malí obři (1994) 1080p CZ Titulky](https://prehraj.to/mali-obri-1994-1080p-cz-titulky-mkv/a3ff041932b0d07f) (ID 29285452) | [Sdílej 27881060](https://sdilej.cz/27881060/mali-obri-1994-little-giants-web-dl-1080p-h.264-2xcz-en.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:13:28.299708+00:00 |
 | [Malířka a zloděj (2020) 1080p CZ Titulky](https://prehraj.to/malirka-a-zlodej-2020-1080p-cz-titulky-mp4/889164df258a0aa2) (ID 31151460) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.286752+00:00 |
