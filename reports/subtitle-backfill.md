@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:13:19.546119+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:13:29.701721+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1512,7 +1512,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [My Soul to Keep (2019) 1080p CZ Titulky](https://prehraj.to/my-soul-to-keep-2019-1080p-cz-titulky-mkv/2d9acfdacc12a194) (ID 29573170) | [Sdílej 12388992](https://sdilej.cz/12388992/my.soul.to.keep.2019.1080p.amzn.web-dl.ddp5.1.h.264-ntg.mkv) | Titulky už existují, ale jejich jazyk není spolehlivě určen; bez automatického zásahu. | 2026-10-12T18:19:35.787012+00:00 |
 | [My Teacher (2017) 720p CZ Titulky](https://prehraj.to/my-teacher-2017-720p-cz-titulky-mkv/e034effed2c3a255) (ID 30562524) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.624315+00:00 |
 | [My Teacher, My Obsession (2018) 1080p CZ Titulky](https://prehraj.to/my-teacher-my-obsession-2018-1080p-cz-titulky-mkv/9379a804dc0d25be) (ID 29933231) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.620101+00:00 |
-| [My Way (2011) 720p CZ Titulky](https://prehraj.to/my-way-2011-720p-cz-titulky-mp4/3a8e3777d5629552) (ID 29883530) | [Sdílej 34780492](https://sdilej.cz/34780492/my-way-2011-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:23:12.981517+00:00 |
+| [My Way (2011) 720p CZ Titulky](https://prehraj.to/my-way-2011-720p-cz-titulky-mp4/3a8e3777d5629552) (ID 29883530) | [Sdílej 34780492](https://sdilej.cz/34780492/my-way-2011-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:13:29.701598+00:00 |
 | [My čtyři (2021) 1080p CZ Titulky](https://prehraj.to/my-ctyri-2021-1080p-cz-titulky-mkv/5422a99e9eb8b9d7) (ID 31220732) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.630383+00:00 |
 | [Mylène Farmer: Timeless  - Le Film (2014) SD CZ Titulky](https://prehraj.to/mylene-farmer-timeless-le-film-2014-sd-cz-titulky-mp4/2acafb362579651d) (ID 30888987) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.626803+00:00 |
 | [Mystère (1983) 720p CZ Titulky](https://prehraj.to/mystere-1983-720p-cz-titulky-mp4/104db0e8326db18b) (ID 31213344) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.630326+00:00 |
