@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T01:13:11.766424+00:00
+Poslední aktualizace (UTC): 2026-12-06T01:13:19.546119+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1942,7 +1942,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 146. Dů
 | [Redcon-1 (2018) 720p CZ Titulky](https://prehraj.to/redcon-1-2018-720p-cz-titulky-mp4/f050c95e92fa3009) (ID 30417986) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.623302+00:00 |
 | [Redirected (2014) SD CZ Titulky](https://prehraj.to/redirected-2014-sd-cz-titulky-mp4/302149a0416e5a25) (ID 29283932) | [Sdílej 34776264](https://sdilej.cz/34776264/redirected-2014-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:12:32.151199+00:00 |
 | [Redux Redux (2025) 1080p CZ Titulky](https://prehraj.to/redux-redux-2025-1080p-cz-titulky-mkv/f2d79666d1193147) (ID 30999567) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.628787+00:00 |
-| [Reign of Assassins (2010) SD CZ Titulky](https://prehraj.to/reign-of-assassins-2010-sd-cz-titulky-mp4/82eb7e08ec058394) (ID 29883206) | [Sdílej 34780507](https://sdilej.cz/34780507/reign-of-assassins-2010-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:23:02.637615+00:00 |
+| [Reign of Assassins (2010) SD CZ Titulky](https://prehraj.to/reign-of-assassins-2010-sd-cz-titulky-mp4/82eb7e08ec058394) (ID 29883206) | [Sdílej 34780507](https://sdilej.cz/34780507/reign-of-assassins-2010-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:13:19.545991+00:00 |
 | [Relationship Goals (2026) 1080p CZ Titulky](https://prehraj.to/relationship-goals-2026-1080p-cz-titulky-mp4/c67aadcf7258f4d3) (ID 29660359) | [Sdílej 33219138](https://sdilej.cz/33219138/relationship-goals-2026-eng1080p-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:29:06.318933+00:00 |
 | [Rememory (2017) 1080p CZ Titulky](https://prehraj.to/rememory-2017-1080p-cz-titulky-mkv/0f73b7c5d6afbad2) (ID 30607309) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.624720+00:00 |
 | [Renesance (2006) 1080p CZ Titulky](https://prehraj.to/renesance-2006-1080p-cz-titulky-mkv/07317457a769799e) (ID 30615830) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:57:25.624792+00:00 |
