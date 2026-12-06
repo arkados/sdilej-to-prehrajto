@@ -1,12 +1,12 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:47:28.449428+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:47:33.390641+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
 Pouze titulky z původního zdroje. Bez překladu, generování, OCR, jiných vydání filmu a mazání existujících titulků.
 
-Stavy: `already_has_czech`: 527, `attached_verified`: 23, `existing_tracks_uncertain`: 116, `source_czech_full_text_unsupported`: 4, `source_czech_text_missing`: 839, `source_provenance_missing`: 1916, `source_unavailable`: 19, `target_detail_url_missing`: 16, `target_unavailable`: 25
+Stavy: `already_has_czech`: 527, `attached_verified`: 23, `existing_tracks_uncertain`: 116, `source_czech_full_text_unsupported`: 4, `source_czech_text_missing`: 838, `source_provenance_missing`: 1916, `source_unavailable`: 20, `target_detail_url_missing`: 16, `target_unavailable`: 25
 
 ## Poslední dávka
 
@@ -1475,7 +1475,6 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Moje noc s Maud (1969) SD CZ Titulky](https://prehraj.to/moje-noc-s-maud-1969-sd-cz-titulky-avi/4b2d296ba14ae59f) (ID 28948721) | [Sdílej 29230755](https://sdilej.cz/29230755/moje-noc-s-maud-1969-fran-oise-fabian-cz-tit-zdeno791.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:15:18.460048+00:00 |
 | [Moji přátelé (1975) 1080p CZ Titulky](https://prehraj.to/moji-pratele-1975-1080p-cz-titulky-mkv/558e9e3df02e4979) (ID 31504164) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.291847+00:00 |
 | [Money Plane (2020) 1080p CZ Titulky](https://prehraj.to/money-plane-2020-1080p-cz-titulky-mp4/7e8c681548dbb5c6) (ID 30432886) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.271309+00:00 |
-| [Monolith (2016) 1080p CZ Titulky](https://prehraj.to/monolith-2016-1080p-cz-titulky-mkv/5ea71186d3e389e6) (ID 29732159) | [Sdílej 34220045](https://sdilej.cz/34220045/monolith-2016-1080p-web-dl-dd5-1-h-264-cro-diamond.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:59:16.556428+00:00 |
 | [Monster Island (2017) SD CZ Titulky](https://prehraj.to/monster-island-2017-sd-cz-titulky-avi/730f6bdb8f0d01aa) (ID 29294511) | [Sdílej 8202805](https://sdilej.cz/8202805/monster.island.2017.pldub.web-dl.xvid-kit.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:16:06.427548+00:00 |
 | [Monster Party (2018) SD CZ Titulky](https://prehraj.to/monster-party-2018-sd-cz-titulky-avi/1be16f3ce59e1e23) (ID 31046232) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.285790+00:00 |
 | [Moon Crash (2022) 720p CZ Titulky](https://prehraj.to/moon-crash-2022-720p-cz-titulky-mp4/74f53e4148ecfc66) (ID 30445380) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.271468+00:00 |
@@ -2928,6 +2927,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Karavan (2025) 1080p CZ Titulky](https://prehraj.to/karavan-2025-1080p-cz-titulky-mkv/cc622d78b3e8342f) (ID 29674320) | [Sdílej 33564935](https://sdilej.cz/33564935/karavan-2025-1080p-aac-cz-drama.mkv) | target_unavailable | 2026-12-05T19:00:38.354450+00:00 |
 | [Kdo to tam zpívá (1980) SD CZ Titulky](https://prehraj.to/kdo-to-tam-zpiva-1980-sd-cz-titulky-avi/6158338b1b67f364) (ID 28921368) | [Sdílej 32327533](https://sdilej.cz/32327533/kdo-to-tam-zpiva-1980-cz-dab.avi) | target_unavailable | 2026-12-05T19:00:18.308892+00:00 |
 | [Milost (2025) 1080p CZ Titulky](https://prehraj.to/milost-2025-1080p-cz-titulky-mkv/75a7a8b8d8b74824) (ID 29308222) | [Sdílej 33161300](https://sdilej.cz/33161300/la.grazia.2025.vostfr.1080p.web.h264-lactel.mkv) | target_unavailable | 2026-12-05T19:02:42.220498+00:00 |
+| [Monolith (2016) 1080p CZ Titulky](https://prehraj.to/monolith-2016-1080p-cz-titulky-mkv/5ea71186d3e389e6) (ID 29732159) | [Sdílej 34220045](https://sdilej.cz/34220045/monolith-2016-1080p-web-dl-dd5-1-h-264-cro-diamond.mkv) | source_unavailable | 2026-12-06T00:47:33.390564+00:00 |
 | [Mutilator 2 (2023) 1080p CZ Titulky](https://prehraj.to/mutilator-2-2023-1080p-cz-titulky-mkv/b257cdb0cdb2648c) (ID 29270312) | [Sdílej 33882380](https://sdilej.cz/33882380/mutilator.2.2023.1080p.webrip.ddp.2.0.10bit.h.265-ivy.mkv) | source_unavailable | 2026-12-05T18:59:17.362767+00:00 |
 | [Ne Zha 2 (2025) 1080p CZ Titulky](https://prehraj.to/ne-zha-2-2025-1080p-cz-titulky-mkv/8068e93351748100) (ID 29204256) | [Sdílej 32387424](https://sdilej.cz/32387424/ne-zha-2-2025-cz-titulky-v-obraze-1080p.mkv) | source_unavailable | 2026-12-05T18:58:26.093132+00:00 |
 | [Neboj, daleko neuteče (2018) 1080p CZ Titulky](https://prehraj.to/neboj-daleko-neutece-2018-1080p-cz-titulky-mkv/e404de5b1fb7b6f6) (ID 29676474) | [Sdílej 33852329](https://sdilej.cz/33852329/don-t-worry-he-won-t-get-far-on-foot-2018-1080p-fr-en-x264-ac3-mhdgz.mkv) | source_unavailable | 2026-12-05T18:58:54.247350+00:00 |
