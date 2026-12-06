@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:54:33.974498+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:54:45.467440+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -897,7 +897,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Gruffalo (2009) SD CZ Titulky](https://prehraj.to/gruffalo-2009-sd-cz-titulky-mp4/282ca06fb42f7368) (ID 30001535) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.268206+00:00 |
 | [Gun City (2018) 1080p CZ Titulky](https://prehraj.to/gun-city-2018-1080p-cz-titulky-mkv/6f47857586ad5ff6) (ID 30957673) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.283056+00:00 |
 | [Gun Crazy (1950) 1080p CZ Titulky](https://prehraj.to/gun-crazy-1950-1080p-cz-titulky-mp4/9d5c89bc93400a34) (ID 29584090) | [Sdílej 34789013](https://sdilej.cz/34789013/gun-crazy-1950-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:46:44.922338+00:00 |
-| [Gun Woman (2014) SD CZ Titulky](https://prehraj.to/gun-woman-2014-sd-cz-titulky-avi/34294356fc8c9f4e) (ID 29740089) | [Sdílej 9706216](https://sdilej.cz/9706216/gun-woman-zenska-zbran-akcni-drsny-thriller-2014-cz.titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T21:09:02.941187+00:00 |
+| [Gun Woman (2014) SD CZ Titulky](https://prehraj.to/gun-woman-2014-sd-cz-titulky-avi/34294356fc8c9f4e) (ID 29740089) | [Sdílej 9706216](https://sdilej.cz/9706216/gun-woman-zenska-zbran-akcni-drsny-thriller-2014-cz.titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:54:45.467315+00:00 |
 | [Gunless (2010) SD CZ Titulky](https://prehraj.to/gunless-2010-sd-cz-titulky-avi/286ade810ef64d10) (ID 30211754) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.269243+00:00 |
 | [Gymkata (1985) SD CZ Titulky](https://prehraj.to/gymkata-1985-sd-cz-titulky-mp4/78cdd977c2cdb1e5) (ID 29734641) | [Sdílej 34755492](https://sdilej.cz/34755492/gymkata-1985-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:50:55.751964+00:00 |
 | [Gólověda (2019) 1080p CZ Titulky](https://prehraj.to/goloveda-2019-1080p-cz-titulky-mp4/0926bd5b806c11e6) (ID 29573394) | [Sdílej 34773789](https://sdilej.cz/34773789/goloveda-2019-.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:43:31.420442+00:00 |
