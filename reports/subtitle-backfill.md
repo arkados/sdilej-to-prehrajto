@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:37:19.310681+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:37:29.585906+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1859,7 +1859,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Primitive War (2025) 4K CZ Titulky](https://prehraj.to/primitive-war-2025-4k-cz-titulky-mkv/370daf1fa2823664) (ID 29929207) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.267431+00:00 |
 | [Private Peaceful (2012) SD CZ Titulky](https://prehraj.to/private-peaceful-2012-sd-cz-titulky-mkv/4b545e0cb8705b71) (ID 30215727) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.269292+00:00 |
 | [Pro větší slávu (2012) SD CZ Titulky](https://prehraj.to/pro-vetsi-slavu-2012-sd-cz-titulky-mp4/86d956f0e834f95d) (ID 30164453) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.269047+00:00 |
-| [Probudím se zase včera (2014) SD CZ Titulky](https://prehraj.to/probudim-se-zase-vcera-2014-sd-cz-titulky-avi/22baabe5d878315d) (ID 29706459) | [Sdílej 28108196](https://sdilej.cz/28108196/premature-cz-tit.v-obraze-komedie-2014.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:46:10.208285+00:00 |
+| [Probudím se zase včera (2014) SD CZ Titulky](https://prehraj.to/probudim-se-zase-vcera-2014-sd-cz-titulky-avi/22baabe5d878315d) (ID 29706459) | [Sdílej 28108196](https://sdilej.cz/28108196/premature-cz-tit.v-obraze-komedie-2014.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:37:29.585792+00:00 |
 | [Prodaná nevěsta (1982) 1080p CZ Titulky](https://prehraj.to/prodana-nevesta-1982-1080p-cz-titulky-mkv/f27993370c0db1dc) (ID 31371355) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.289505+00:00 |
 | [Prokletý dům (2014) SD CZ Titulky](https://prehraj.to/proklety-dum-2014-sd-cz-titulky-avi/05d14b5038434206) (ID 30937572) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.281964+00:00 |
 | [Prolomit hranice: Naše planeta je věda (2021) 720p CZ Titulky](https://prehraj.to/prolomit-hranice-nase-planeta-je-veda-2021-720p-cz-titulky-mp4/99891ff1be3da01b) (ID 29901922) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.263890+00:00 |
