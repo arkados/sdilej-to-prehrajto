@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-06T00:40:18.058599+00:00
+Poslední aktualizace (UTC): 2026-12-06T00:40:25.908470+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -819,7 +819,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 266. Dů
 | [Florencino knihkupectví (2017) SD CZ Titulky](https://prehraj.to/florencino-knihkupectvi-2017-sd-cz-titulky-avi/2f92c3ce50031ab5) (ID 30217813) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.269326+00:00 |
 | [Flower (2017) 1080p CZ Titulky](https://prehraj.to/flower-2017-1080p-cz-titulky-mkv/8b50350b02a93bb4) (ID 30797865) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.277021+00:00 |
 | [Flykten till framtiden (2016) SD CZ Titulky](https://prehraj.to/flykten-till-framtiden-2016-sd-cz-titulky-mp4/aeb3efd64a388143) (ID 29317371) | [Sdílej 34770386](https://sdilej.cz/34770386/flykten-till-framtiden-2016-sk-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T01:21:55.590675+00:00 |
-| [Followed (2018) 1080p CZ Titulky](https://prehraj.to/followed-2018-1080p-cz-titulky-mp4/91e5ef8083cbbf6d) (ID 29711077) | [Sdílej 34737041](https://sdilej.cz/34737041/followed-2018-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-11-28T20:49:49.715045+00:00 |
+| [Followed (2018) 1080p CZ Titulky](https://prehraj.to/followed-2018-1080p-cz-titulky-mp4/91e5ef8083cbbf6d) (ID 29711077) | [Sdílej 34737041](https://sdilej.cz/34737041/followed-2018-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:40:25.908365+00:00 |
 | [Forbidden Fruits (2026) 1080p CZ Titulky](https://prehraj.to/forbidden-fruits-2026-1080p-cz-titulky-mkv/fbd9c5bb664538dd) (ID 30367386) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.270481+00:00 |
 | [Forgive Us All (2025) 1080p CZ Titulky](https://prehraj.to/forgive-us-all-2025-1080p-cz-titulky-mkv/6708e55116908b12) (ID 31278427) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.288817+00:00 |
 | [Forgotten (2017) 720p CZ Titulky](https://prehraj.to/forgotten-2017-720p-cz-titulky-mkv/4e6decadabf8dc16) (ID 29900926) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-06T00:33:27.263846+00:00 |
