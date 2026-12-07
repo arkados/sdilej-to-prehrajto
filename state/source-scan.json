@@ -351190,13 +351190,6 @@
     "14822": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Request failed for https://sdilej.cz/a-date-with-danger/s/-6 (HTTP None)",
-          "attempted_at": "2026-11-27T20:27:21.325683+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -351212,6 +351205,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-02T14:18:08.782347+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-07T13:47:58.101198+00:00"
         }
       ]
     },
@@ -723502,5 +723502,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T13:46:31.972790+00:00"
+  "updated_at": "2026-12-07T13:47:58.101198+00:00"
 }
