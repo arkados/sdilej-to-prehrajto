@@ -61821,13 +61821,6 @@
     "10730": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Candidate limit reached before verification completed",
-          "attempted_at": "2026-11-28T10:50:24.359881+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -61843,6 +61836,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-02T22:20:47.590436+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='The Big Combo 1955 online | Sdilej.cz'; bytes=189264; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-07T23:40:33.371058+00:00"
         }
       ]
     },
@@ -723256,5 +723256,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T23:34:55.773050+00:00"
+  "updated_at": "2026-12-07T23:40:33.371058+00:00"
 }
