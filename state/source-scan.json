@@ -21403,13 +21403,6 @@
     "22074": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search cooldown is active",
-          "attempted_at": "2026-12-06T20:30:14.261204+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -21425,6 +21418,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Discovery deadline expired before source request",
           "attempted_at": "2026-12-07T03:54:55.585449+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-07T04:05:08.983876+00:00"
         }
       ]
     },
@@ -723730,5 +723730,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T03:54:55.585449+00:00"
+  "updated_at": "2026-12-07T04:05:08.983876+00:00"
 }
