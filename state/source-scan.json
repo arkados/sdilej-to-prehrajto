@@ -235997,16 +235997,6 @@
     "35003": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T04:59:56.685169+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -236019,6 +236009,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='The Big Fox online | Sdilej.cz'; bytes=189117; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-07T01:34:37.210890+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-07T02:54:04.753289+00:00"
         }
       ]
     },
@@ -521736,13 +521736,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search cooldown is active",
-          "attempted_at": "2026-12-06T23:39:34.465569+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-07T00:59:26.401160+00:00"
         },
@@ -521752,6 +521745,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='Split 2016 online | Sdilej.cz'; bytes=189096; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-07T01:46:34.493699+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-07T02:53:39.840275+00:00"
         }
       ]
     },
@@ -723739,5 +723739,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-07T02:48:51.135630+00:00"
+  "updated_at": "2026-12-07T02:54:04.753289+00:00"
 }
