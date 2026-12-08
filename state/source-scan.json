@@ -209850,16 +209850,6 @@
     "24055": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T14:29:23.022048+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -209872,6 +209862,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-08T14:50:24.683821+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/na-ty-louce-zeleny/s/-6 (HTTP None)",
+          "attempted_at": "2026-12-08T16:16:10.734949+00:00"
         }
       ]
     },
@@ -722998,5 +722995,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T16:12:21.414557+00:00"
+  "updated_at": "2026-12-08T16:16:10.734949+00:00"
 }
