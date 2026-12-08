@@ -685187,13 +685187,6 @@
     "9463": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Candidate limit reached before verification completed",
-          "attempted_at": "2026-11-28T11:25:57.209461+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -685209,6 +685202,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-02T23:24:40.709951+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Bagman 2024 online | Sdilej.cz'; bytes=189117; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-08T01:22:14.624340+00:00"
         }
       ]
     },
@@ -723214,5 +723214,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T01:17:13.825921+00:00"
+  "updated_at": "2026-12-08T01:22:14.624340+00:00"
 }
