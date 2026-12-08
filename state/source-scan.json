@@ -21406,13 +21406,6 @@
     "22074": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search cooldown is active",
-          "attempted_at": "2026-12-08T09:10:43.145088+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -21428,6 +21421,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search needs deep review",
           "attempted_at": "2026-12-08T16:26:07.884289+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='The Dawns Here Are Quiet 1972 online | Sdilej.cz'; bytes=189497; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-08T16:34:28.177314+00:00"
         }
       ]
     },
@@ -722992,5 +722992,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T16:33:41.571398+00:00"
+  "updated_at": "2026-12-08T16:34:28.177314+00:00"
 }
