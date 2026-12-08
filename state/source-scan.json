@@ -21406,16 +21406,6 @@
     "22074": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-08T10:24:36.585258+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -21428,6 +21418,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; refusing empty result; title='The Dawns Here Are Quiet 1972 online | Sdilej.cz'; bytes=189497; notice=Kvalita Vše 4K 1080p+ 720p+",
           "attempted_at": "2026-12-08T16:34:28.177314+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='A Jitra Jsou Zde Ticha online | Sdilej.cz'; bytes=189350; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-08T18:53:33.532872+00:00"
         }
       ]
     },
@@ -722932,5 +722929,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T18:48:27.087417+00:00"
+  "updated_at": "2026-12-08T18:53:33.532872+00:00"
 }
