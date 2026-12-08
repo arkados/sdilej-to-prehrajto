@@ -208212,13 +208212,6 @@
     "27207": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "Candidate limit reached before verification completed",
-          "attempted_at": "2026-11-28T12:53:47.140955+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -208234,6 +208227,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-03T03:38:14.105666+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-08T11:59:06.879538+00:00"
         }
       ]
     },
@@ -643179,16 +643182,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-26T02:12:01.722783+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T13:25:01.705657+00:00"
         },
         {
@@ -643197,6 +643190,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-12-03T03:38:48.379140+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-08T11:59:34.407067+00:00"
         }
       ]
     },
@@ -664777,16 +664780,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-26T02:09:21.075956+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T13:22:28.586031+00:00"
         },
         {
@@ -664795,6 +664788,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-12-03T03:38:26.370452+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "media_rejected",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-08T11:59:20.266244+00:00"
         }
       ]
     },
@@ -723052,5 +723055,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T11:58:03.093435+00:00"
+  "updated_at": "2026-12-08T11:59:34.407067+00:00"
 }
