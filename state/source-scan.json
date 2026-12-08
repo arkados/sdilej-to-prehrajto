@@ -347135,13 +347135,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Discovery deadline expired before search completed",
-          "attempted_at": "2026-12-07T22:39:20.997170+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-07T23:16:28.862095+00:00"
         },
@@ -347154,6 +347147,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-08T00:38:45.773985+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-08T06:50:06.466448+00:00"
         }
       ]
     },
@@ -723064,5 +723064,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T06:45:06.466037+00:00"
+  "updated_at": "2026-12-08T06:50:06.466448+00:00"
 }
