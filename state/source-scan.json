@@ -211467,16 +211467,6 @@
     "34995": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-28T13:44:33.274494+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -211492,6 +211482,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-08T12:31:15.226173+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-08T19:51:27.191123+00:00"
         }
       ]
     },
@@ -521322,13 +521319,6 @@
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Candidate verification failed; no source was ruled out conclusively",
-          "attempted_at": "2026-12-08T14:37:11.558224+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Discovery deadline expired before verification completed",
           "attempted_at": "2026-12-08T16:04:29.858798+00:00"
         },
@@ -521338,6 +521328,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-08T17:42:14.715405+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Split 2016 online | Sdilej.cz'; bytes=189098; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-08T19:51:26.197755+00:00"
         }
       ]
     },
@@ -722851,5 +722848,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T19:41:22.860234+00:00"
+  "updated_at": "2026-12-08T19:51:27.191123+00:00"
 }
