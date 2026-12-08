@@ -221738,16 +221738,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-26T03:18:26.738199+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T14:31:45.172651+00:00"
         },
         {
@@ -221756,6 +221746,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-03T04:52:21.868295+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='13 2003 online | Sdilej.cz'; bytes=189035; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-08T14:49:09.613987+00:00"
         }
       ]
     },
@@ -723025,5 +723022,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-08T14:47:45.732672+00:00"
+  "updated_at": "2026-12-08T14:49:09.613987+00:00"
 }
