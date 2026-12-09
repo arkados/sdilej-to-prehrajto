@@ -21406,13 +21406,6 @@
     "22074": {
       "attempts": [
         {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Unrecognized search response; refusing empty result; title='A Jitra Jsou Zde Ticha online | Sdilej.cz'; bytes=189350; notice=Kvalita Vše 4K 1080p+ 720p+",
-          "attempted_at": "2026-12-08T18:53:33.532872+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "media_rejected",
@@ -21428,6 +21421,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Source search needs deep review",
           "attempted_at": "2026-12-09T02:56:00.724560+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search cooldown is active",
+          "attempted_at": "2026-12-09T03:11:15.824328+00:00"
         }
       ]
     },
@@ -235585,16 +235585,6 @@
           "search_response_validated": true,
           "selection_policy": "compact-quality-v13",
           "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-11-26T04:16:27.913508+00:00"
-        },
-        {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13",
-          "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-11-28T15:39:20.140144+00:00"
         },
         {
@@ -235603,6 +235593,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-12-03T05:02:32.785943+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; refusing empty result; title='Broken Bird 2020 online | Sdilej.cz'; bytes=189222; notice=Kvalita Vše 4K 1080p+ 720p+",
+          "attempted_at": "2026-12-09T03:11:05.565872+00:00"
         }
       ]
     },
@@ -722776,5 +722773,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-09T03:01:04.504485+00:00"
+  "updated_at": "2026-12-09T03:11:15.824328+00:00"
 }
