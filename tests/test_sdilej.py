@@ -88,6 +88,25 @@ def test_search_rejects_successful_http_challenge_page(monkeypatch):
         provider.search_by_quality("Film")
 
 
+def test_zero_hit_results_page_without_notice_sentence_is_empty_not_a_failure(monkeypatch):
+    # Real Sdilej.cz page for a film that is not on the site (2026-12-09): the
+    # quality filter and results container are present, the notice sentence is not.
+    html = (
+        "<title>Michael Jackson The Legend Continues 1988 online | Sdilej.cz</title>"
+        '<select class="sj-select-input">'
+        '<option value="/q/s/-6" selected>Vše</option>'
+        '<option value="/q/s/-6-4k">4K</option></select>'
+        '<div class="row post"><style>.x{}</style></div>'
+    )
+    throttle = DiscoveryThrottle()
+    provider = SdilejProvider(FakeSession(), None, discovery_throttle=throttle)
+    monkeypatch.setattr(provider, "_get", lambda _url, **_kwargs: FakeResponse(html))
+    assert provider.search_by_quality("Film") == []
+    # It must not trigger the shared outage backoff that starves the fast lane.
+    assert throttle.search_failures == 0
+    assert throttle.retry_after == 0.0
+
+
 def test_discovery_workers_share_request_spacing(monkeypatch):
     clock = [100.0]
     waits = []

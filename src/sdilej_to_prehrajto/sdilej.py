@@ -286,6 +286,21 @@ def login(
     return client
 
 
+def _is_empty_search_results_page(soup: BeautifulSoup) -> bool:
+    """Recognise a genuine zero-hit search page without the "nothing found" sentence.
+
+    Sdilej.cz renders some zero-hit queries (for example a film that is simply
+    not on the site) as the normal results page: the quality filter and the
+    empty results container are present, but the explicit notice is missing.
+    A challenge, rate-limit or login page has neither the quality filter nor the
+    results container, so it is still refused.
+    """
+    has_quality_filter = soup.select_one(
+        'select.sj-select-input option[value$="/s/-6-4k"]'
+    ) is not None
+    return has_quality_filter and soup.select_one("div.row.post") is not None
+
+
 class DiscoveryThrottle:
     """Share source-site pacing and outage backoff across discovery workers."""
 
@@ -520,7 +535,10 @@ class SdilejProvider:
             # A challenge, rate-limit page or expired-session redirect is not
             # proof that a film has no sources. Only accept an explicit empty
             # search response from the source site.
-            if "Na tvůj dotaz jsme nic nenašli" not in soup.get_text(" ", strip=True):
+            if (
+                "Na tvůj dotaz jsme nic nenašli" not in soup.get_text(" ", strip=True)
+                and not _is_empty_search_results_page(soup)
+            ):
                 self.discovery_throttle.search_failed()
                 title = soup.title.get_text(" ", strip=True)[:120] if soup.title else "missing"
                 for element in soup.select("script, style, header, footer, form"):
