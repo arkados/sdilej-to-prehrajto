@@ -293378,16 +293378,6 @@
     "35398": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b5ea0f8257c05230",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-10T02:57:07.211890+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b5ea0f8257c05230",
@@ -293403,6 +293393,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b5ea0f8257c05230",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-10T11:41:50.469577+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b5ea0f8257c05230",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-10T17:43:04.168925+00:00"
         }
       ]
     },
@@ -726565,5 +726562,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T17:42:58.063361+00:00"
+  "updated_at": "2026-12-10T17:43:04.168925+00:00"
 }
