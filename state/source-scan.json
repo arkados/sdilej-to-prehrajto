@@ -620664,16 +620664,6 @@
     "14688": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "media_rejected",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-10T05:36:20.289246+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -620689,6 +620679,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-10T14:32:04.462982+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-10T20:32:09.676811+00:00"
         }
       ]
     },
@@ -722454,16 +722451,6 @@
     "32364": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:3c5bb3c8bac48059",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-10T11:44:12.343680+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:3c5bb3c8bac48059",
@@ -722476,6 +722463,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:3c5bb3c8bac48059",
           "reason": "Request failed for https://sdilej.cz/shamlan-in-lebanon/s/-6 (HTTP None)",
           "attempted_at": "2026-12-10T20:00:54.879893+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:3c5bb3c8bac48059",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-10T20:32:07.674830+00:00"
         }
       ]
     },
@@ -726298,5 +726295,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-10T20:32:03.668355+00:00"
+  "updated_at": "2026-12-10T20:32:09.676811+00:00"
 }
