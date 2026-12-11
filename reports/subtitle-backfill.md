@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-11T21:33:35.685445+00:00
+Poslední aktualizace (UTC): 2026-12-11T21:33:39.242059+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1736,7 +1736,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 19. Dův
 | [Paměť – zrod Vetřelce (2019) 1080p CZ Titulky](https://prehraj.to/pamet-zrod-vetrelce-2019-1080p-cz-titulky-mkv/256581c34fb010db) (ID 29468339) | [Sdílej 26720741](https://sdilej.cz/26720741/memory.the.origins.of.alien.2019.1080p.amzn.web-dl.ddp5.1.h.264-ntg.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:26:17.384834+00:00 |
 | [Pan Nepolapitelný (2022) 1080p CZ Titulky](https://prehraj.to/pan-nepolapitelny-2022-1080p-cz-titulky-mkv/6b27c2e42306e4f9) (ID 30216884) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.924111+00:00 |
 | [Panda and the Magic Serpent (1958) 1080p CZ Titulky](https://prehraj.to/panda-and-the-magic-serpent-1958-1080p-cz-titulky-mkv/132885937585ed9f) (ID 31471152) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.948171+00:00 |
-| [Paní Harrisová jede do Paříže (2022) SD CZ Titulky](https://prehraj.to/profil/nahrana-videa) (ID 29333337) | [Sdílej 24609620](https://sdilej.cz/24609620/mrs-harris-goes-to-paris-2022-cztitulky.mkv) | Chybí přímý odkaz; doplní jej postupná obnova indexu bez hledání názvu. | 2026-12-11T03:42:42.920919+00:00 |
+| [Paní Harrisová jede do Paříže (2022) SD CZ Titulky](https://prehraj.to/profil/nahrana-videa) (ID 29333337) | [Sdílej 24609620](https://sdilej.cz/24609620/mrs-harris-goes-to-paris-2022-cztitulky.mkv) | Chybí přímý odkaz; doplní jej postupná obnova indexu bez hledání názvu. | 2026-12-11T21:33:39.241989+00:00 |
 | [Paprika (2006) 1080p CZ Titulky](https://prehraj.to/paprika-2006-1080p-cz-titulky-mp4/2ae77b094846078d) (ID 29395850) | [Sdílej 6792821](https://sdilej.cz/6792821/paprika-2006-1080p-jpn-5.1-eng-5.1-blu-ray.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:12:47.881286+00:00 |
 | [Papírový život (2021) 1080p CZ Titulky](https://prehraj.to/papirovy-zivot-2021-1080p-cz-titulky-mp4/f9f8a72792f7a411) (ID 29220346) | [Sdílej 34729011](https://sdilej.cz/34729011/papirovy-zivot-2021-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T01:16:19.185627+00:00 |
 | [Paradise City (2019) SD CZ Titulky](https://prehraj.to/paradise-city-2019-sd-cz-titulky-avi/a3960111d027f033) (ID 29818623) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.917551+00:00 |
