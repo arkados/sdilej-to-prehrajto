@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-11T21:33:13.913722+00:00
+Poslední aktualizace (UTC): 2026-12-11T21:33:17.375220+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1072,7 +1072,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 19. Dův
 | [Into the Ashes (2019) 1080p CZ Titulky](https://prehraj.to/into-the-ashes-2019-1080p-cz-titulky-mkv/0d20a038c2f1901a) (ID 29927444) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.920903+00:00 |
 | [Into the Deep (2022) SD CZ Titulky](https://prehraj.to/into-the-deep-2022-sd-cz-titulky-avi/5afa7a5d4507fb2b) (ID 30951732) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.941844+00:00 |
 | [Invasive (2024) 1080p CZ Titulky](https://prehraj.to/invasive-2024-1080p-cz-titulky-mkv/7ed94b4bc897c4a0) (ID 30254116) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.924489+00:00 |
-| [Invaze: Operace Mincemeat (2021) SD CZ Titulky](https://prehraj.to/profil/nahrana-videa) (ID 29222250) | [Sdílej 29331445](https://sdilej.cz/29331445/operation.mincemeat-2021-cztit-v-obraze.mkv) | Chybí přímý odkaz; doplní jej postupná obnova indexu bez hledání názvu. | 2026-12-11T03:42:13.940671+00:00 |
+| [Invaze: Operace Mincemeat (2021) SD CZ Titulky](https://prehraj.to/profil/nahrana-videa) (ID 29222250) | [Sdílej 29331445](https://sdilej.cz/29331445/operation.mincemeat-2021-cztit-v-obraze.mkv) | Chybí přímý odkaz; doplní jej postupná obnova indexu bez hledání názvu. | 2026-12-11T21:33:17.375150+00:00 |
 | [Invisible Alien (2021) 1080p CZ Titulky](https://prehraj.to/invisible-alien-2021-1080p-cz-titulky-avi/e0047f758f58fdb8) (ID 31398729) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.947678+00:00 |
 | [Ip Man: Kung Fu Master (2019) 720p CZ Titulky](https://prehraj.to/ip-man-kung-fu-master-2019-720p-cz-titulky-mp4/49337b2327af4462) (ID 29649588) | [Sdílej 34734418](https://sdilej.cz/34734418/ip-man-kung-fu-master-2019-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:24:34.986195+00:00 |
 | [Iron Lung (2026) 1080p CZ Titulky](https://prehraj.to/iron-lung-2026-1080p-cz-titulky-mkv/83a4b601101ae9f6) (ID 30448670) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.927830+00:00 |
