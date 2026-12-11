@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-11T21:33:17.375220+00:00
+Poslední aktualizace (UTC): 2026-12-11T21:33:22.031444+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1154,7 +1154,7 @@ Kontrol: 120; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 19. Dův
 | [Jurassic Triangle (2024) 1080p CZ Titulky](https://prehraj.to/jurassic-triangle-2024-1080p-cz-titulky-mp4/4a4836b8dc6100cc) (ID 30927962) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.940482+00:00 |
 | [Just Before Dawn (1981) SD CZ Titulky](https://prehraj.to/just-before-dawn-1981-sd-cz-titulky-avi/0ffe576723da5bce) (ID 29612468) | [Sdílej 6227474](https://sdilej.cz/6227474/just-before-dawn-horor.thriller-1981-cz.titulky.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:53:47.452707+00:00 |
 | [Justice League vs. the Fatal Five (2019) 1080p CZ Titulky](https://prehraj.to/justice-league-vs-the-fatal-five-2019-1080p-cz-titulky-mp4/a479e0605888bef7) (ID 30576111) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.930550+00:00 |
-| [Justice Society: World War II (2021) 1080p CZ Titulky](https://prehraj.to/profil/nahrana-videa) (ID 29269710) | [Sdílej 16889647](https://sdilej.cz/16889647/justice.society.world.war.ii.2021.1080p.webrip.dd5.1.x264.cz.tit.mkv) | Chybí přímý odkaz; doplní jej postupná obnova indexu bez hledání názvu. | 2026-12-11T03:42:17.292462+00:00 |
+| [Justice Society: World War II (2021) 1080p CZ Titulky](https://prehraj.to/profil/nahrana-videa) (ID 29269710) | [Sdílej 16889647](https://sdilej.cz/16889647/justice.society.world.war.ii.2021.1080p.webrip.dd5.1.x264.cz.tit.mkv) | Chybí přímý odkaz; doplní jej postupná obnova indexu bez hledání názvu. | 2026-12-11T21:33:22.031375+00:00 |
 | [Justin Bieber: Náš svět (2021) 720p CZ Titulky](https://prehraj.to/justin-bieber-nas-svet-2021-720p-cz-titulky-mp4/7cf7cec94fcdb58b) (ID 30962239) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.942484+00:00 |
 | [Já a můj terapeut (2024) 720p CZ Titulky](https://prehraj.to/ja-a-muj-terapeut-2024-720p-cz-titulky-mp4/44c8713a06a38bee) (ID 29616776) | [Sdílej 34724968](https://sdilej.cz/34724968/ja-a-muj-terapeut-2024-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:15:08.067872+00:00 |
 | [Já jsem Gabriel (2012) 1080p CZ Titulky](https://prehraj.to/ja-jsem-gabriel-2012-1080p-cz-titulky-mp4/8c1e3bdb33366690) (ID 31240225) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:31:02.945969+00:00 |
