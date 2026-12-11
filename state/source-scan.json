@@ -119492,16 +119492,6 @@
     "15649": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-10T21:46:24.464970+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -119517,6 +119507,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-11T06:44:35.562824+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-11T12:44:46.260363+00:00"
         }
       ]
     },
@@ -324188,13 +324185,6 @@
     "33350": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6e520af47dacc990",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T01:51:51.273363+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -324210,6 +324200,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6e520af47dacc990",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-11T10:52:52.088404+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6e520af47dacc990",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-11T12:44:48.340491+00:00"
         }
       ]
     },
@@ -726295,5 +726295,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T12:44:44.352509+00:00"
+  "updated_at": "2026-12-11T12:44:48.340491+00:00"
 }
