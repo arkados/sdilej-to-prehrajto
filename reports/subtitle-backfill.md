@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-11T21:12:11.773692+00:00
+Poslední aktualizace (UTC): 2026-12-11T21:13:04.936767+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1886,7 +1886,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Purgatorio (2014) SD CZ Titulky](https://prehraj.to/purgatorio-2014-sd-cz-titulky-avi/2566cf23ca7f8161) (ID 30931666) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.486357+00:00 |
 | [Purgatory (1998) SD CZ Titulky](https://prehraj.to/purgatory-1998-sd-cz-titulky-mkv/b7cc304a6d9d5a57) (ID 31470416) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.488355+00:00 |
 | [PussyCake (2021) 720p CZ Titulky](https://prehraj.to/pussycake-2021-720p-cz-titulky-mp4/a5b6bce0ee499820) (ID 30926666) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.486277+00:00 |
-| [Pásky z Nagana (2018) 1080p CZ Titulky](https://prehraj.to/pasky-z-nagana-2018-1080p-cz-titulky-avi/76c71685dd87f659) (ID 29175288) | [Sdílej 34670771](https://sdilej.cz/34670771/pasky-z-nagana-2018-dokument.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:21:48.488384+00:00 |
+| [Pásky z Nagana (2018) 1080p CZ Titulky](https://prehraj.to/pasky-z-nagana-2018-1080p-cz-titulky-avi/76c71685dd87f659) (ID 29175288) | [Sdílej 34670771](https://sdilej.cz/34670771/pasky-z-nagana-2018-dokument.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-11T21:13:04.936633+00:00 |
 | [Pátek třináctého 9 (1993) 1080p CZ Titulky](https://prehraj.to/patek-trinacteho-9-1993-1080p-cz-titulky-mkv/0d8c8e31c6deda16) (ID 30945067) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.486523+00:00 |
 | [Péčko pro začátečníky (2003) SD CZ Titulky](https://prehraj.to/pecko-pro-zacatecniky-2003-sd-cz-titulky-mpg/a9cd1949cc6a78e5) (ID 29908578) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.479948+00:00 |
 | [Písek a kamení (2024) 1080p CZ Titulky](https://prehraj.to/pisek-a-kameni-2024-1080p-cz-titulky-mkv/df862864a1b35e4e) (ID 30370084) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.482634+00:00 |
