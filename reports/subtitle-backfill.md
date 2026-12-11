@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-11T21:09:14.075866+00:00
+Poslední aktualizace (UTC): 2026-12-11T21:09:48.646339+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -2601,7 +2601,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Untouchable (2019) 1080p CZ Titulky](https://prehraj.to/untouchable-2019-1080p-cz-titulky-mkv/1855a4aceb49edbc) (ID 30095289) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.481327+00:00 |
 | [Upíři v Bronxu (2020) 1080p CZ Titulky](https://prehraj.to/upiri-v-bronxu-2020-1080p-cz-titulky-mkv/2f9c6f81613fdb38) (ID 30654246) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.484821+00:00 |
 | [Urban Explorer (2011) SD CZ Titulky](https://prehraj.to/urban-explorer-2011-sd-cz-titulky-avi/3d242cb94b64687c) (ID 30656082) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.484830+00:00 |
-| [Uri: The Surgical Strike (2019) 1080p CZ Titulky](https://prehraj.to/uri-the-surgical-strike-2019-1080p-cz-titulky-avi/49f71f232d7277cb) (ID 29116528) | [Sdílej 11695248](https://sdilej.cz/11695248/uri-the-surgical-strike-2019-hc.titulky.sk-1080p-hd.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:19:08.691871+00:00 |
+| [Uri: The Surgical Strike (2019) 1080p CZ Titulky](https://prehraj.to/uri-the-surgical-strike-2019-1080p-cz-titulky-avi/49f71f232d7277cb) (ID 29116528) | [Sdílej 11695248](https://sdilej.cz/11695248/uri-the-surgical-strike-2019-hc.titulky.sk-1080p-hd.avi) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-11T21:09:48.646226+00:00 |
 | [Uspávač (2017) 720p CZ Titulky](https://prehraj.to/uspavac-2017-720p-cz-titulky-mkv/798165dc920bacd7) (ID 29818775) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.479666+00:00 |
 | [Uvnitř (2023) SD CZ Titulky](https://prehraj.to/uvnitr-2023-sd-cz-titulky-avi/78f8e4f8bdabd70c) (ID 31134764) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.487372+00:00 |
 | [V bezvědomí (2024) 1080p CZ Titulky](https://prehraj.to/v-bezvedomi-2024-1080p-cz-titulky-mkv/7f74f2459bd3b9e6) (ID 30670911) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.484861+00:00 |
