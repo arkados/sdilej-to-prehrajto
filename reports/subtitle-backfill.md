@@ -1,6 +1,6 @@
 # Doplňování českých titulků
 
-Poslední aktualizace (UTC): 2026-12-11T21:26:42.767623+00:00
+Poslední aktualizace (UTC): 2026-12-11T21:26:54.345792+00:00
 
 Zkontrolováno videí: 3485. Další stránka kontroly: 0.
 
@@ -1234,7 +1234,7 @@ Kontrol: 61; odesláno: 0; potvrzeno: 0; zbývá k prověření nyní: 0. Důvod
 | [Krev z hrobky mumie (1971) 1080p CZ Titulky](https://prehraj.to/krev-z-hrobky-mumie-1971-1080p-cz-titulky-mp4/bbef59c9a38a48f7) (ID 30908800) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.486018+00:00 |
 | [Krev zmizelého (2005) SD CZ Titulky](https://prehraj.to/krev-zmizeleho-2005-sd-cz-titulky-mkv/798e41df1dae9b0a) (ID 29717465) | [Sdílej 35085090](https://sdilej.cz/35085090/krev-zmizeleho.mkv) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-06T00:42:13.097665+00:00 |
 | [Kripl kemp: Revoluce na kolečkách (2020) 1080p CZ Titulky](https://prehraj.to/kripl-kemp-revoluce-na-koleckach-2020-1080p-cz-titulky-mp4/503affdb39de17b1) (ID 29581930) | [Sdílej 34696167](https://sdilej.cz/34696167/kripl-kemp-revoluce-na-koleckach-2020-cz-dabing.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-05T18:45:53.159503+00:00 |
-| [Krrish (2006) SD CZ Titulky](https://prehraj.to/krrish-2006-sd-cz-titulky-mp4/67cfe535e2d1b5ae) (ID 29234994) | [Sdílej 34751293](https://sdilej.cz/34751293/krrish-2006-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-04T09:32:54.626265+00:00 |
+| [Krrish (2006) SD CZ Titulky](https://prehraj.to/krrish-2006-sd-cz-titulky-mp4/67cfe535e2d1b5ae) (ID 29234994) | [Sdílej 34751293](https://sdilej.cz/34751293/krrish-2006-cz-titulky.mp4) | Původní soubor nemá samostatnou českou titulkovou stopu. | 2026-12-11T21:26:54.345679+00:00 |
 | [Krtek a buldozer (1975) 720p CZ Titulky](https://prehraj.to/krtek-a-buldozer-1975-720p-cz-titulky-mp4/3c560ccab4b1e40f) (ID 31174436) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.487491+00:00 |
 | [Krtek a hodiny (1994) 720p CZ Titulky](https://prehraj.to/krtek-a-hodiny-1994-720p-cz-titulky-mp4/30048ca8b92eac28) (ID 31051720) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.487302+00:00 |
 | [Krtek a medicína (1987) SD CZ Titulky](https://prehraj.to/krtek-a-medicina-1987-sd-cz-titulky-avi/2b371bf42aeb0de5) (ID 31246806) | Nedoložen | Chybí spolehlivé spojení tohoto uploadu s původním zdrojem. | 2026-12-11T21:00:57.487761+00:00 |
