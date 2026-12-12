@@ -193102,16 +193102,6 @@
     "24698": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:27:26.707626+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -193127,6 +193117,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:06:10.614620+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:17:27.642440+00:00"
         }
       ]
     },
@@ -384762,13 +384759,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/sherlock-toms-2017/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:39:42.293013+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/sherlock-toms-2017/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:10:32.948599+00:00"
         },
         {
@@ -384777,6 +384767,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/sherlock-toms-2017/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:43:49.257095+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/sherlock-toms-2017/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:17:25.658374+00:00"
         }
       ]
     },
@@ -738285,5 +738282,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:17:23.488673+00:00"
+  "updated_at": "2026-12-12T11:17:27.642440+00:00"
 }
