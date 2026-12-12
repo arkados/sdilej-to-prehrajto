@@ -347081,13 +347081,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-year-of-the-wolf-2007/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:42:17.249269+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-year-of-the-wolf-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:15:27.542078+00:00"
         },
         {
@@ -347096,6 +347089,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-year-of-the-wolf-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:49:26.843304+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:29:49.498040+00:00"
         }
       ]
     },
@@ -559714,16 +559717,6 @@
     "13637": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:00:42.239729+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -559739,6 +559732,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:43:26.036688+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:29:53.498941+00:00"
         }
       ]
     },
@@ -736518,5 +736518,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:29:41.501107+00:00"
+  "updated_at": "2026-12-12T12:29:53.498941+00:00"
 }
