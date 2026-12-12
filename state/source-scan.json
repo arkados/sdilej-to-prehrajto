@@ -357463,13 +357463,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/annie-1982/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:45:03.234729+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/annie-1982/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:18:41.668471+00:00"
         },
         {
@@ -357478,6 +357471,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/annie-1982/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:52:05.140282+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:32:42.792596+00:00"
         }
       ]
     },
@@ -366151,13 +366154,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/tvoje-srdce-inkognito-1936/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:44:59.235603+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/tvoje-srdce-inkognito-1936/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:18:09.638300+00:00"
         },
         {
@@ -366166,6 +366162,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/tvoje-srdce-inkognito-1936/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:51:51.477437+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:32:44.798473+00:00"
         }
       ]
     },
@@ -652906,16 +652912,6 @@
     "26782": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:05:10.485169+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -652931,6 +652927,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:47:42.701975+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:32:41.314776+00:00"
         }
       ]
     },
@@ -736479,5 +736482,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:32:36.797102+00:00"
+  "updated_at": "2026-12-12T12:32:44.798473+00:00"
 }
