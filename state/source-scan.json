@@ -87452,13 +87452,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/triumph-of-the-will-1935/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:41:11.022604+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/triumph-of-the-will-1935/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:14:09.539968+00:00"
         },
         {
@@ -87467,6 +87460,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/triumph-of-the-will-1935/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:48:14.913867+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:28:13.100823+00:00"
         }
       ]
     },
@@ -360083,13 +360086,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/murder-on-spec-2006/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:41:19.184064+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/murder-on-spec-2006/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:14:13.370831+00:00"
         },
         {
@@ -360098,6 +360094,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/murder-on-spec-2006/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:48:46.845270+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:28:14.997774+00:00"
         }
       ]
     },
@@ -553498,16 +553504,6 @@
     "30003": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:58:10.258003+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -553523,6 +553519,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:41:11.799915+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:28:23.009630+00:00"
         }
       ]
     },
@@ -736551,5 +736554,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:28:06.973743+00:00"
+  "updated_at": "2026-12-12T12:28:23.009630+00:00"
 }
