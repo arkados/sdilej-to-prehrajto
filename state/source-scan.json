@@ -273952,13 +273952,6 @@
     "29144": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:24:55.633952+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -273974,6 +273967,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:57:19.060408+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/celebrity-ltd-2015/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:52:01.034383+00:00"
         }
       ]
     },
@@ -368383,13 +368383,6 @@
     "33246": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:24:59.626719+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -368405,6 +368398,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:57:41.054085+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/appropriate-behavior-2015/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:52:04.877303+00:00"
         }
       ]
     },
@@ -734006,7 +734006,18 @@
           "attempted_at": "2026-12-12T09:51:53.044776+00:00"
         }
       ]
+    },
+    "38399": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:52:11.042179+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:51:53.044776+00:00"
+  "updated_at": "2026-12-12T09:52:11.042179+00:00"
 }
