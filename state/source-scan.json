@@ -134849,16 +134849,6 @@
     "35562": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:ad6594fc485b64b9",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:32:53.663632+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:ad6594fc485b64b9",
@@ -134874,6 +134864,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:ad6594fc485b64b9",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:08:37.444445+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:ad6594fc485b64b9",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:04:38.226575+00:00"
         }
       ]
     },
@@ -383544,13 +383541,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:24:34.358312+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:56:50.240869+00:00"
         },
         {
@@ -383559,6 +383549,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:31:42.983369+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:04:36.067918+00:00"
         }
       ]
     },
@@ -737022,5 +737019,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:04:31.924914+00:00"
+  "updated_at": "2026-12-12T12:04:38.226575+00:00"
 }
