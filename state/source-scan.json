@@ -366809,13 +366809,6 @@
     "35570": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:22:45.550230+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -366831,6 +366824,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:55:59.140056+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/love-field-1992/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:50:18.851270+00:00"
         }
       ]
     },
@@ -733844,7 +733844,18 @@
           "attempted_at": "2026-12-12T09:50:14.877997+00:00"
         }
       ]
+    },
+    "37724": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:50:16.703112+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:50:14.877997+00:00"
+  "updated_at": "2026-12-12T09:50:18.851270+00:00"
 }
