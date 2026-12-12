@@ -332974,16 +332974,6 @@
     "26190": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:07:31.192766+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -332999,6 +332989,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T02:40:03.600802+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:04:42.706543+00:00"
         }
       ]
     },
@@ -658216,13 +658213,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/blood-the-last-vampire-2009/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:27:35.350325+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/blood-the-last-vampire-2009/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:59:25.903868+00:00"
         },
         {
@@ -658231,6 +658221,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/blood-the-last-vampire-2009/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:32:00.379283+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/blood-the-last-vampire-2009/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:04:40.730153+00:00"
         }
       ]
     },
@@ -738648,5 +738645,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:04:36.722282+00:00"
+  "updated_at": "2026-12-12T11:04:42.706543+00:00"
 }
