@@ -82882,13 +82882,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/life-after-people-2008/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:56:58.072144+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/life-after-people-2008/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:31:15.120049+00:00"
         },
         {
@@ -82897,6 +82890,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/life-after-people-2008/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:04:15.904330+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:47:57.363372+00:00"
         }
       ]
     },
@@ -181013,16 +181016,6 @@
     "23170": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:41:18.777087+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -181038,6 +181031,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:12:50.972354+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:48:01.357052+00:00"
         }
       ]
     },
@@ -736140,5 +736140,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:47:51.124150+00:00"
+  "updated_at": "2026-12-12T12:48:01.357052+00:00"
 }
