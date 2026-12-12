@@ -203988,13 +203988,6 @@
     "13037": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:48:44.165608+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -204007,6 +204000,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/ryba-na-suchu-1942/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:15:03.408668+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/ryba-na-suchu-1942/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:47:07.465110+00:00"
         }
       ]
     },
@@ -738472,7 +738472,18 @@
           "attempted_at": "2026-12-12T10:47:01.461546+00:00"
         }
       ]
+    },
+    "38469": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:47:03.785921+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:47:01.461546+00:00"
+  "updated_at": "2026-12-12T10:47:07.465110+00:00"
 }
