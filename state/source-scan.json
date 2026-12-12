@@ -36797,16 +36797,6 @@
     "35622": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:34:01.023868+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -36822,6 +36812,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:16:06.527439+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:19:20.075438+00:00"
         }
       ]
     },
@@ -364666,13 +364663,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/backstage-2005/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:40:48.054467+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/backstage-2005/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:12:27.121150+00:00"
         },
         {
@@ -364681,6 +364671,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/backstage-2005/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:46:03.384249+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/backstage-2005/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:19:14.065951+00:00"
         }
       ]
     },
@@ -369352,13 +369349,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/varg-veum-the-consorts-of-death-2011/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:40:56.236754+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/varg-veum-the-consorts-of-death-2011/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:12:20.956169+00:00"
         },
         {
@@ -369367,6 +369357,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/varg-veum-the-consorts-of-death-2011/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:45:53.545830+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/varg-veum-the-consorts-of-death-2011/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:19:16.067565+00:00"
         }
       ]
     },
@@ -738222,5 +738219,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:19:12.065026+00:00"
+  "updated_at": "2026-12-12T11:19:20.075438+00:00"
 }
