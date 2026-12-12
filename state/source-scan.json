@@ -338281,13 +338281,6 @@
     "34620": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:04:38.708403+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -338303,6 +338296,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:43:48.033062+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/ach-du-lieber-harry-1981/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:38:04.003214+00:00"
         }
       ]
     },
@@ -732865,7 +732865,29 @@
           "attempted_at": "2026-12-12T09:38:00.017196+00:00"
         }
       ]
+    },
+    "38562": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:38:01.854278+00:00"
+        }
+      ]
+    },
+    "38201": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:38:06.000790+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:38:00.017196+00:00"
+  "updated_at": "2026-12-12T09:38:06.000790+00:00"
 }
