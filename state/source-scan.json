@@ -91154,13 +91154,6 @@
     "28811": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:39:45.257914+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -91173,6 +91166,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/nightwish-showtime-storytime-2013/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:05:10.262523+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/nightwish-showtime-storytime-2013/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:38:42.992859+00:00"
         }
       ]
     },
@@ -737752,7 +737752,18 @@
           "attempted_at": "2026-12-12T10:38:32.834758+00:00"
         }
       ]
+    },
+    "37994": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:38:45.152557+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:38:32.834758+00:00"
+  "updated_at": "2026-12-12T10:38:45.152557+00:00"
 }
