@@ -181803,16 +181803,6 @@
     "35572": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:42:50.887167+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -181828,6 +181818,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:14:08.957845+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:48:55.682079+00:00"
         }
       ]
     },
@@ -230878,13 +230875,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/ztraceni-v-mnichove-2015/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:56:12.180754+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/ztraceni-v-mnichove-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:31:26.957941+00:00"
         },
         {
@@ -230893,6 +230883,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/ztraceni-v-mnichove-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:04:24.068017+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:48:43.688310+00:00"
         }
       ]
     },
@@ -372882,13 +372882,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/secrets-in-the-marriage-2023/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:57:12.067545+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/secrets-in-the-marriage-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:32:02.873233+00:00"
         },
         {
@@ -372897,6 +372890,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/secrets-in-the-marriage-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:04:50.231208+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:48:51.676875+00:00"
         }
       ]
     },
@@ -736122,5 +736125,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:48:39.597000+00:00"
+  "updated_at": "2026-12-12T12:48:55.682079+00:00"
 }
