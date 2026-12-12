@@ -137785,16 +137785,6 @@
     "33803": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7d542d5bb5f9915",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:33:57.506757+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7d542d5bb5f9915",
@@ -137810,6 +137800,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7d542d5bb5f9915",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:10:05.161667+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7d542d5bb5f9915",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:06:24.255014+00:00"
         }
       ]
     },
@@ -340847,13 +340844,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/holcici-kapela/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:27:16.141236+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/holcici-kapela/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:59:40.417713+00:00"
         },
         {
@@ -340862,6 +340852,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/holcici-kapela/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:35:25.702802+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/holcici-kapela/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:06:18.249452+00:00"
         }
       ]
     },
@@ -736980,5 +736977,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:06:14.246885+00:00"
+  "updated_at": "2026-12-12T12:06:24.255014+00:00"
 }
