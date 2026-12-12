@@ -368371,16 +368371,6 @@
     "15949": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:47:12.740210+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -368393,6 +368383,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/a-christmas-vintage-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:41:58.067247+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/a-christmas-vintage-2023/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:13:55.256577+00:00"
         }
       ]
     },
@@ -735560,7 +735557,18 @@
           "attempted_at": "2026-12-12T10:13:53.250125+00:00"
         }
       ]
+    },
+    "38128": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:14:01.241751+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:13:53.250125+00:00"
+  "updated_at": "2026-12-12T10:14:01.241751+00:00"
 }
