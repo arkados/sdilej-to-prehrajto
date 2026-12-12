@@ -52882,13 +52882,6 @@
     "1474": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:01:22.724096+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -52904,6 +52897,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:41:29.911474+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/precious-based-on-the-novel-push-by-sapphire-2009/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:35:21.785543+00:00"
         }
       ]
     },
@@ -89446,16 +89446,6 @@
     "37167": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:13:24.759587+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -89468,6 +89458,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/prostrednik-2022/s/-6 (HTTP 500)",
           "attempted_at": "2026-12-12T09:04:55.839317+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/prostrednik-2022/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:35:13.784313+00:00"
         }
       ]
     },
@@ -580770,16 +580767,6 @@
     "6770": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:13:16.329971+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -580792,6 +580779,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-toy-1982/s/-6 (HTTP 500)",
           "attempted_at": "2026-12-12T09:04:53.368173+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-toy-1982/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:35:09.943486+00:00"
         }
       ]
     },
@@ -732646,7 +732640,18 @@
           "attempted_at": "2026-12-12T09:35:07.963783+00:00"
         }
       ]
+    },
+    "37936": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:35:27.949404+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:35:07.963783+00:00"
+  "updated_at": "2026-12-12T09:35:27.949404+00:00"
 }
