@@ -367734,13 +367734,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/el-greco-2007/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:42:59.078771+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/el-greco-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:16:11.549997+00:00"
         },
         {
@@ -367749,6 +367742,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/el-greco-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:50:25.010099+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:30:11.975532+00:00"
         }
       ]
     },
@@ -558852,16 +558855,6 @@
     "16779": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:01:00.265909+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -558877,6 +558870,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:43:48.050785+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:30:17.977143+00:00"
         }
       ]
     },
@@ -736515,5 +736515,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:30:07.995970+00:00"
+  "updated_at": "2026-12-12T12:30:17.977143+00:00"
 }
