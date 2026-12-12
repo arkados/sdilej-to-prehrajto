@@ -168254,16 +168254,6 @@
     "34661": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:42:30.895782+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -168279,6 +168269,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:14:01.063113+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:48:39.597000+00:00"
         }
       ]
     },
@@ -383262,13 +383259,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:56:50.240869+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:31:42.983369+00:00"
         },
         {
@@ -383277,6 +383267,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:04:36.067918+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:48:37.589736+00:00"
         }
       ]
     },
@@ -736122,5 +736122,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:48:27.470548+00:00"
+  "updated_at": "2026-12-12T12:48:39.597000+00:00"
 }
