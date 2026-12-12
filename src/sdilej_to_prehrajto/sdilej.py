@@ -3,6 +3,7 @@ from __future__ import annotations
 import html
 import json
 import mimetypes
+import os
 import re
 import subprocess
 import threading
@@ -250,6 +251,13 @@ def probe_media(download_url: str | None, *, timeout: float = 60) -> dict[str, A
         return {}
 
 
+class _SdilejIPv6Adapter(requests.adapters.HTTPAdapter):
+    def init_poolmanager(self, connections, maxsize, block=False, **pool_kwargs):
+        super().init_poolmanager(
+            connections, maxsize, block=block, source_address=("::", 0), **pool_kwargs,
+        )
+
+
 def login(
     email: str,
     password: str,
@@ -259,6 +267,10 @@ def login(
     if not email or not password:
         raise SdilejError("SDILEJ_EMAIL and SDILEJ_PASSWORD are required")
     client = session or requests.Session()
+    if os.environ.get("SDILEJ_WEB_IPV6") == "1":
+        adapter = _SdilejIPv6Adapter()
+        client.mount(f"{BASE_URL}/", adapter)
+        client.mount("https://www.sdilej.cz/", adapter)
     client.headers.update({"User-Agent": USER_AGENT})
     prime = http_request(
         lambda: client.get(LOGIN_PAGE, timeout=30),

@@ -1,0 +1,37 @@
+#!/bin/bash
+set -euo pipefail
+
+export PYTHONPATH="$PWD/src"
+export PYTHONUNBUFFERED=1
+python=/opt/sdilej-to-prehrajto/venv/bin/python
+
+git pull --rebase origin main
+"$python" -m sdilej_to_prehrajto.migration
+
+case "$1" in
+    prepare)
+        exec "$python" -m sdilej_to_prehrajto.cli prepare --limit 200 --max-scan 2000 \
+            --prepare-workers 3 --prepare-runtime-minutes 330 --persist-git-state
+        ;;
+    continuous)
+        export GITHUB_RUN_ID="netio-${INVOCATION_ID:?Missing systemd invocation ID}"
+        while true; do
+            output=$(mktemp)
+            trap 'rm -f -- "$output"' EXIT
+            "$python" -m sdilej_to_prehrajto.cli continuous --limit "${CONTINUOUS_BATCH_SIZE:-5}" \
+                --workers 1 --persist-git-state | tee "$output"
+            if grep -Eq '^planned=0 |^transfer_plan=1 pending_target_checks=1 new_transfer_candidates=0 old_target_checks=1$' "$output"; then
+                delay=30
+            else
+                delay=5
+            fi
+            rm -f -- "$output"
+            trap - EXIT
+            sleep "$delay"
+            git pull --rebase origin main
+        done
+        ;;
+    *)
+        exit 2
+        ;;
+esac
