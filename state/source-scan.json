@@ -152942,16 +152942,6 @@
     "35152": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:17:55.417676+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -152967,6 +152957,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:01:15.529464+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:40:31.216146+00:00"
         }
       ]
     },
@@ -337690,13 +337687,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/spring-break-nightmare-2023/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:50:07.523325+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/spring-break-nightmare-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:24:02.386366+00:00"
         },
         {
@@ -337705,6 +337695,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/spring-break-nightmare-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:57:49.342670+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:40:29.204558+00:00"
         }
       ]
     },
@@ -736299,5 +736299,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:40:25.077740+00:00"
+  "updated_at": "2026-12-12T12:40:31.216146+00:00"
 }
