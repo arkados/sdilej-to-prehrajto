@@ -149031,16 +149031,6 @@
     "17661": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:13:25.178050+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -149056,6 +149046,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:55:32.031810+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:36:45.857734+00:00"
         }
       ]
     },
@@ -370972,13 +370969,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/love-in-glacier-national-a-national-park-romance-2023/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:47:55.498652+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/love-in-glacier-national-a-national-park-romance-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:21:42.130479+00:00"
         },
         {
@@ -370987,6 +370977,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/love-in-glacier-national-a-national-park-romance-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:55:39.279567+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:36:43.855803+00:00"
         }
       ]
     },
@@ -736371,5 +736371,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:36:39.727494+00:00"
+  "updated_at": "2026-12-12T12:36:45.857734+00:00"
 }
