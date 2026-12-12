@@ -359914,16 +359914,6 @@
     "37223": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:54:19.036465+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -359936,6 +359926,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/man-friday-1975/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:47:58.920931+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/man-friday-1975/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:20:09.644980+00:00"
         }
       ]
     },
@@ -368310,16 +368307,6 @@
     "35216": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:53:08.754772+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -368332,6 +368319,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-hunt-for-the-i-5-killer-2011/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:47:42.583501+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-hunt-for-the-i-5-killer-2011/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:20:01.650554+00:00"
         }
       ]
     },
@@ -736045,7 +736039,18 @@
           "attempted_at": "2026-12-12T10:19:57.639025+00:00"
         }
       ]
+    },
+    "37554": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:20:11.829000+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:19:57.639025+00:00"
+  "updated_at": "2026-12-12T10:20:11.829000+00:00"
 }
