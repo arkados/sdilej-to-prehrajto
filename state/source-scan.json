@@ -76417,16 +76417,6 @@
     "34711": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:15:07.625803+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -76442,6 +76432,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:53:58.115549+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:49:29.004888+00:00"
         }
       ]
     },
@@ -347297,13 +347294,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-year-of-the-wolf-2007/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:09:20.785185+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-year-of-the-wolf-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:42:17.249269+00:00"
         },
         {
@@ -347312,6 +347302,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-year-of-the-wolf-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:15:27.542078+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-year-of-the-wolf-2007/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:49:26.843304+00:00"
         }
       ]
     },
@@ -737400,5 +737397,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:49:23.013197+00:00"
+  "updated_at": "2026-12-12T11:49:29.004888+00:00"
 }
