@@ -312602,16 +312602,6 @@
     "31921": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:44:49.042348+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -312627,6 +312617,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:25:47.646608+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:25:22.609273+00:00"
         }
       ]
     },
@@ -382419,13 +382416,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/christmas-at-dollywood-2019/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:45:08.267854+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/christmas-at-dollywood-2019/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:17:59.471849+00:00"
         },
         {
@@ -382434,6 +382424,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/christmas-at-dollywood-2019/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:51:03.573448+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/christmas-at-dollywood-2019/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:25:20.426749+00:00"
         }
       ]
     },
@@ -738030,5 +738027,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:25:12.585109+00:00"
+  "updated_at": "2026-12-12T11:25:22.609273+00:00"
 }
