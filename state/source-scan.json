@@ -337475,16 +337475,6 @@
     "31431": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:32:54.435144+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -337497,6 +337487,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/bucha-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:26:29.237559+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/bucha-2023/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:58:05.646593+00:00"
         }
       ]
     },
@@ -340246,16 +340243,6 @@
     "13357": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:32:46.684514+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -340268,6 +340255,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/dating-games-people-play-2008/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:26:41.235831+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/dating-games-people-play-2008/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:58:07.806273+00:00"
         }
       ]
     },
@@ -734465,7 +734459,18 @@
           "attempted_at": "2026-12-12T09:57:59.577798+00:00"
         }
       ]
+    },
+    "37756": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:58:11.826974+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:57:59.577798+00:00"
+  "updated_at": "2026-12-12T09:58:11.826974+00:00"
 }
