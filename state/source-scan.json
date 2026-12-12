@@ -337874,13 +337874,6 @@
     "30848": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:50:08.273439+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -337896,6 +337889,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:30:40.241322+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/eye-for-an-eye-2019/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:23:10.895705+00:00"
         }
       ]
     },
@@ -341040,13 +341040,6 @@
     "14528": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:50:30.235989+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -341062,6 +341055,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-12-12T07:31:09.390619+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-christmas-edition-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:23:18.905916+00:00"
         }
       ]
     },
@@ -731568,7 +731568,18 @@
           "attempted_at": "2026-12-12T09:23:06.903526+00:00"
         }
       ]
+    },
+    "37626": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:23:21.061397+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:23:06.903526+00:00"
+  "updated_at": "2026-12-12T09:23:21.061397+00:00"
 }
