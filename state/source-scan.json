@@ -372081,16 +372081,6 @@
     "32580": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:56:42.985755+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -372103,6 +372093,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/callas-forever-2002/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:50:44.863663+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/callas-forever-2002/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:23:40.154073+00:00"
         }
       ]
     },
@@ -378648,16 +378645,6 @@
     "32486": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:56:00.693868+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -378670,6 +378657,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/chicks-with-sticks-2005/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:50:48.855405+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/chicks-with-sticks-2005/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:23:43.994207+00:00"
         }
       ]
     },
@@ -736320,7 +736314,18 @@
           "attempted_at": "2026-12-12T10:23:36.142544+00:00"
         }
       ]
+    },
+    "38211": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:23:52.172313+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:23:36.142544+00:00"
+  "updated_at": "2026-12-12T10:23:52.172313+00:00"
 }
