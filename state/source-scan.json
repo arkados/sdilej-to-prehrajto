@@ -221972,13 +221972,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/o-jecminkovi-2003/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:52:33.650440+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/o-jecminkovi-2003/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:26:54.607366+00:00"
         },
         {
@@ -221987,6 +221980,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/o-jecminkovi-2003/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:59:41.519263+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:42:11.597738+00:00"
         }
       ]
     },
@@ -364603,13 +364606,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/american-cuisine-1998/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:52:29.640207+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/american-cuisine-1998/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:25:46.430792+00:00"
         },
         {
@@ -364618,6 +364614,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/american-cuisine-1998/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:58:53.441696+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:42:05.597373+00:00"
         }
       ]
     },
@@ -439499,16 +439505,6 @@
     "8393": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:20:31.866353+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -439524,6 +439520,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:03:27.874152+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:42:13.596810+00:00"
         }
       ]
     },
@@ -736272,5 +736275,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:41:57.574958+00:00"
+  "updated_at": "2026-12-12T12:42:13.596810+00:00"
 }
