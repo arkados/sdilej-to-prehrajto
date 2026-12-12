@@ -363964,13 +363964,6 @@
     "30235": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:12:53.406382+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -363986,6 +363979,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:51:10.298859+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/doctor-at-large-1957/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:45:34.435968+00:00"
         }
       ]
     },
@@ -733514,7 +733514,18 @@
           "attempted_at": "2026-12-12T09:45:26.426665+00:00"
         }
       ]
+    },
+    "38367": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:45:32.446613+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:45:26.426665+00:00"
+  "updated_at": "2026-12-12T09:45:34.435968+00:00"
 }
