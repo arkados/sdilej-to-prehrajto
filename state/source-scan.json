@@ -580515,13 +580515,6 @@
     "6770": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:34:11.892786+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -580537,6 +580530,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:13:34.278105+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-toy-1982/s/-6 (HTTP 500)",
+          "attempted_at": "2026-12-12T09:04:53.368173+00:00"
         }
       ]
     },
@@ -729299,7 +729299,18 @@
           "attempted_at": "2026-12-12T09:04:46.854246+00:00"
         }
       ]
+    },
+    "38485": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:04:54.410702+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:04:46.854246+00:00"
+  "updated_at": "2026-12-12T09:04:54.410702+00:00"
 }
