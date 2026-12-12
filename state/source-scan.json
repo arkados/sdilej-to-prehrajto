@@ -61925,16 +61925,6 @@
     "33430": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:35:31.663179+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -61950,6 +61940,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:11:35.217175+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:09:04.330031+00:00"
         }
       ]
     },
@@ -619758,13 +619755,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/dark-woods-ii-2015/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:29:26.323281+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/dark-woods-ii-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:01:32.264636+00:00"
         },
         {
@@ -619773,6 +619763,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/dark-woods-ii-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:36:45.686824+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/dark-woods-ii-2015/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:09:02.160895+00:00"
         }
       ]
     },
@@ -736932,5 +736929,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:08:54.331258+00:00"
+  "updated_at": "2026-12-12T12:09:04.330031+00:00"
 }
