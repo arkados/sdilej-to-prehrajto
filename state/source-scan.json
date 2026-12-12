@@ -235561,13 +235561,6 @@
     "13686": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:58:47.436842+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -235580,6 +235573,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/hrdina-jedne-noci-1935/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:45:27.406264+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/hrdina-jedne-noci-1935/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:19:01.750007+00:00"
         }
       ]
     },
@@ -457276,16 +457276,6 @@
     "24353": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:33:50.782468+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -457301,6 +457291,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:15:52.409411+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:18:57.752177+00:00"
         }
       ]
     },
@@ -738228,5 +738225,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:18:55.912809+00:00"
+  "updated_at": "2026-12-12T11:19:01.750007+00:00"
 }
