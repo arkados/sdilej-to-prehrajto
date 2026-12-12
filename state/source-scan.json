@@ -207400,13 +207400,6 @@
     "37437": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:58:56.914655+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -207422,6 +207415,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:37:38.067916+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/murder-for-sale-2023/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:31:15.707223+00:00"
         }
       ]
     },
@@ -477595,13 +477595,6 @@
     "18510": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:59:06.984832+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -477617,6 +477610,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:38:08.058199+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/poker-night-2014/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:31:19.530320+00:00"
         }
       ]
     },
@@ -732294,7 +732294,18 @@
           "attempted_at": "2026-12-12T09:31:13.692921+00:00"
         }
       ]
+    },
+    "38364": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:31:21.694105+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:31:13.692921+00:00"
+  "updated_at": "2026-12-12T09:31:21.694105+00:00"
 }
