@@ -11735,13 +11735,6 @@
     "30204": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:49:37.914441+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -11757,6 +11750,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:30:01.029992+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-phantom-carriage-1921/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:22:32.976137+00:00"
         }
       ]
     },
@@ -335442,13 +335442,6 @@
     "11083": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:49:50.123546+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -335464,6 +335457,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-12-12T07:30:15.225162+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-lift-1972/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:22:38.815235+00:00"
         }
       ]
     },
@@ -336428,13 +336428,6 @@
     "26740": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:49:48.219671+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -336450,6 +336443,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:30:27.152454+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/martin-speaking-1966/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:22:34.992676+00:00"
         }
       ]
     },
@@ -731469,7 +731469,18 @@
           "attempted_at": "2026-12-12T09:22:18.815968+00:00"
         }
       ]
+    },
+    "38626": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:22:46.999846+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:22:18.815968+00:00"
+  "updated_at": "2026-12-12T09:22:46.999846+00:00"
 }
