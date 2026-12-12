@@ -371733,16 +371733,6 @@
     "34710": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:48:10.845508+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -371755,6 +371745,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/love-in-glacier-national-a-national-park-romance-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:42:46.479676+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/love-in-glacier-national-a-national-park-romance-2023/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:14:19.255996+00:00"
         }
       ]
     },
@@ -379073,16 +379070,6 @@
     "33608": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:47:26.980068+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -379095,6 +379082,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:42:14.109798+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:14:21.259351+00:00"
         }
       ]
     },
@@ -735598,7 +735592,18 @@
           "attempted_at": "2026-12-12T10:14:13.488773+00:00"
         }
       ]
+    },
+    "38105": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:14:17.254919+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:14:13.488773+00:00"
+  "updated_at": "2026-12-12T10:14:21.259351+00:00"
 }
