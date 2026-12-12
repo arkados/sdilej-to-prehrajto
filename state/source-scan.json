@@ -454343,16 +454343,6 @@
     "14091": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:50:21.783228+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -454368,6 +454358,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:31:01.672389+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:29:22.941790+00:00"
         }
       ]
     },
@@ -456733,16 +456730,6 @@
     "25951": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:49:51.651529+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -456758,6 +456745,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:30:49.966889+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:29:19.330963+00:00"
         }
       ]
     },
@@ -576303,13 +576297,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/nina-forever-2016/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:50:09.007582+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/nina-forever-2016/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:22:59.986364+00:00"
         },
         {
@@ -576318,6 +576305,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/nina-forever-2016/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:55:07.926670+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/nina-forever-2016/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:29:20.932897+00:00"
         }
       ]
     },
@@ -737919,5 +737913,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:29:14.761079+00:00"
+  "updated_at": "2026-12-12T11:29:22.941790+00:00"
 }
