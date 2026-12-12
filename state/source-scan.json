@@ -181312,16 +181312,6 @@
     "29291": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:00:31.791802+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -181337,6 +181327,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T02:32:50.552116+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:58:34.393563+00:00"
         }
       ]
     },
@@ -224480,13 +224477,6 @@
     "12705": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:59:09.481575+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -224499,6 +224489,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/lojzicka-1936/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:26:02.065132+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/lojzicka-1936/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:58:32.225662+00:00"
         }
       ]
     },
@@ -598509,13 +598506,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-promise-2005/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:21:58.825206+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-promise-2005/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:53:27.080714+00:00"
         },
         {
@@ -598524,6 +598514,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-promise-2005/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:25:56.243821+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-promise-2005/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:58:28.228720+00:00"
         }
       ]
     },
@@ -738798,5 +738795,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T10:58:24.387311+00:00"
+  "updated_at": "2026-12-12T10:58:34.393563+00:00"
 }
