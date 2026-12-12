@@ -366415,13 +366415,6 @@
     "4128": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:25:13.645260+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -366437,6 +366430,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:58:45.038985+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/falling-for-figaro-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:52:41.057334+00:00"
         }
       ]
     },
@@ -393158,13 +393158,6 @@
     "4706": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:25:15.631142+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -393180,6 +393173,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:58:59.402021+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-hippopotamus-2017/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:52:49.385871+00:00"
         }
       ]
     },
@@ -734105,7 +734105,18 @@
           "attempted_at": "2026-12-12T09:52:37.226270+00:00"
         }
       ]
+    },
+    "38118": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:52:53.214550+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:52:37.226270+00:00"
+  "updated_at": "2026-12-12T09:52:53.214550+00:00"
 }
