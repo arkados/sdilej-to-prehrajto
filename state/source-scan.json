@@ -373522,16 +373522,6 @@
     "15513": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:54:08.943075+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -373544,6 +373534,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/you-me-her-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:49:10.591525+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/you-me-her-2023/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:22:00.141528+00:00"
         }
       ]
     },
@@ -724032,16 +724029,6 @@
     "34047": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:54:00.953715+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -724054,6 +724041,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/rosamunde-pilcher-liebe-im-spiel-2004/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:49:02.775976+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/rosamunde-pilcher-liebe-im-spiel-2004/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:22:05.955408+00:00"
         }
       ]
     },
@@ -736235,7 +736229,18 @@
           "attempted_at": "2026-12-12T10:21:56.123095+00:00"
         }
       ]
+    },
+    "38511": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:22:08.117797+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:21:56.123095+00:00"
+  "updated_at": "2026-12-12T10:22:08.117797+00:00"
 }
