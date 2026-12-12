@@ -372623,13 +372623,6 @@
     "14921": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:05:57.038178+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -372645,6 +372638,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:45:49.217993+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/christopher-roth-2010/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:39:59.941039+00:00"
         }
       ]
     },
@@ -733096,7 +733096,18 @@
           "attempted_at": "2026-12-12T09:39:54.100946+00:00"
         }
       ]
+    },
+    "38274": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:40:08.104234+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:39:54.100946+00:00"
+  "updated_at": "2026-12-12T09:40:08.104234+00:00"
 }
