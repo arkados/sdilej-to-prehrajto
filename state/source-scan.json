@@ -385260,13 +385260,6 @@
     "31445": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:11:29.311902+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -385282,6 +385275,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:51:24.307853+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/vijay-69-2024/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:45:46.722307+00:00"
         }
       ]
     },
@@ -733547,7 +733547,18 @@
           "attempted_at": "2026-12-12T09:45:44.499490+00:00"
         }
       ]
+    },
+    "37801": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:45:48.561220+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:45:44.499490+00:00"
+  "updated_at": "2026-12-12T09:45:48.561220+00:00"
 }
