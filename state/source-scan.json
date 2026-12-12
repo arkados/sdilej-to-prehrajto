@@ -442590,16 +442590,6 @@
     "12507": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:12:51.239655+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -442615,6 +442605,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T02:49:38.317297+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:08:44.868292+00:00"
         }
       ]
     },
@@ -579937,13 +579934,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/baskin-2015/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:30:45.636763+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/baskin-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:02:48.049750+00:00"
         },
         {
@@ -579952,6 +579942,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/baskin-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:36:36.871022+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/baskin-2015/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:08:47.037545+00:00"
         }
       ]
     },
@@ -738543,5 +738540,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:08:43.030990+00:00"
+  "updated_at": "2026-12-12T11:08:47.037545+00:00"
 }
