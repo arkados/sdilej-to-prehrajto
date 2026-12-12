@@ -587101,16 +587101,6 @@
     "33254": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:02:23.577443+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -587126,6 +587116,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:42:15.274141+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:39:07.929363+00:00"
         }
       ]
     },
@@ -630862,13 +630859,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/deadly-descent-2013/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:58:39.743326+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/deadly-descent-2013/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:31:38.529298+00:00"
         },
         {
@@ -630877,6 +630867,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/deadly-descent-2013/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:03:50.674855+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/deadly-descent-2013/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:39:04.094323+00:00"
         }
       ]
     },
@@ -737649,5 +737646,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:38:57.924799+00:00"
+  "updated_at": "2026-12-12T11:39:07.929363+00:00"
 }
