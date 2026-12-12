@@ -235822,16 +235822,6 @@
     "35647": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6f76fbc7e96f7b03",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:25:29.883783+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6f76fbc7e96f7b03",
@@ -235847,6 +235837,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6f76fbc7e96f7b03",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:01:23.294790+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:6f76fbc7e96f7b03",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:56:55.511582+00:00"
         }
       ]
     },
@@ -376524,13 +376521,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/in-my-room-2018/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:16:41.678751+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/in-my-room-2018/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:49:23.526886+00:00"
         },
         {
@@ -376539,6 +376529,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/in-my-room-2018/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:23:36.426018+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/in-my-room-2018/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:56:53.496741+00:00"
         }
       ]
     },
@@ -737223,5 +737220,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:56:51.512240+00:00"
+  "updated_at": "2026-12-12T11:56:55.511582+00:00"
 }
