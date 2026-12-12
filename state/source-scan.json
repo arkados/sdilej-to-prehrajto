@@ -381274,13 +381274,6 @@
     "33105": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:50:02.172414+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -381293,6 +381286,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/secret-admirer-1985/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:16:21.487030+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/secret-admirer-1985/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:49:05.667194+00:00"
         }
       ]
     },
@@ -738612,7 +738612,18 @@
           "attempted_at": "2026-12-12T10:49:01.684178+00:00"
         }
       ]
+    },
+    "38355": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:49:03.514431+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:49:01.684178+00:00"
+  "updated_at": "2026-12-12T10:49:05.667194+00:00"
 }
