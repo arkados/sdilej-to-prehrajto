@@ -251097,13 +251097,6 @@
     "29252": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:54:34.464069+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -251119,6 +251112,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:34:38.473997+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/burn-your-maps-2016/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:27:45.506810+00:00"
         }
       ]
     },
@@ -539616,13 +539616,6 @@
     "22831": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:54:04.278726+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -539638,6 +539631,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:34:08.541039+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/teen-wolf-1985/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:27:43.515952+00:00"
         }
       ]
     },
@@ -731997,7 +731997,18 @@
           "attempted_at": "2026-12-12T09:27:41.509518+00:00"
         }
       ]
+    },
+    "37879": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:27:49.503069+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:27:41.509518+00:00"
+  "updated_at": "2026-12-12T09:27:49.503069+00:00"
 }
