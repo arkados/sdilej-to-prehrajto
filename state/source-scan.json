@@ -349859,13 +349859,6 @@
     "30091": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:46:37.662194+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -349878,6 +349871,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-legend-of-suriyothai-2001/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:11:46.913222+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-legend-of-suriyothai-2001/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:45:17.237496+00:00"
         }
       ]
     },
@@ -738255,7 +738255,18 @@
           "attempted_at": "2026-12-12T10:45:13.409403+00:00"
         }
       ]
+    },
+    "38624": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:45:19.407706+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:45:13.409403+00:00"
+  "updated_at": "2026-12-12T10:45:19.407706+00:00"
 }
