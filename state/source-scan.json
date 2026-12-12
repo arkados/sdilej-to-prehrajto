@@ -342933,16 +342933,6 @@
     "34413": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:31:46.312624+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -342955,6 +342945,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/rikaji-mi-lars-2026/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:24:51.128479+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/rikaji-mi-lars-2026/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:56:29.455426+00:00"
         }
       ]
     },
@@ -734330,7 +734327,29 @@
           "attempted_at": "2026-12-12T09:56:25.435658+00:00"
         }
       ]
+    },
+    "37944": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:56:31.425807+00:00"
+        }
+      ]
+    },
+    "37814": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:56:33.273136+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:56:25.435658+00:00"
+  "updated_at": "2026-12-12T09:56:33.273136+00:00"
 }
