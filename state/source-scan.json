@@ -232451,16 +232451,6 @@
     "12668": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:55:30.562297+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -232476,6 +232466,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:28:23.711166+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:56:39.820153+00:00"
         }
       ]
     },
@@ -393234,13 +393231,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/dangerous-seductress-1992/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:02:42.448774+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/dangerous-seductress-1992/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:37:57.857939+00:00"
         },
         {
@@ -393249,6 +393239,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/dangerous-seductress-1992/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:10:18.340979+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:56:37.811199+00:00"
         }
       ]
     },
@@ -735933,5 +735933,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:56:33.808336+00:00"
+  "updated_at": "2026-12-12T12:56:39.820153+00:00"
 }
