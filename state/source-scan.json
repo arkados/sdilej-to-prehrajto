@@ -68033,13 +68033,6 @@
     "25030": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:23:25.732579+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -68055,6 +68048,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:56:51.547584+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/love-comes-softly-2003/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:51:16.705425+00:00"
         }
       ]
     },
@@ -384692,13 +384692,6 @@
     "30503": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:23:31.907885+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -384714,6 +384707,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:56:45.509038+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:51:08.704802+00:00"
         }
       ]
     },
@@ -733910,7 +733910,18 @@
           "attempted_at": "2026-12-12T09:51:02.698756+00:00"
         }
       ]
+    },
+    "37688": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:51:18.880228+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:51:02.698756+00:00"
+  "updated_at": "2026-12-12T09:51:18.880228+00:00"
 }
