@@ -165558,13 +165558,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/znameni-kotvy-1947/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:47:41.640227+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/znameni-kotvy-1947/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:22:12.292054+00:00"
         },
         {
@@ -165573,6 +165566,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/znameni-kotvy-1947/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:55:03.266686+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:36:37.727441+00:00"
         }
       ]
     },
@@ -365022,13 +365025,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-polar-express-2004/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:47:51.811465+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-polar-express-2004/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:21:14.253309+00:00"
         },
         {
@@ -365037,6 +365033,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-polar-express-2004/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:54:33.422718+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:36:39.727494+00:00"
         }
       ]
     },
@@ -429640,16 +429646,6 @@
     "23820": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:13:03.155527+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -429665,6 +429661,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:55:27.914331+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:36:35.713837+00:00"
         }
       ]
     },
@@ -736368,5 +736371,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:36:33.702496+00:00"
+  "updated_at": "2026-12-12T12:36:39.727494+00:00"
 }
