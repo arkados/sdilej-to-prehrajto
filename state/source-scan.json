@@ -74067,16 +74067,6 @@
     "34608": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:46c5300b072de2bc",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:34:37.675782+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:46c5300b072de2bc",
@@ -74092,6 +74082,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:46c5300b072de2bc",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:11:01.082943+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:46c5300b072de2bc",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:08:12.267998+00:00"
         }
       ]
     },
@@ -90971,13 +90968,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/capra-cu-trei-iezi-2022/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:28:42.353488+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/capra-cu-trei-iezi-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:00:52.261278+00:00"
         },
         {
@@ -90986,6 +90976,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/capra-cu-trei-iezi-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:36:03.535092+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/capra-cu-trei-iezi-2022/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:08:14.259102+00:00"
         }
       ]
     },
@@ -736947,5 +736944,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:08:08.099533+00:00"
+  "updated_at": "2026-12-12T12:08:14.259102+00:00"
 }
