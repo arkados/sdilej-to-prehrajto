@@ -238473,16 +238473,6 @@
     "21524": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:38:35.011114+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -238498,6 +238488,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:20:29.152071+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:22:04.284122+00:00"
         }
       ]
     },
@@ -373457,13 +373454,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-silent-thief-2012/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:43:08.473691+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-silent-thief-2012/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:15:49.485742+00:00"
         },
         {
@@ -373472,6 +373462,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-silent-thief-2012/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:48:55.667808+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-silent-thief-2012/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:22:02.124641+00:00"
         }
       ]
     },
@@ -670973,13 +670970,6 @@
     "22834": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:59:07.319412+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -670992,6 +670982,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/transylvania-6-5000-1985/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:47:33.636638+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/transylvania-6-5000-1985/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:21:58.283502+00:00"
         }
       ]
     },
@@ -738135,5 +738132,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:21:56.283921+00:00"
+  "updated_at": "2026-12-12T11:22:04.284122+00:00"
 }
