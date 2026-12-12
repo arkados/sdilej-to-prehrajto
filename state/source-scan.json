@@ -353928,13 +353928,6 @@
     "25974": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:43:30.011586+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -353947,6 +353940,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/paranoid-park-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:09:34.774291+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/paranoid-park-2007/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:42:35.229247+00:00"
         }
       ]
     },
@@ -738005,7 +738005,18 @@
           "attempted_at": "2026-12-12T10:42:33.235468+00:00"
         }
       ]
+    },
+    "37729": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:42:37.235426+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:42:33.235468+00:00"
+  "updated_at": "2026-12-12T10:42:37.235426+00:00"
 }
