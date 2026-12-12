@@ -234359,16 +234359,6 @@
     "32905": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_matching_listing",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2b01cb32dadfa264",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:24:29.878089+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2b01cb32dadfa264",
@@ -234384,6 +234374,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2b01cb32dadfa264",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:00:04.872618+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:2b01cb32dadfa264",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:55:19.443066+00:00"
         }
       ]
     },
@@ -637755,13 +637752,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-block-island-sound-2020/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:15:09.455349+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-block-island-sound-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:48:27.682595+00:00"
         },
         {
@@ -637770,6 +637760,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-block-island-sound-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:22:30.235517+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-block-island-sound-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:55:17.429509+00:00"
         }
       ]
     },
@@ -737256,5 +737253,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:55:15.427758+00:00"
+  "updated_at": "2026-12-12T11:55:19.443066+00:00"
 }
