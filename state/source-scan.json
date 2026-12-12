@@ -156924,16 +156924,6 @@
     "32991": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b24a51f7fc4e26e3",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:30:35.908450+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b24a51f7fc4e26e3",
@@ -156949,6 +156939,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b24a51f7fc4e26e3",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:07:01.775205+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b24a51f7fc4e26e3",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:03:01.969482+00:00"
         }
       ]
     },
@@ -367336,13 +367333,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/shepherd-the-story-of-a-jewish-dog-2020/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:23:08.178640+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/shepherd-the-story-of-a-jewish-dog-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:55:37.998688+00:00"
         },
         {
@@ -367351,6 +367341,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/shepherd-the-story-of-a-jewish-dog-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:30:10.966271+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/shepherd-the-story-of-a-jewish-dog-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:02:59.968665+00:00"
         }
       ]
     },
@@ -371538,13 +371535,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/friendship-2010/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:22:44.121648+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/friendship-2010/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:55:32.159661+00:00"
         },
         {
@@ -371553,6 +371543,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/friendship-2010/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:30:24.968231+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/friendship-2010/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:02:57.807444+00:00"
         }
       ]
     },
@@ -737070,5 +737067,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:02:51.905878+00:00"
+  "updated_at": "2026-12-12T12:03:01.969482+00:00"
 }
