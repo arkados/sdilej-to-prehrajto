@@ -95819,13 +95819,6 @@
     "31150": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:55:52.445701+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -95841,6 +95834,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:35:24.670910+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-great-lillian-hall-2024/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:28:59.462734+00:00"
         }
       ]
     },
@@ -649056,13 +649056,6 @@
     "25651": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:55:38.544166+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -649078,6 +649071,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:35:17.896253+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/caved-in-prehistoric-terror-2006/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:28:55.441519+00:00"
         }
       ]
     },
@@ -732118,7 +732118,18 @@
           "attempted_at": "2026-12-12T09:28:51.428198+00:00"
         }
       ]
+    },
+    "38499": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:29:03.617325+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:28:51.428198+00:00"
+  "updated_at": "2026-12-12T09:29:03.617325+00:00"
 }
