@@ -192302,16 +192302,6 @@
     "35009": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:54:34.329748+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -192327,6 +192317,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:27:39.791109+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:55:55.723384+00:00"
         }
       ]
     },
@@ -341539,13 +341536,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/rikaji-mi-lars-2026/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:02:18.459563+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/rikaji-mi-lars-2026/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:37:39.848376+00:00"
         },
         {
@@ -341554,6 +341544,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/rikaji-mi-lars-2026/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:10:08.509338+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:55:57.714162+00:00"
         }
       ]
     },
@@ -735939,5 +735939,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:55:51.684052+00:00"
+  "updated_at": "2026-12-12T12:55:57.714162+00:00"
 }
