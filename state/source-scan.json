@@ -336042,13 +336042,6 @@
     "22190": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:36:15.915017+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -336061,6 +336054,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/dirty-mary-crazy-larry-1974/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:00:15.852511+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/dirty-mary-crazy-larry-1974/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:33:12.544406+00:00"
         }
       ]
     },
@@ -737213,7 +737213,18 @@
           "attempted_at": "2026-12-12T10:33:08.699448+00:00"
         }
       ]
+    },
+    "38015": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:33:14.773558+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:33:08.699448+00:00"
+  "updated_at": "2026-12-12T10:33:14.773558+00:00"
 }
