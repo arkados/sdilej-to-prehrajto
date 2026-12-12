@@ -369311,16 +369311,6 @@
     "5849": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:34:08.886613+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -369336,6 +369326,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:16:20.421242+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:19:50.067102+00:00"
         }
       ]
     },
@@ -378717,13 +378714,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:42:14.109798+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:14:21.259351+00:00"
         },
         {
@@ -378732,6 +378722,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:46:47.459035+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:19:39.923170+00:00"
         }
       ]
     },
@@ -551169,13 +551166,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/la-nina-de-la-comunion-2022/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:43:02.474350+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/la-nina-de-la-comunion-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:15:39.479636+00:00"
         },
         {
@@ -551184,6 +551174,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/la-nina-de-la-comunion-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:47:15.463205+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/la-nina-de-la-comunion-2022/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:19:47.913612+00:00"
         }
       ]
     },
@@ -738216,5 +738213,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:19:36.066411+00:00"
+  "updated_at": "2026-12-12T11:19:50.067102+00:00"
 }
