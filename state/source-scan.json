@@ -350292,13 +350292,6 @@
     "21894": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:40:25.126541+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -350311,6 +350304,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-hotshots-1968/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:04:46.072110+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-hotshots-1968/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:38:28.826108+00:00"
         }
       ]
     },
@@ -737730,7 +737730,18 @@
           "attempted_at": "2026-12-12T10:38:22.993857+00:00"
         }
       ]
+    },
+    "38037": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:38:30.997028+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:38:22.993857+00:00"
+  "updated_at": "2026-12-12T10:38:30.997028+00:00"
 }
