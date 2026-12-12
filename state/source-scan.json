@@ -91211,13 +91211,6 @@
     "28811": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:59:54.619544+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -91233,6 +91226,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:39:45.257914+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/nightwish-showtime-storytime-2013/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:33:41.778100+00:00"
         }
       ]
     },
@@ -732481,7 +732481,29 @@
           "attempted_at": "2026-12-12T09:33:33.624242+00:00"
         }
       ]
+    },
+    "37976": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:33:37.809151+00:00"
+        }
+      ]
+    },
+    "37753": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:33:39.614446+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:33:33.624242+00:00"
+  "updated_at": "2026-12-12T09:33:41.778100+00:00"
 }
