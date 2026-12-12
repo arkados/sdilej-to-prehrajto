@@ -377848,13 +377848,6 @@
     "34373": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:45:31.320124+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -377867,6 +377860,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/domaci-priserky-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:10:50.956424+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/domaci-priserky-2022/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:44:01.302024+00:00"
         }
       ]
     },
@@ -738170,7 +738170,18 @@
           "attempted_at": "2026-12-12T10:43:57.473238+00:00"
         }
       ]
+    },
+    "38605": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:44:05.294881+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:43:57.473238+00:00"
+  "updated_at": "2026-12-12T10:44:05.294881+00:00"
 }
