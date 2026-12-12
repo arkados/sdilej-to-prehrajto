@@ -343593,13 +343593,6 @@
     "14023": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:34:51.866411+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -343615,6 +343608,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:14:11.820499+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/howl/s/-6 (HTTP 500)",
+          "attempted_at": "2026-12-12T09:05:24.154319+00:00"
         }
       ]
     },
@@ -729379,7 +729379,18 @@
           "attempted_at": "2026-12-12T09:05:21.906676+00:00"
         }
       ]
+    },
+    "38667": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T09:05:28.069395+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:05:21.906676+00:00"
+  "updated_at": "2026-12-12T09:05:28.069395+00:00"
 }
