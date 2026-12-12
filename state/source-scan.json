@@ -82035,13 +82035,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/chariots-of-fire-1981/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:59:20.414431+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/chariots-of-fire-1981/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:34:13.044032+00:00"
         },
         {
@@ -82050,6 +82043,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/chariots-of-fire-1981/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:05:36.085052+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:49:58.192302+00:00"
         }
       ]
     },
@@ -183217,16 +183220,6 @@
     "29213": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:43:41.000287+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -183242,6 +183235,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:15:13.478226+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:50:04.191719+00:00"
         }
       ]
     },
@@ -326545,13 +326545,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/premiere-affaire-2023/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:59:50.247707+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/premiere-affaire-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:35:33.698235+00:00"
         },
         {
@@ -326560,6 +326553,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/premiere-affaire-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:06:30.250404+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:49:54.186591+00:00"
         }
       ]
     },
@@ -736116,5 +736119,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:49:48.188864+00:00"
+  "updated_at": "2026-12-12T12:50:04.191719+00:00"
 }
