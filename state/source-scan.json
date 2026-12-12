@@ -510294,16 +510294,6 @@
     "6249": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:29:20.424305+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -510316,6 +510306,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/six-minutes-to-midnight-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:21:52.812367+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/six-minutes-to-midnight-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:53:53.090125+00:00"
         }
       ]
     },
@@ -734170,7 +734167,18 @@
           "attempted_at": "2026-12-12T09:53:43.251739+00:00"
         }
       ]
+    },
+    "38681": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:54:01.245978+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:53:43.251739+00:00"
+  "updated_at": "2026-12-12T09:54:01.245978+00:00"
 }
