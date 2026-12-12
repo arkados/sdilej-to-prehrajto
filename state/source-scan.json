@@ -91183,13 +91183,6 @@
     "1604": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:50:44.750279+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -91205,6 +91198,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:31:15.345358+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/capra-cu-trei-iezi-2022/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:23:45.072545+00:00"
         }
       ]
     },
@@ -731634,7 +731634,18 @@
           "attempted_at": "2026-12-12T09:23:39.069649+00:00"
         }
       ]
+    },
+    "37985": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:23:43.067994+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:23:39.069649+00:00"
+  "updated_at": "2026-12-12T09:23:45.072545+00:00"
 }
