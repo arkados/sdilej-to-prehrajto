@@ -321815,16 +321815,6 @@
     "17264": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:24:04.697943+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -321840,6 +321830,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:02:50.456043+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:14:31.541446+00:00"
         }
       ]
     },
@@ -343384,13 +343381,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/howl-2010/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:36:17.794913+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/howl-2010/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:07:28.489853+00:00"
         },
         {
@@ -343399,6 +343389,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/howl-2010/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:41:07.020578+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/howl-2010/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:14:25.360441+00:00"
         }
       ]
     },
@@ -352513,13 +352510,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/pisen-lasky-1940/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:36:39.808594+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/pisen-lasky-1940/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:08:05.047798+00:00"
         },
         {
@@ -352528,6 +352518,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/pisen-lasky-1940/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:41:35.349439+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/pisen-lasky-1940/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:14:29.360893+00:00"
         }
       ]
     },
@@ -738357,5 +738354,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:14:21.541011+00:00"
+  "updated_at": "2026-12-12T11:14:31.541446+00:00"
 }
