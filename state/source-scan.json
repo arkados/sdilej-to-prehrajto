@@ -123002,16 +123002,6 @@
     "35461": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:f6bb6475d84c698c",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:32:49.754290+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:f6bb6475d84c698c",
@@ -123027,6 +123017,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:f6bb6475d84c698c",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:09:17.050532+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:f6bb6475d84c698c",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:05:30.233811+00:00"
         }
       ]
     },
@@ -365432,13 +365429,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/falling-for-figaro-2020/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:25:36.035270+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/falling-for-figaro-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:58:14.397063+00:00"
         },
         {
@@ -365447,6 +365437,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/falling-for-figaro-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:32:54.977847+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/falling-for-figaro-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:05:24.461924+00:00"
         }
       ]
     },
@@ -384863,13 +384860,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/taped-2012/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:25:26.037749+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/taped-2012/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:58:02.233378+00:00"
         },
         {
@@ -384878,6 +384868,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/taped-2012/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:32:35.104579+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/taped-2012/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:05:26.249151+00:00"
         }
       ]
     },
@@ -737007,5 +737004,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:05:22.074101+00:00"
+  "updated_at": "2026-12-12T12:05:30.233811+00:00"
 }
