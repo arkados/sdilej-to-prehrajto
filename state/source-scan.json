@@ -378200,13 +378200,6 @@
     "26317": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:50:26.794261+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -378219,6 +378212,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/takeover-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:17:17.467178+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/takeover-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:49:57.514827+00:00"
         }
       ]
     },
@@ -738678,7 +738678,18 @@
           "attempted_at": "2026-12-12T10:49:49.676433+00:00"
         }
       ]
+    },
+    "38278": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:50:01.677728+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:49:49.676433+00:00"
+  "updated_at": "2026-12-12T10:50:01.677728+00:00"
 }
