@@ -247371,13 +247371,6 @@
     "22926": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:55:54.763699+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -247393,6 +247386,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:35:44.798825+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/more-about-the-children-of-noisy-village-1987/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:29:09.448757+00:00"
         }
       ]
     },
@@ -732129,7 +732129,18 @@
           "attempted_at": "2026-12-12T09:29:03.617325+00:00"
         }
       ]
+    },
+    "37775": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:29:11.618479+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:29:03.617325+00:00"
+  "updated_at": "2026-12-12T09:29:11.618479+00:00"
 }
