@@ -318181,16 +318181,6 @@
     "16469": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T19:43:35.207501+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -318206,6 +318196,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:24:51.620331+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:24:54.590695+00:00"
         }
       ]
     },
@@ -381883,13 +381880,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/ritorno-dalla-morte-1991/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T09:46:42.629940+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/ritorno-dalla-morte-1991/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:18:21.483257+00:00"
         },
         {
@@ -381898,6 +381888,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/ritorno-dalla-morte-1991/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:51:07.891979+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/ritorno-dalla-morte-1991/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:24:52.591104+00:00"
         }
       ]
     },
@@ -738048,5 +738045,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:24:50.590833+00:00"
+  "updated_at": "2026-12-12T11:24:54.590695+00:00"
 }
