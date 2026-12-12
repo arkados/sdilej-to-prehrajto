@@ -165673,16 +165673,6 @@
     "2673": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:14:15.213993+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -165698,6 +165688,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:57:04.379068+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:37:36.102813+00:00"
         }
       ]
     },
@@ -636891,13 +636888,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-block-island-sound-2020/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:48:27.682595+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-block-island-sound-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:22:30.235517+00:00"
         },
         {
@@ -636906,6 +636896,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-block-island-sound-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:55:17.429509+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:37:38.098654+00:00"
         }
       ]
     },
@@ -736347,5 +736347,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:37:32.102759+00:00"
+  "updated_at": "2026-12-12T12:37:38.098654+00:00"
 }
