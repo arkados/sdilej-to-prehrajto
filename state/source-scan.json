@@ -350038,13 +350038,6 @@
     "31196": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:44:30.355556+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -350057,6 +350050,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/phil-wang-philly-philly-wang-wang-2021/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:10:20.967885+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/phil-wang-philly-philly-wang-wang-2021/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:43:37.086854+00:00"
         }
       ]
     },
@@ -738082,7 +738082,18 @@
           "attempted_at": "2026-12-12T10:43:29.401552+00:00"
         }
       ]
+    },
+    "38144": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:43:33.395637+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:43:29.401552+00:00"
+  "updated_at": "2026-12-12T10:43:37.086854+00:00"
 }
