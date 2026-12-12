@@ -349386,16 +349386,6 @@
     "12572": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:44:34.270453+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -349408,6 +349398,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/en-plein-c-ur-1998/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:39:16.082872+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/en-plein-c-ur-1998/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:10:46.795692+00:00"
         }
       ]
     },
@@ -378034,16 +378031,6 @@
     "34373": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:44:56.285615+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -378056,6 +378043,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/domaci-priserky-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:39:38.080811+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/domaci-priserky-2022/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:10:50.956424+00:00"
         }
       ]
     },
@@ -735276,7 +735270,18 @@
           "attempted_at": "2026-12-12T10:10:36.801320+00:00"
         }
       ]
+    },
+    "37943": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:10:54.957134+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:10:36.801320+00:00"
+  "updated_at": "2026-12-12T10:10:54.957134+00:00"
 }
