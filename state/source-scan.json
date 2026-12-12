@@ -380194,13 +380194,6 @@
     "33067": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:24:57.640701+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -380216,6 +380209,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:57:51.061936+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/bridal-fever-2008/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:52:16.890836+00:00"
         }
       ]
     },
@@ -386032,13 +386032,6 @@
     "15269": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:24:09.802333+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -386054,6 +386047,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:58:01.063292+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/taped-2012/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:52:13.042714+00:00"
         }
       ]
     },
@@ -734017,7 +734017,18 @@
           "attempted_at": "2026-12-12T09:52:11.042179+00:00"
         }
       ]
+    },
+    "38241": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:52:21.043067+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:52:11.042179+00:00"
+  "updated_at": "2026-12-12T09:52:21.043067+00:00"
 }
