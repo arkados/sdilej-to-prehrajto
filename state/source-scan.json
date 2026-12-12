@@ -182588,16 +182588,6 @@
     "34780": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:49:47.302861+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -182613,6 +182603,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:20:51.006081+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:52:52.901442+00:00"
         }
       ]
     },
@@ -336537,13 +336534,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/eye-for-an-eye-2019/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:00:48.261702+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/eye-for-an-eye-2019/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:35:57.544310+00:00"
         },
         {
@@ -336552,6 +336542,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/eye-for-an-eye-2019/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:08:04.106282+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:52:48.904204+00:00"
         }
       ]
     },
@@ -736020,5 +736020,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:52:42.774196+00:00"
+  "updated_at": "2026-12-12T12:52:52.901442+00:00"
 }
