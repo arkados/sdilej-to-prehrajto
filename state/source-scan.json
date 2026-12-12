@@ -264930,16 +264930,6 @@
     "33964": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1286fe7c3e6a270c",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:24:55.865854+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1286fe7c3e6a270c",
@@ -264955,6 +264945,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1286fe7c3e6a270c",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:00:49.337133+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1286fe7c3e6a270c",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:55:51.440344+00:00"
         }
       ]
     },
@@ -371305,13 +371302,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/timber-the-treasure-dog-2016/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:15:27.478975+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/timber-the-treasure-dog-2016/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:48:39.513686+00:00"
         },
         {
@@ -371320,6 +371310,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/timber-the-treasure-dog-2016/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:21:54.122512+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/timber-the-treasure-dog-2016/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:55:49.278844+00:00"
         }
       ]
     },
@@ -737241,5 +737238,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:55:43.435733+00:00"
+  "updated_at": "2026-12-12T11:55:51.440344+00:00"
 }
