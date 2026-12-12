@@ -342474,16 +342474,6 @@
     "14446": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:38:44.358609+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -342496,6 +342486,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/man-and-witch-the-dance-of-a-thousand-steps-2024/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:32:19.768182+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/man-and-witch-the-dance-of-a-thousand-steps-2024/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:03:58.069565+00:00"
         }
       ]
     },
@@ -625133,16 +625130,6 @@
     "22368": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:38:34.353480+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -625155,6 +625142,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/game-of-death-ii-1981/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:32:11.695247+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/game-of-death-ii-1981/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:03:54.391647+00:00"
         }
       ]
     },
@@ -734787,7 +734781,18 @@
           "attempted_at": "2026-12-12T10:03:10.063037+00:00"
         }
       ]
+    },
+    "38335": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:04:00.255792+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:03:46.074321+00:00"
+  "updated_at": "2026-12-12T10:04:00.255792+00:00"
 }
