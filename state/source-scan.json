@@ -192527,13 +192527,6 @@
     "14583": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:54:48.648548+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -192549,6 +192542,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:34:48.702186+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/poslicek-lasky-1937/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:27:55.579043+00:00"
         }
       ]
     },
@@ -486120,13 +486120,6 @@
     "17331": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:55:28.435937+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -486142,6 +486135,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:34:59.447080+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/switched-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:27:59.688722+00:00"
         }
       ]
     },
@@ -732030,7 +732030,18 @@
           "attempted_at": "2026-12-12T09:27:53.352109+00:00"
         }
       ]
+    },
+    "37810": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:28:01.507416+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:27:53.352109+00:00"
+  "updated_at": "2026-12-12T09:28:01.507416+00:00"
 }
