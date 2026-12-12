@@ -658870,13 +658870,6 @@
     "33418": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:36:58.960370+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -658889,6 +658882,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/eddie-1996/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:01:48.031870+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/eddie-1996/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:35:18.872604+00:00"
         }
       ]
     },
@@ -737488,7 +737488,18 @@
           "attempted_at": "2026-12-12T10:35:16.871983+00:00"
         }
       ]
+    },
+    "38650": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:35:22.868429+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:35:16.871983+00:00"
+  "updated_at": "2026-12-12T10:35:22.868429+00:00"
 }
