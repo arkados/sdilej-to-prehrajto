@@ -682364,13 +682364,6 @@
     "32617": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:52:22.270855+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -682386,6 +682379,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog source availability needs deep review",
           "attempted_at": "2026-12-12T07:32:19.624499+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/ghoulies-iii-ghoulies-go-to-college-1990/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:25:25.257742+00:00"
         }
       ]
     },
@@ -731755,7 +731755,18 @@
           "attempted_at": "2026-12-12T09:25:23.311986+00:00"
         }
       ]
+    },
+    "37876": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:25:27.095305+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:25:23.311986+00:00"
+  "updated_at": "2026-12-12T09:25:27.095305+00:00"
 }
