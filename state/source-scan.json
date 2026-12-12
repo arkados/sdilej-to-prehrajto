@@ -127564,16 +127564,6 @@
     "35487": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:8975b3e058d04b09",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:34:49.568041+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:8975b3e058d04b09",
@@ -127589,6 +127579,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:8975b3e058d04b09",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:11:11.163266+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:8975b3e058d04b09",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:08:24.314138+00:00"
         }
       ]
     },
@@ -497755,13 +497752,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/brain-freeze-2021/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:28:38.432301+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/brain-freeze-2021/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:01:08.261663+00:00"
         },
         {
@@ -497770,6 +497760,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/brain-freeze-2021/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:36:17.668511+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/brain-freeze-2021/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:08:20.149239+00:00"
         }
       ]
     },
@@ -736944,5 +736941,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:08:14.259102+00:00"
+  "updated_at": "2026-12-12T12:08:24.314138+00:00"
 }
