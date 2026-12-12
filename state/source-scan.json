@@ -374267,13 +374267,6 @@
     "15522": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:23:53.727716+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -374289,6 +374282,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:56:55.218783+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/secrets-in-the-marriage-2023/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:51:29.194640+00:00"
         }
       ]
     },
@@ -733954,7 +733954,29 @@
           "attempted_at": "2026-12-12T09:51:26.803112+00:00"
         }
       ]
+    },
+    "37683": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:51:31.038399+00:00"
+        }
+      ]
+    },
+    "37629": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:51:32.873167+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:51:26.803112+00:00"
+  "updated_at": "2026-12-12T09:51:32.873167+00:00"
 }
