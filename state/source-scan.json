@@ -158448,16 +158448,6 @@
     "25301": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:16:33.457701+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -158473,6 +158463,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:00:22.943424+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:40:04.707201+00:00"
         }
       ]
     },
@@ -381930,13 +381927,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/christmas-at-dollywood-2019/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:51:03.573448+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/christmas-at-dollywood-2019/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:25:20.426749+00:00"
         },
         {
@@ -381945,6 +381935,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/christmas-at-dollywood-2019/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:57:41.673988+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:40:02.714285+00:00"
         }
       ]
     },
@@ -736317,5 +736317,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:39:56.677423+00:00"
+  "updated_at": "2026-12-12T12:40:04.707201+00:00"
 }
