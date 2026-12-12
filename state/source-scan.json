@@ -262976,16 +262976,6 @@
     "11755": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:11:44.917849+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -263001,6 +262991,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T03:50:17.788303+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:45:40.689542+00:00"
         }
       ]
     },
@@ -353260,13 +353257,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/la-douleur-2017/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:05:52.432307+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/la-douleur-2017/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:39:19.167349+00:00"
         },
         {
@@ -353275,6 +353265,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/la-douleur-2017/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:11:55.281124+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/la-douleur-2017/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:45:38.845814+00:00"
         }
       ]
     },
@@ -583061,13 +583058,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/lucky-you-2007/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:05:02.102765+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/lucky-you-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:38:53.143927+00:00"
         },
         {
@@ -583076,6 +583066,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/lucky-you-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:11:09.189178+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/lucky-you-2007/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:45:34.522916+00:00"
         }
       ]
     },
@@ -737487,5 +737484,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:45:28.690612+00:00"
+  "updated_at": "2026-12-12T11:45:40.689542+00:00"
 }
