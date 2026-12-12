@@ -90284,16 +90284,6 @@
     "32589": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1b04309464619986",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:33:59.504684+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1b04309464619986",
@@ -90309,6 +90299,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1b04309464619986",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:10:23.068240+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1b04309464619986",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T12:06:54.272594+00:00"
         }
       ]
     },
@@ -335649,13 +335646,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/martin-speaking-1966/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:27:14.141544+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/martin-speaking-1966/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:59:04.396084+00:00"
         },
         {
@@ -335664,6 +335654,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/martin-speaking-1966/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:33:21.045903+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/martin-speaking-1966/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:06:44.261750+00:00"
         }
       ]
     },
@@ -338665,13 +338662,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-search-for-secret-santa-2022/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:26:12.065494+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-search-for-secret-santa-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:58:38.225032+00:00"
         },
         {
@@ -338680,6 +338670,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-search-for-secret-santa-2022/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:33:43.199063+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-search-for-secret-santa-2022/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T12:06:52.094164+00:00"
         }
       ]
     },
@@ -736971,5 +736968,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:06:40.095973+00:00"
+  "updated_at": "2026-12-12T12:06:54.272594+00:00"
 }
