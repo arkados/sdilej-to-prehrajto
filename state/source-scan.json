@@ -362852,16 +362852,6 @@
     "35322": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:44:14.247602+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -362874,6 +362864,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/in-your-dreams-2009/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:38:40.063828+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/in-your-dreams-2009/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:09:59.117533+00:00"
         }
       ]
     },
@@ -368525,16 +368522,6 @@
     "26072": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:43:52.408980+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -368547,6 +368534,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/el-greco-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:38:28.058094+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/el-greco-2007/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:09:54.791491+00:00"
         }
       ]
     },
@@ -735234,7 +735228,18 @@
           "attempted_at": "2026-12-12T10:09:49.100549+00:00"
         }
       ]
+    },
+    "38047": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:10:00.954500+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:09:49.100549+00:00"
+  "updated_at": "2026-12-12T10:10:00.954500+00:00"
 }
