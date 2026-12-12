@@ -237121,16 +237121,6 @@
     "32549": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:bd8d80525bc8557a",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:25:05.888453+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:bd8d80525bc8557a",
@@ -237146,6 +237136,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:bd8d80525bc8557a",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:01:09.233847+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:bd8d80525bc8557a",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T11:56:45.511558+00:00"
         }
       ]
     },
@@ -371510,13 +371507,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/brutal-bridesmaids-2020/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:17:01.338556+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/brutal-bridesmaids-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T10:49:41.513282+00:00"
         },
         {
@@ -371525,6 +371515,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/brutal-bridesmaids-2020/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:23:20.423779+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/brutal-bridesmaids-2020/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T11:56:41.673008+00:00"
         }
       ]
     },
@@ -737229,5 +737226,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T11:56:33.816819+00:00"
+  "updated_at": "2026-12-12T11:56:45.511558+00:00"
 }
