@@ -72836,16 +72836,6 @@
     "33775": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:41:58.384528+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -72858,6 +72848,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/another-woman-1988/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:36:31.807751+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/another-woman-1988/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:07:54.691029+00:00"
         }
       ]
     },
@@ -340083,13 +340080,6 @@
     "14991": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T07:13:48.288980+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -340102,6 +340092,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/walking-with-the-enemy-2014/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:36:03.793588+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/walking-with-the-enemy-2014/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:07:48.860213+00:00"
         }
       ]
     },
@@ -735092,7 +735089,18 @@
           "attempted_at": "2026-12-12T10:07:40.683644+00:00"
         }
       ]
+    },
+    "38270": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:07:58.844687+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:07:40.683644+00:00"
+  "updated_at": "2026-12-12T10:07:58.844687+00:00"
 }
