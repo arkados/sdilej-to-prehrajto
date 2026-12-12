@@ -327741,13 +327741,6 @@
     "15846": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:49:56.374816+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -327763,6 +327756,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:30:41.574280+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/premiere-affaire-2023/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:22:48.972434+00:00"
         }
       ]
     },
@@ -341674,13 +341674,6 @@
     "31548": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-11T23:50:10.393682+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -341696,6 +341689,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:31:03.308297+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/holcici-kapela/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:22:50.813218+00:00"
         }
       ]
     },
@@ -731480,7 +731480,18 @@
           "attempted_at": "2026-12-12T09:22:46.999846+00:00"
         }
       ]
+    },
+    "37834": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:22:52.994397+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:22:46.999846+00:00"
+  "updated_at": "2026-12-12T09:22:52.994397+00:00"
 }
