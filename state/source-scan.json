@@ -155385,16 +155385,6 @@
     "30300": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:42:24.382209+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -155407,6 +155397,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-battle-of-okinawa-1971/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:37:11.806032+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/the-battle-of-okinawa-1971/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:08:32.902409+00:00"
         }
       ]
     },
@@ -360877,16 +360874,6 @@
     "35341": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T01:42:28.386494+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -360899,6 +360886,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/murder-on-spec-2006/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T09:36:45.798612+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/murder-on-spec-2006/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T10:08:28.925003+00:00"
         }
       ]
     },
@@ -735124,7 +735118,18 @@
           "attempted_at": "2026-12-12T10:08:26.913120+00:00"
         }
       ]
+    },
+    "38107": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T10:08:34.909227+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T10:08:26.913120+00:00"
+  "updated_at": "2026-12-12T10:08:34.909227+00:00"
 }
