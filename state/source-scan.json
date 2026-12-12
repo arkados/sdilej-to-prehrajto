@@ -365781,13 +365781,6 @@
     "37307": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:17:57.957716+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -365803,6 +365796,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:52:10.400241+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/american-cuisine-1998/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:46:40.628726+00:00"
         }
       ]
     },
@@ -382635,13 +382635,6 @@
     "12039": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:19:11.660305+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -382657,6 +382650,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:52:34.435283+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/ritorno-dalla-morte-1991/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:46:42.629940+00:00"
         }
       ]
     },
@@ -733635,7 +733635,18 @@
           "attempted_at": "2026-12-12T09:46:38.644674+00:00"
         }
       ]
+    },
+    "38437": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:46:52.628293+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:46:38.644674+00:00"
+  "updated_at": "2026-12-12T09:46:52.628293+00:00"
 }
