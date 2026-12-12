@@ -150113,16 +150113,6 @@
     "32764": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:17:13.513172+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -150138,6 +150128,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:00:31.428265+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:40:07.218083+00:00"
         }
       ]
     },
@@ -159468,16 +159465,6 @@
     "16169": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T21:17:05.429738+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -159493,6 +159480,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T05:00:41.543460+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:40:11.074408+00:00"
         }
       ]
     },
@@ -368204,13 +368198,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/a-short-history-of-decay-2014/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:50:51.872414+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/a-short-history-of-decay-2014/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:25:10.763720+00:00"
         },
         {
@@ -368219,6 +368206,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/a-short-history-of-decay-2014/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:57:33.340956+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:40:09.393968+00:00"
         }
       ]
     },
@@ -736317,5 +736314,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:40:04.707201+00:00"
+  "updated_at": "2026-12-12T12:40:11.074408+00:00"
 }
