@@ -534220,16 +534220,6 @@
     "12888": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-11T20:52:08.336693+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -534245,6 +534235,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T04:34:18.591085+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-12T12:24:36.619134+00:00"
         }
       ]
     },
@@ -582284,13 +582281,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/lucky-you-2007/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T10:38:53.143927+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/lucky-you-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:11:09.189178+00:00"
         },
         {
@@ -582299,6 +582289,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/lucky-you-2007/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:45:34.522916+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-12T12:24:38.611779+00:00"
         }
       ]
     },
@@ -736659,5 +736659,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-12T12:24:32.612814+00:00"
+  "updated_at": "2026-12-12T12:24:38.611779+00:00"
 }
