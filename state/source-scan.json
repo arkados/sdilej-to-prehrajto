@@ -72851,13 +72851,6 @@
     "33775": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:01:50.437295+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -72873,6 +72866,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:42:04.005797+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/another-woman-1988/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:36:31.807751+00:00"
         }
       ]
     },
@@ -732733,7 +732733,18 @@
           "attempted_at": "2026-12-12T09:36:23.957751+00:00"
         }
       ]
+    },
+    "37715": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:36:27.956551+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:36:23.957751+00:00"
+  "updated_at": "2026-12-12T09:36:31.807751+00:00"
 }
