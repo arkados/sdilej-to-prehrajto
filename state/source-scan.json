@@ -371857,13 +371857,6 @@
     "25874": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:19:39.753517+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -371879,6 +371872,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T07:52:40.461618+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Request failed for https://sdilej.cz/past-sins-2006/s/-6 (HTTP 403)",
+          "attempted_at": "2026-12-12T09:46:56.636050+00:00"
         }
       ]
     },
@@ -733646,7 +733646,18 @@
           "attempted_at": "2026-12-12T09:46:52.628293+00:00"
         }
       ]
+    },
+    "38147": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-12T09:46:54.467198+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-12T09:46:52.628293+00:00"
+  "updated_at": "2026-12-12T09:46:56.636050+00:00"
 }
