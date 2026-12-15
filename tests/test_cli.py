@@ -1,3 +1,4 @@
+import types
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
@@ -37,7 +38,8 @@ def test_preparation_does_not_require_target_credentials_or_login(tmp_path, monk
     monkeypatch.setenv('SDILEJ_PASSWORD', 'test-source')
     monkeypatch.delenv('PREHRAJTO_EMAIL', raising=False)
     monkeypatch.delenv('PREHRAJTO_PASSWORD', raising=False)
-    monkeypatch.setattr(cli, 'login_sdilej', lambda *_: object())
+    monkeypatch.setattr(cli, 'SessionPool', lambda *_: types.SimpleNamespace(session=lambda: object()))
+    monkeypatch.setattr(cli, 'accounts_from_env', lambda: [])
     monkeypatch.setattr(cli, 'login_prehrajto', lambda *_: pytest.fail('Source preparation must not log into the target'))
     monkeypatch.setattr(cli, 'load_backlog', lambda *_: [Film(1, 'film', 'Film', None, 2000, 90, 'en')])
 
