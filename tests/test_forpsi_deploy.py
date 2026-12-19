@@ -85,3 +85,12 @@ def test_idle_and_failed_continuous_passes_do_not_retry_the_sdilej_login_quickly
     assert delays[1] >= 600
     assert delays[2] >= 1800
     assert delays[3] <= 30
+
+
+def test_saved_source_sessions_live_in_the_writable_state_directory():
+    service = (DEPLOY / "sdilej-to-prehrajto@.service").read_text()
+    assert "Environment=SDILEJ_SESSION_DIR=/var/lib/sdilej-to-prehrajto/sessions" in service
+    assert "StateDirectory=sdilej-to-prehrajto" in service
+    example = (DEPLOY / "runtime.env.example").read_text()
+    assert all(f"SDILEJ_{slot}_EMAIL=" in example for slot in (1, 2, 3))
+    assert "SDILEJ_SESSION_KEY=" in example

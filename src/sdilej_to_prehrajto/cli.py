@@ -17,7 +17,8 @@ from .preparation_state import PreparationPublisher, PreparationScanState
 from .pipeline import MAX_PILOT_FILMS, SyncPipeline, plan_sha, write_plan, write_report
 from .prehrajto import login as login_prehrajto
 from .ranking import SOURCE_SCAN_POLICY, discovery_policy
-from .sdilej import SdilejProvider, login as login_sdilej
+from .sdilej import SdilejProvider
+from .source_accounts import SourceCooldown, source_session_factory
 from .state import StateStore
 from .sources import SelectedSourceStore
 from .subtitles import SubtitleQueue
@@ -306,6 +307,16 @@ def prepare_source_lane(
 
 
 def main() -> int:
+    try:
+        return _main()
+    except SourceCooldown as cooldown:
+        # Wait here instead of letting the service restart into another login.
+        print(f"sdilej_cooldown_wait seconds={cooldown.seconds:.0f}", flush=True)
+        time.sleep(cooldown.seconds)
+        return 0
+
+
+def _main() -> int:
     args = parser().parse_args()
     default_scan = REPO_ROOT / "state/source-scan.json"
     if args.mode == "prepare" and args.persist_git_state and args.state.resolve() in {
@@ -347,9 +358,8 @@ def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None)
     default_state = REPO_ROOT / "state/sync.json"
     if args.mode in {"plan", "prepare"} and args.state.resolve() == default_state:
         args.state = REPO_ROOT / "state/source-scan.json"
-    source_email = required_env("SDILEJ_EMAIL")
-    source_password = required_env("SDILEJ_PASSWORD")
-    source_session = login_sdilej(source_email, source_password)
+    open_source_session = source_session_factory()
+    source_session = open_source_session()
     target_session = None
     if args.mode != "prepare":
         target_email = required_env("PREHRAJTO_EMAIL")
@@ -413,7 +423,7 @@ def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None)
                 FAST_DISCOVERY_TIMEOUT_SECONDS
             )
         def new_prepare_pipeline(*, deep: bool) -> SyncPipeline:
-            worker_session = login_sdilej(source_email, source_password)
+            worker_session = open_source_session()
             return SyncPipeline(
                 source_provider=SdilejProvider(
                     worker_session,
@@ -540,7 +550,7 @@ def run(args: argparse.Namespace, publisher: PreparationPublisher | None = None)
         # minutes before the first target video is prepared.
         def login_worker_pair() -> tuple[object, object]:
             return (
-                login_sdilej(source_email, source_password),
+                open_source_session(),
                 login_prehrajto(target_email, target_password),
             )
 
