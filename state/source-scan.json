@@ -190794,13 +190794,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/poslicek-lasky-1937/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:39:21.913957+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/poslicek-lasky-1937/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:11:40.614900+00:00"
         },
         {
@@ -190812,6 +190805,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:58:28.169174+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-19T20:47:20.376840+00:00"
         }
       ]
     },
@@ -737126,5 +737126,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:47:05.378639+00:00"
+  "updated_at": "2026-12-19T20:47:20.376840+00:00"
 }
