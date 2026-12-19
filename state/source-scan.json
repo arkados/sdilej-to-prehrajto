@@ -142887,13 +142887,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/inside-hanas-suitcase-2009/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:36:09.537791+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/inside-hanas-suitcase-2009/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:08:32.158040+00:00"
         },
         {
@@ -142905,6 +142898,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:54:33.556438+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-19T20:37:20.232884+00:00"
         }
       ]
     },
@@ -722650,6 +722650,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T09:02:05.940168+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_search_results_notice",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-19T20:36:50.416164+00:00"
         }
       ]
     },
@@ -737056,5 +737066,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:36:20.214899+00:00"
+  "updated_at": "2026-12-19T20:37:20.232884+00:00"
 }
