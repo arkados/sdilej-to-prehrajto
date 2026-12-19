@@ -775,12 +775,24 @@ def test_repeated_empty_pages_back_off_until_search_titles_change(tmp_path):
     policy = discovery_policy(movie)
     for hours in (6, 12, 24):
         state.record_attempt(1, {"status": "no_acceptable_source", "discovery_complete": True,
-                                 "empty_reason": "no_search_results", "selection_policy": policy})
+                                 "empty_reason": "no_search_results_notice", "selection_policy": policy})
         seen = datetime.fromisoformat(state.snapshot(1)["attempts"][-1]["attempted_at"])
         assert state.deferred(1, selection_policy=policy, at=seen + timedelta(hours=hours - 1))
         assert not state.deferred(1, selection_policy=policy, at=seen + timedelta(hours=hours))
     enriched = Film.from_dict({**movie.to_dict(), "search_titles": ["Onibaba"]})
     assert not state.deferred(1, selection_policy=discovery_policy(enriched))
+
+
+def test_empty_result_recorded_from_a_results_shell_is_searched_again_soon(tmp_path):
+    # Misses recorded before the shell was told apart from the explicit
+    # notice may come from a refused search: do not keep them away for days.
+    state = StateStore(tmp_path / "scan.json")
+    for _ in range(3):
+        state.record_attempt(1, {"status": "no_acceptable_source", "discovery_complete": True,
+                                 "empty_reason": "no_search_results", "selection_policy": "p"})
+    seen = datetime.fromisoformat(state.snapshot(1)["attempts"][-1]["attempted_at"])
+    assert state.deferred(1, selection_policy="p", at=seen + timedelta(minutes=29))
+    assert not state.deferred(1, selection_policy="p", at=seen + timedelta(minutes=30))
 
 
 def test_non_latin_target_names_do_not_collide_by_year():

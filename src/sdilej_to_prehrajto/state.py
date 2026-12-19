@@ -186,13 +186,21 @@ class StateStore:
                 # for a month leaves the uploader starved when a source is
                 # added later the same day.
                 hours = 6
-                if latest.get("empty_reason") == "no_search_results":
-                    for prior in reversed(attempts[:-1]):
-                        if (prior.get("empty_reason") != "no_search_results"
-                                or prior.get("selection_policy") != latest.get("selection_policy")):
-                            break
-                        hours *= 2
-                cooldown = timedelta(hours=hours)
+                empty_reason = latest.get("empty_reason")
+                if empty_reason == "no_search_results":
+                    # Recorded before an empty results shell was told apart
+                    # from the explicit "nothing found" notice: from 12 Dec
+                    # 2026 Sdilej answered most searches with that shell, so
+                    # such a miss proves nothing. Search again soon.
+                    cooldown = timedelta(minutes=30)
+                else:
+                    if empty_reason == "no_search_results_notice":
+                        for prior in reversed(attempts[:-1]):
+                            if (prior.get("empty_reason") != empty_reason
+                                    or prior.get("selection_policy") != latest.get("selection_policy")):
+                                break
+                            hours *= 2
+                    cooldown = timedelta(hours=hours)
             elif status in {
                 "source_discovery_failed",
                 "source_refresh_failed",
