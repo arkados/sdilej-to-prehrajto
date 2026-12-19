@@ -222684,13 +222684,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/lost-and-found-2016/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:28:30.886795+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/lost-and-found-2016/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:00:49.775505+00:00"
         },
         {
@@ -222702,6 +222695,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:44:00.105386+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-19T20:16:47.321279+00:00"
         }
       ]
     },
@@ -737016,5 +737016,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:16:34.225644+00:00"
+  "updated_at": "2026-12-19T20:16:47.321279+00:00"
 }
