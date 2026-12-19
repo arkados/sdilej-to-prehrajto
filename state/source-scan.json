@@ -352840,13 +352840,6 @@
     "17152": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:39:05.327910+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -352862,6 +352855,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T08:12:44.168695+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; results container is empty without a no-results notice",
+          "attempted_at": "2026-12-19T11:19:40.853994+00:00"
         }
       ]
     },
@@ -583251,13 +583251,6 @@
     "20378": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T00:39:41.434541+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -583273,6 +583266,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T08:12:46.068239+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; results container is empty without a no-results notice",
+          "attempted_at": "2026-12-19T11:19:44.833518+00:00"
         }
       ]
     },
@@ -736544,7 +736544,18 @@
           "attempted_at": "2026-12-19T11:19:36.690157+00:00"
         }
       ]
+    },
+    "38727": {
+      "attempts": [
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Source search needs deep review",
+          "attempted_at": "2026-12-19T11:19:48.831613+00:00"
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-19T11:19:36.690157+00:00"
+  "updated_at": "2026-12-19T11:19:48.831613+00:00"
 }
