@@ -8,8 +8,9 @@ checkpoints on `main`, so a move only needs fresh clones of `main`.
 
 The host also runs the films uploaders (Lenka Tůmová, the third FastShare
 account and Markéta). The units therefore run as the existing unprivileged
-`uploaders` user, with `Nice=10`, `CPUWeight=20` and one preparation worker
-(`PREPARE_WORKERS`). Never run the pipeline or Git in its directories as root:
+`uploaders` user, with `Nice=10`, `CPUWeight=20` and two preparation workers
+(`PREPARE_WORKERS`): one fast and one deep. With a single worker the deep lane
+has no worker and films needing a deep review are never verified. Never run the pipeline or Git in its directories as root:
 root-owned files stop the service from writing its checkpoints.
 
 Setup, as root:

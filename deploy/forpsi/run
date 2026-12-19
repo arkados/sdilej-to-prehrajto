@@ -11,7 +11,7 @@ git pull --rebase origin main
 case "$1" in
     prepare)
         exec "$python" -m sdilej_to_prehrajto.cli prepare --limit 200 --max-scan 2000 \
-            --prepare-workers "${PREPARE_WORKERS:-1}" --prepare-runtime-minutes 330 --persist-git-state
+            --prepare-workers "${PREPARE_WORKERS:-2}" --prepare-runtime-minutes 330 --persist-git-state
         ;;
     continuous)
         export GITHUB_RUN_ID="forpsi-${INVOCATION_ID:?Missing systemd invocation ID}"
