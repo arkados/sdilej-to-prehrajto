@@ -382759,13 +382759,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/la-fille-inconnue-2016/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:26:10.483525+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/la-fille-inconnue-2016/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:59:37.518979+00:00"
         },
         {
@@ -382777,6 +382770,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:42:48.001086+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog source availability needs deep review",
+          "attempted_at": "2026-12-19T20:14:34.218828+00:00"
         }
       ]
     },
@@ -722435,6 +722435,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T09:00:57.793975+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-19T20:14:17.180328+00:00"
         }
       ]
     },
@@ -737006,5 +737016,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:14:04.238331+00:00"
+  "updated_at": "2026-12-19T20:14:34.218828+00:00"
 }
