@@ -351,6 +351,19 @@ class DiscoveryThrottle:
                 self.search_failures = 0
 
 
+DIRECT_SEARCH_PROBE_SECONDS = 6 * 3600
+_direct_probe_lock = threading.Lock()
+_next_direct_probe = 0.0
+
+
+def search_page_status(html_text: str) -> str:
+    """``open`` when a search page has result rows or the explicit no-results notice, else ``blocked``."""
+    soup = BeautifulSoup(html_text, "html.parser")
+    if soup.select_one("div.videobox") is not None or "Na tvůj dotaz jsme nic nenašli" in soup.get_text(" ", strip=True):
+        return "open"
+    return "blocked"
+
+
 class SdilejProvider:
     def __init__(
         self,
@@ -367,8 +380,16 @@ class SdilejProvider:
         request_gap_seconds: float = 2.0,
         discovery_throttle: DiscoveryThrottle | None = None,
         media_probe: Callable[[str | None], dict[str, Any]] = probe_media,
+        search_proxy: str | None = None,
+        direct_probe_seconds: float = DIRECT_SEARCH_PROBE_SECONDS,
     ):
         self.session = session
+        # Search pages only; detail pages, logins and downloads keep the direct route.
+        self.search_proxy = (
+            search_proxy if search_proxy is not None
+            else os.environ.get("SDILEJ_SEARCH_PROXY") or None
+        )
+        self.direct_probe_seconds = direct_probe_seconds
         self.language_detector = language_detector
         self.max_candidates = max_candidates
         self.discovery_timeout_seconds = discovery_timeout_seconds
@@ -525,8 +546,11 @@ class SdilejProvider:
                     self._last_discovery_request_at = throttle.last_request = now
                     break
             time.sleep(wait)
+        route = {}
+        if search and self.search_proxy:
+            route = {"proxies": {"http": self.search_proxy, "https": self.search_proxy}}
         try:
-            response = self.session.get(url, timeout=timeout)
+            response = self.session.get(url, timeout=timeout, **route)
             response.raise_for_status()
         except requests.RequestException as error:
             status = getattr(error.response, "status_code", None)
@@ -548,7 +572,8 @@ class SdilejProvider:
         return parse_search_html(self._get(url, search=True).text, query=query)
 
     def search_by_quality(self, query: str) -> list[Candidate]:
-        response = self._get(f"{BASE_URL}/{slugify(query)}/s/-6", search=True)
+        url = f"{BASE_URL}/{slugify(query)}/s/-6"
+        response = self._get(url, search=True)
         soup = BeautifulSoup(response.text, "html.parser")
         rows = parse_search_html(response.text, query=query)
         if not rows and not soup.select("div.videobox"):
@@ -575,7 +600,27 @@ class SdilejProvider:
                     f"bytes={len(response.text)}; notice={excerpt}"
                 )
         self.discovery_throttle.search_succeeded(self._last_discovery_request_at)
+        if self.search_proxy:
+            self._probe_direct_search(url)
         return rows
+
+    def _probe_direct_search(self, url: str) -> None:
+        """Occasionally repeat one proxied search directly and log whether the direct route works again."""
+        global _next_direct_probe
+        with _direct_probe_lock:
+            now = time.monotonic()
+            if now < _next_direct_probe:
+                return
+            _next_direct_probe = now + self.direct_probe_seconds
+        try:
+            response = self.session.get(url, timeout=45)
+            response.raise_for_status()
+            result = search_page_status(response.text)
+        except requests.RequestException as error:
+            result = f"http_{getattr(error.response, 'status_code', None)}"
+        except Exception as error:  # noqa: BLE001 - the probe must never break a search
+            result = f"error_{type(error).__name__}"
+        print(f"sdilej_direct_search_probe result={result}", flush=True)
 
     def refresh_approved(
         self,
