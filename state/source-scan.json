@@ -380583,13 +380583,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:31:42.983369+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-soul-of-a-spy-2015/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:04:36.067918+00:00"
         },
         {
@@ -380601,6 +380594,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:48:37.589736+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-19T20:23:17.833639+00:00"
         }
       ]
     },
@@ -722467,6 +722467,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T09:01:06.028323+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-19T20:22:47.900517+00:00"
         }
       ]
     },
@@ -737016,5 +737026,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:22:34.837563+00:00"
+  "updated_at": "2026-12-19T20:23:17.833639+00:00"
 }
