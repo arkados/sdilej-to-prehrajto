@@ -73072,13 +73072,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/lost-and-found-2008/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:37:38.026664+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/lost-and-found-2008/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:09:38.355881+00:00"
         },
         {
@@ -73090,6 +73083,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:56:25.782462+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-19T20:41:34.989091+00:00"
         }
       ]
     },
@@ -722693,6 +722693,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T09:02:17.987153+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-19T20:41:05.247964+00:00"
         }
       ]
     },
@@ -737066,5 +737076,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:40:05.806956+00:00"
+  "updated_at": "2026-12-19T20:41:34.989091+00:00"
 }
