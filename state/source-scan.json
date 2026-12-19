@@ -375336,13 +375336,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:19:39.923170+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/s-uzby-specjalne-2014/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:53:35.210033+00:00"
         },
         {
@@ -375354,6 +375347,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:35:15.416596+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-19T19:57:17.223189+00:00"
         }
       ]
     },
@@ -736986,5 +736986,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T19:57:04.199261+00:00"
+  "updated_at": "2026-12-19T19:57:17.223189+00:00"
 }
