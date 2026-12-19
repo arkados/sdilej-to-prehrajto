@@ -332761,13 +332761,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/vivants-2023/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:37:10.001952+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/vivants-2023/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T12:09:48.513298+00:00"
         },
         {
@@ -332779,6 +332772,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:56:17.716881+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-19T20:40:05.806956+00:00"
         }
       ]
     },
@@ -737066,5 +737066,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T20:39:50.244075+00:00"
+  "updated_at": "2026-12-19T20:40:05.806956+00:00"
 }
