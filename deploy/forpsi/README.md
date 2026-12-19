@@ -32,6 +32,12 @@ Setup, as root:
    run competes with the server, then
    `systemctl enable --now sdilej-to-prehrajto@prepare sdilej-to-prehrajto@continuous`.
 
+Each continuous pass logs in to Sdílej, and the source account is shared with
+other uploaders. A pass without new work waits `CONTINUOUS_IDLE_SECONDS`
+(900 s) and a failed pass, such as HTTP 429 on login, waits
+`CONTINUOUS_FAILURE_SECONDS` (1800 s) instead of letting systemd restart it in
+30 s. Do not lower these values on the shared host.
+
 Pause the server uploader before running a manual GitHub pilot upload to the
 same target account. The uploaders dashboard reads the unit state of
 `sdilej-to-prehrajto@continuous` from this host.
