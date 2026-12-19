@@ -4,20 +4,25 @@ Wants=network-online.target
 After=network-online.target
 
 [Service]
-User=sdilej-sync
-Group=sdilej-sync
+# Forpsi uploaders-2 is shared with the films uploaders (Lenka Tumova, FastShare films, Marketa):
+# run as their unprivileged user and leave them the CPU.
+User=uploaders
+Group=uploaders
 StateDirectory=sdilej-to-prehrajto
 StateDirectoryMode=0750
 WorkingDirectory=/var/lib/sdilej-to-prehrajto/%i
 EnvironmentFile=/etc/sdilej-to-prehrajto/runtime.env
+Environment=HOME=/var/lib/sdilej-to-prehrajto
 Environment=HF_HOME=/var/lib/sdilej-to-prehrajto/huggingface
 Environment=HF_HUB_DISABLE_XET=1
 Environment=WHISPER_DEEP_MODEL=medium WHISPER_CPU_THREADS=1 WHISPER_NUM_WORKERS=1
-Environment="GIT_SSH_COMMAND=ssh -o BatchMode=yes -o StrictHostKeyChecking=yes"
+Environment="GIT_SSH_COMMAND=ssh -i /var/lib/sdilej-to-prehrajto/.ssh/id_ed25519 -o UserKnownHostsFile=/var/lib/sdilej-to-prehrajto/.ssh/known_hosts -o BatchMode=yes -o StrictHostKeyChecking=yes"
 ExecStart=/opt/sdilej-to-prehrajto/run %i
 Restart=always
 RestartSec=30
-CPUWeight=50
+Nice=10
+CPUWeight=20
+IOWeight=50
 NoNewPrivileges=yes
 ProtectSystem=strict
 ProtectHome=yes
