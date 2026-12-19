@@ -110,6 +110,41 @@ def test_empty_results_shell_is_an_inconclusive_search_without_shared_backoff(mo
     assert throttle.retry_after == 0.0
 
 
+def test_streak_of_empty_result_shells_pauses_every_search_worker(monkeypatch):
+    # On a fixed server address (Forpsi since 19 Dec 2026, no fresh runner
+    # IP per run) Sdilej keeps answering every search with an empty shell
+    # while it is being searched. Workers that kept searching held the block
+    # in place for hours; a streak must pause all of them instead.
+    clock = [100.0]
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
+    shell = (
+        '<select class="sj-select-input"><option value="/q/s/-6-4k">4K</option></select>'
+        '<div class="row post"></div>'
+    )
+    throttle = DiscoveryThrottle()
+    provider = SdilejProvider(FakeSession(), None, discovery_throttle=throttle)
+    monkeypatch.setattr(provider, "_get", lambda _url, **_kwargs: FakeResponse(shell))
+    for _ in range(2):
+        with pytest.raises(SdilejError):
+            provider.search_by_quality("Film")
+    assert throttle.retry_after == 0.0
+    with pytest.raises(SdilejError):
+        provider.search_by_quality("Film")
+    assert throttle.retry_after - clock[0] == 900
+    for _ in range(3):
+        with pytest.raises(SdilejError):
+            provider.search_by_quality("Film")
+    assert throttle.retry_after - clock[0] == 1800
+    for _ in range(9):
+        with pytest.raises(SdilejError):
+            provider.search_by_quality("Film")
+    assert throttle.retry_after - clock[0] == 3600
+    # A search with real rows ends the streak and the escalation.
+    clock[0] = throttle.retry_after + 1
+    throttle.search_succeeded(clock[0])
+    assert (throttle.empty_shells, throttle.shell_backoffs) == (0, 0)
+
+
 def test_explicit_no_results_notice_is_an_empty_search(monkeypatch):
     html = (
         '<select class="sj-select-input"><option value="/q/s/-6-4k">4K</option></select>'

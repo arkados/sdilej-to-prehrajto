@@ -321,6 +321,13 @@ def _is_search_results_shell(soup: BeautifulSoup) -> bool:
 EMPTY_SEARCH_NOTICE_REASON = "no_search_results_notice"
 
 
+# Consecutive empty result shells that mark the search address as blocked,
+# and the shared pause that follows (doubling while the block persists).
+EMPTY_SHELL_STREAK = 3
+EMPTY_SHELL_BACKOFF_SECONDS = 900
+EMPTY_SHELL_MAX_BACKOFF_SECONDS = 3600
+
+
 class DiscoveryThrottle:
     """Share source-site pacing and outage backoff across discovery workers."""
 
@@ -331,6 +338,29 @@ class DiscoveryThrottle:
         self.rate_limit_until = 0.0
         self.search_failures = 0
         self.last_search_failure: float | None = None
+        self.empty_shells = 0
+        self.shell_backoffs = 0
+
+    def search_shell(self) -> None:
+        """Pause every worker after a streak of empty result shells.
+
+        Sdilej answers a search from an address it is throttling with the
+        normal layout and an empty results container. One such page can be a
+        genuine miss, but a streak from different queries means the address is
+        blocked; searching on only keeps the block in place.
+        """
+        with self.lock:
+            self.empty_shells += 1
+            if self.empty_shells < EMPTY_SHELL_STREAK:
+                return
+            now = time.monotonic()
+            delay = min(EMPTY_SHELL_MAX_BACKOFF_SECONDS,
+                        EMPTY_SHELL_BACKOFF_SECONDS * 2 ** self.shell_backoffs)
+            self.shell_backoffs += 1
+            self.empty_shells = 0
+            self.last_search_failure = now
+            self.retry_after = max(self.retry_after, now + delay)
+            print(f"source_search_blocked_backoff_seconds={delay:g}", flush=True)
 
     def search_failed(self, *, retry_after: float = 0, rate_limited: bool = False) -> None:
         with self.lock:
@@ -349,6 +379,8 @@ class DiscoveryThrottle:
             # establish that the source has recovered.
             if self.last_search_failure is None or started_at > self.last_search_failure:
                 self.search_failures = 0
+                self.empty_shells = 0
+                self.shell_backoffs = 0
 
 
 DIRECT_SEARCH_PROBE_SECONDS = 6 * 3600
@@ -582,8 +614,9 @@ class SdilejProvider:
             # search response from the source site.
             if "Na tvůj dotaz jsme nic nenašli" not in soup.get_text(" ", strip=True):
                 if _is_search_results_shell(soup):
-                    # Inconclusive for this query only: keep the shared outage
-                    # backoff for challenge or rate-limit pages.
+                    # Inconclusive for this query; a streak of them pauses all
+                    # workers (see DiscoveryThrottle.search_shell).
+                    self.discovery_throttle.search_shell()
                     raise SdilejError(
                         "Unrecognized search response; results container is "
                         "empty without a no-results notice"
