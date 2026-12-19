@@ -29,9 +29,22 @@ def test_git_uses_the_deploy_key_of_the_service_home():
         "Environment=HOME=/var/lib/sdilej-to-prehrajto" in (DEPLOY / "sdilej-to-prehrajto@.service").read_text()
 
 
-def test_preparation_workers_default_to_one_on_the_shared_host():
+def test_forpsi_preparation_keeps_a_deep_lane_beside_the_fast_lane():
+    # With one preparation worker the deep lane gets no worker, and every film
+    # parked as source_deep_scan_needed waits forever (thousands after the move
+    # from GitHub Actions, which ran three workers).
+    import re
+
+    from sdilej_to_prehrajto.cli import deep_prepare_worker_count
+
     run = (DEPLOY / "run").read_text()
-    assert '--prepare-workers "${PREPARE_WORKERS:-1}"' in run
+    default = int(re.search(r'--prepare-workers "\$\{PREPARE_WORKERS:-(\d+)\}"', run).group(1))
+    example = int(re.search(r"^PREPARE_WORKERS=(\d+)$",
+                            (DEPLOY / "runtime.env.example").read_text(), re.M).group(1))
+    for workers in (default, example):
+        deep = deep_prepare_worker_count(workers)
+        assert deep >= 1
+        assert workers - deep >= 1
     assert 'GITHUB_RUN_ID="forpsi-' in run
 
 
