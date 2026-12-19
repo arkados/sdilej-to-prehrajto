@@ -1416,3 +1416,62 @@ def test_inconclusive_audio_does_not_repeat_the_same_samples(monkeypatch):
     with pytest.raises(SdilejError, match="Audio language remains uncertain"):
         provider.discover(Film(1, "film", "Film", None, 2000, 100, "en"))
     assert seen and len(seen) == len(set(seen))
+
+
+SHELL_PAGE = '<title>q</title><div class="row post"></div>'
+
+
+def test_search_proxy_carries_only_search_pages_and_probes_the_direct_route_rarely(monkeypatch, capsys):
+    """Sdilej blocked searches from the uploaders-2 address while its detail pages and downloads work."""
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.sleep", lambda _seconds: None)
+    clock = [1000.0]
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej._next_direct_probe", 0.0)
+    proxy = "http://proxy.example:8889"
+
+    class BlockedDirectSession(FakeSession):
+        def __init__(self):
+            super().__init__()
+            self.routes = []
+
+        def get(self, url, **kwargs):
+            proxied = kwargs.get("proxies") == {"http": proxy, "https": proxy}
+            self.routes.append(("/s/" in url, proxied))
+            if "/s/" in url and not proxied:
+                return FakeResponse(SHELL_PAGE)
+            return FakeSession.get(self, url, **kwargs)
+
+    session = BlockedDirectSession()
+    provider = SdilejProvider(session, None, search_proxy=proxy, request_gap_seconds=0)
+    candidates = provider.search_by_quality("Film")
+    assert candidates
+    provider.refresh_approved(candidates[0])
+    # The proxied search, one direct probe of the same search, then the direct detail page.
+    assert session.routes == [(True, True), (True, False), (False, False)]
+    assert "sdilej_direct_search_probe result=blocked" in capsys.readouterr().out
+
+    clock[0] += 3600
+    provider.search_by_quality("Film")
+    assert session.routes[-1] == (True, True) and len(session.routes) == 4
+    assert "sdilej_direct_search_probe" not in capsys.readouterr().out
+
+    clock[0] += 6 * 3600
+    BlockedDirectSession.get = lambda self, url, **kwargs: FakeSession.get(self, url, **kwargs)
+    provider.search_by_quality("Film")
+    assert "sdilej_direct_search_probe result=open" in capsys.readouterr().out
+
+
+def test_search_proxy_comes_from_the_environment_and_is_off_by_default(monkeypatch):
+    monkeypatch.delenv("SDILEJ_SEARCH_PROXY", raising=False)
+    seen = []
+
+    class RecordingSession(FakeSession):
+        def get(self, url, **kwargs):
+            seen.append("proxies" in kwargs)
+            return FakeSession.get(self, url, **kwargs)
+
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.sleep", lambda _seconds: None)
+    SdilejProvider(RecordingSession(), None).search_by_quality("Film")
+    assert seen == [False]
+    monkeypatch.setenv("SDILEJ_SEARCH_PROXY", "http://proxy.example:8889")
+    assert SdilejProvider(RecordingSession(), None).search_proxy == "http://proxy.example:8889"
