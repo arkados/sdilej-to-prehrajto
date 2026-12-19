@@ -302,19 +302,23 @@ def login(
     return client
 
 
-def _is_empty_search_results_page(soup: BeautifulSoup) -> bool:
-    """Recognise a genuine zero-hit search page without the "nothing found" sentence.
+def _is_search_results_shell(soup: BeautifulSoup) -> bool:
+    """Recognise the normal results layout whose results container is empty.
 
-    Sdilej.cz renders some zero-hit queries (for example a film that is simply
-    not on the site) as the normal results page: the quality filter and the
-    empty results container are present, but the explicit notice is missing.
-    A challenge, rate-limit or login page has neither the quality filter nor the
-    results container, so it is still refused.
+    Sdilej.cz serves this shell without the "nothing found" notice both for
+    some genuine misses and, since December 2026, for searches it refuses to
+    answer (Pelisky, Titanic and The Shawshank Redemption all came back as an
+    empty shell from Forpsi while the same URL listed hundreds of files
+    elsewhere). The shell therefore proves nothing about the film.
     """
     has_quality_filter = soup.select_one(
         'select.sj-select-input option[value$="/s/-6-4k"]'
     ) is not None
     return has_quality_filter and soup.select_one("div.row.post") is not None
+
+
+# Every search for the film returned the explicit "nothing found" notice.
+EMPTY_SEARCH_NOTICE_REASON = "no_search_results_notice"
 
 
 class DiscoveryThrottle:
@@ -551,10 +555,14 @@ class SdilejProvider:
             # A challenge, rate-limit page or expired-session redirect is not
             # proof that a film has no sources. Only accept an explicit empty
             # search response from the source site.
-            if (
-                "Na tvůj dotaz jsme nic nenašli" not in soup.get_text(" ", strip=True)
-                and not _is_empty_search_results_page(soup)
-            ):
+            if "Na tvůj dotaz jsme nic nenašli" not in soup.get_text(" ", strip=True):
+                if _is_search_results_shell(soup):
+                    # Inconclusive for this query only: keep the shared outage
+                    # backoff for challenge or rate-limit pages.
+                    raise SdilejError(
+                        "Unrecognized search response; results container is "
+                        "empty without a no-results notice"
+                    )
                 self.discovery_throttle.search_failed()
                 title = soup.title.get_text(" ", strip=True)[:120] if soup.title else "missing"
                 for element in soup.select("script, style, header, footer, form"):
@@ -848,7 +856,7 @@ class SdilejProvider:
             raise SdilejError("Candidate verification failed; no source was ruled out conclusively")
         if not resolved:
             if not seen_sources:
-                self.empty_reason = "no_search_results"
+                self.empty_reason = EMPTY_SEARCH_NOTICE_REASON
             elif not matched_by_rank and not inspected:
                 self.empty_reason = "no_matching_listing"
             else:

@@ -273,7 +273,7 @@ def test_explicit_deep_review_stays_queued_through_source_cooldown(tmp_path, mon
 
     class Provider:
         visits = 0
-        empty_reason = "no_search_results"
+        empty_reason = "no_search_results_notice"
 
         def discover(self, film):
             assert film.cr_film_id == 12

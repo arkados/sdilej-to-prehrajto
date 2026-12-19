@@ -88,11 +88,12 @@ def test_search_rejects_successful_http_challenge_page(monkeypatch):
         provider.search_by_quality("Film")
 
 
-def test_zero_hit_results_page_without_notice_sentence_is_empty_not_a_failure(monkeypatch):
-    # Real Sdilej.cz page for a film that is not on the site (2026-12-09): the
-    # quality filter and results container are present, the notice sentence is not.
+def test_empty_results_shell_is_an_inconclusive_search_without_shared_backoff(monkeypatch):
+    # Since 12 Dec 2026 Sdilej.cz answers many searches from Forpsi with the
+    # normal layout and an empty results container, even for Pelisky or
+    # Titanic. Without the explicit notice the page is not proof of a miss.
     html = (
-        "<title>Michael Jackson The Legend Continues 1988 online | Sdilej.cz</title>"
+        "<title>Pelisky 1999 online | Sdilej.cz</title>"
         '<select class="sj-select-input">'
         '<option value="/q/s/-6" selected>Vše</option>'
         '<option value="/q/s/-6-4k">4K</option></select>'
@@ -101,10 +102,22 @@ def test_zero_hit_results_page_without_notice_sentence_is_empty_not_a_failure(mo
     throttle = DiscoveryThrottle()
     provider = SdilejProvider(FakeSession(), None, discovery_throttle=throttle)
     monkeypatch.setattr(provider, "_get", lambda _url, **_kwargs: FakeResponse(html))
-    assert provider.search_by_quality("Film") == []
-    # It must not trigger the shared outage backoff that starves the fast lane.
+    with pytest.raises(SdilejError, match="empty without a no-results notice") as caught:
+        provider.search_by_quality("Pelisky 1999")
+    assert not caught.value.permanent
+    # One refused query must not pause the other discovery workers.
     assert throttle.search_failures == 0
     assert throttle.retry_after == 0.0
+
+
+def test_explicit_no_results_notice_is_an_empty_search(monkeypatch):
+    html = (
+        '<select class="sj-select-input"><option value="/q/s/-6-4k">4K</option></select>'
+        '<div class="row post"><p>Na tvůj dotaz jsme nic nenašli. Ale nevěš hlavu!</p></div>'
+    )
+    provider = SdilejProvider(FakeSession(), None)
+    monkeypatch.setattr(provider, "_get", lambda _url, **_kwargs: FakeResponse(html))
+    assert provider.search_by_quality("Missing film") == []
 
 
 def test_discovery_workers_share_request_spacing(monkeypatch):
