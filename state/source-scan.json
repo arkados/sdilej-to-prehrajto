@@ -346573,13 +346573,6 @@
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Request failed for https://sdilej.cz/the-hotshots-1968/s/-6 (HTTP 403)",
-          "attempted_at": "2026-12-12T11:10:53.169726+00:00"
-        },
-        {
-          "status": "source_deep_scan_failed",
-          "permanent": false,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Request failed for https://sdilej.cz/the-hotshots-1968/s/-6 (HTTP 403)",
           "attempted_at": "2026-12-12T11:45:24.684442+00:00"
         },
         {
@@ -346591,6 +346584,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T12:24:24.565300+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before source request",
+          "attempted_at": "2026-12-19T19:35:43.209935+00:00"
         }
       ]
     },
@@ -736936,5 +736936,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T19:34:58.444018+00:00"
+  "updated_at": "2026-12-19T19:35:43.209935+00:00"
 }
