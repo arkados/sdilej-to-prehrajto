@@ -289853,16 +289853,6 @@
     "10771": {
       "attempts": [
         {
-          "status": "no_acceptable_source",
-          "permanent": false,
-          "empty_reason": "no_search_results",
-          "discovery_complete": true,
-          "search_response_validated": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "No identity-, language-, and quality-verified source",
-          "attempted_at": "2026-12-12T00:24:49.621877+00:00"
-        },
-        {
           "status": "source_deep_scan_needed",
           "permanent": true,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -289878,6 +289868,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "No identity-, language-, and quality-verified source",
           "attempted_at": "2026-12-12T08:09:30.343903+00:00"
+        },
+        {
+          "status": "source_deep_scan_needed",
+          "permanent": true,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Catalog search needs source selection or another title",
+          "attempted_at": "2026-12-19T16:19:18.126347+00:00"
         }
       ]
     },
@@ -721172,6 +721169,16 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1dbe763550c17f97",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-12T08:35:35.064771+00:00"
+        },
+        {
+          "status": "no_acceptable_source",
+          "permanent": false,
+          "empty_reason": "no_matching_listing",
+          "discovery_complete": true,
+          "search_response_validated": true,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:1dbe763550c17f97",
+          "reason": "No identity-, language-, and quality-verified source",
+          "attempted_at": "2026-12-19T16:19:02.674801+00:00"
         }
       ]
     },
@@ -737679,5 +737686,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-19T16:18:17.723701+00:00"
+  "updated_at": "2026-12-19T16:19:18.126347+00:00"
 }
