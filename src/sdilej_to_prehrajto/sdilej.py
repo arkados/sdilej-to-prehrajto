@@ -258,6 +258,15 @@ class _SdilejIPv6Adapter(requests.adapters.HTTPAdapter):
         )
 
 
+def configure_client(client: requests.Session) -> requests.Session:
+    if os.environ.get("SDILEJ_WEB_IPV6") == "1":
+        adapter = _SdilejIPv6Adapter()
+        client.mount(f"{BASE_URL}/", adapter)
+        client.mount("https://www.sdilej.cz/", adapter)
+    client.headers.update({"User-Agent": USER_AGENT})
+    return client
+
+
 def login(
     email: str,
     password: str,
@@ -266,12 +275,7 @@ def login(
 ) -> requests.Session:
     if not email or not password:
         raise SdilejError("SDILEJ_EMAIL and SDILEJ_PASSWORD are required")
-    client = session or requests.Session()
-    if os.environ.get("SDILEJ_WEB_IPV6") == "1":
-        adapter = _SdilejIPv6Adapter()
-        client.mount(f"{BASE_URL}/", adapter)
-        client.mount("https://www.sdilej.cz/", adapter)
-    client.headers.update({"User-Agent": USER_AGENT})
+    client = configure_client(session or requests.Session())
     prime = http_request(
         lambda: client.get(LOGIN_PAGE, timeout=30),
         phase="source_login_page",

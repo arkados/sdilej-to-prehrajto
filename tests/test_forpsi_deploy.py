@@ -33,3 +33,64 @@ def test_preparation_workers_default_to_one_on_the_shared_host():
     run = (DEPLOY / "run").read_text()
     assert '--prepare-workers "${PREPARE_WORKERS:-1}"' in run
     assert 'GITHUB_RUN_ID="forpsi-' in run
+
+
+def _run_continuous(tmp_path, cli_outputs):
+    """Run deploy/forpsi/run continuous with a fake Python, Git and sleep."""
+    import os
+    import subprocess
+
+    bin_dir = tmp_path / "bin"
+    bin_dir.mkdir()
+    script = tmp_path / "run"
+    script.write_text(
+        (DEPLOY / "run").read_text().replace("/opt/sdilej-to-prehrajto/venv/bin/python", str(bin_dir / "python"))
+    )
+    script.chmod(0o755)
+    passes = tmp_path / "passes"
+    passes.mkdir()
+    for index, (status, text) in enumerate(cli_outputs):
+        (passes / f"{index}.out").write_text(text)
+        (passes / f"{index}.status").write_text(str(status))
+    sleeps = tmp_path / "sleeps"
+    (bin_dir / "python").write_text(
+        "#!/bin/bash\n"
+        '[ "$2" = sdilej_to_prehrajto.migration ] && exit 0\n'
+        f'n=$(ls {passes}/*.done 2>/dev/null | wc -l)\n'
+        f'[ -f {passes}/$n.out ] || exit 99\n'
+        f'touch {passes}/$n.done; cat {passes}/$n.out; exit $(cat {passes}/$n.status)\n'
+    )
+    (bin_dir / "git").write_text("#!/bin/bash\nexit 0\n")
+    (bin_dir / "sleep").write_text(
+        f'#!/bin/bash\necho "$1" >> {sleeps}\n'
+        f'[ $(wc -l < {sleeps}) -ge {len(cli_outputs)} ] && kill -TERM $PPID\nexit 0\n'
+    )
+    for name in ("python", "git", "sleep"):
+        (bin_dir / name).chmod(0o755)
+    env = {**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}", "INVOCATION_ID": "test"}
+    for name in ("CONTINUOUS_IDLE_SECONDS", "CONTINUOUS_FAILURE_SECONDS"):
+        env.pop(name, None)
+    subprocess.run([str(script), "continuous"], cwd=tmp_path, env=env, timeout=30, check=False)
+    return [int(line) for line in sleeps.read_text().split()]
+
+
+def test_idle_and_failed_continuous_passes_do_not_retry_the_sdilej_login_quickly(tmp_path):
+    idle = "transfer_plan=1 pending_target_checks=1 new_transfer_candidates=0 old_target_checks=1\n"
+    busy = "planned=5 plan_sha=abc\n"
+    delays = _run_continuous(
+        tmp_path,
+        [(0, idle), (0, "planned=0 plan_sha=abc\n"), (1, "http_failure status=429\n"), (0, busy)],
+    )
+    assert delays[0] >= 600
+    assert delays[1] >= 600
+    assert delays[2] >= 1800
+    assert delays[3] <= 30
+
+
+def test_saved_source_sessions_live_in_the_writable_state_directory():
+    service = (DEPLOY / "sdilej-to-prehrajto@.service").read_text()
+    assert "Environment=SDILEJ_SESSION_DIR=/var/lib/sdilej-to-prehrajto/sessions" in service
+    assert "StateDirectory=sdilej-to-prehrajto" in service
+    example = (DEPLOY / "runtime.env.example").read_text()
+    assert all(f"SDILEJ_{slot}_EMAIL=" in example for slot in (1, 2, 3))
+    assert "SDILEJ_SESSION_KEY=" in example

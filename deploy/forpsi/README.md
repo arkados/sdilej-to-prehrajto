@@ -32,6 +32,20 @@ Setup, as root:
    run competes with the server, then
    `systemctl enable --now sdilej-to-prehrajto@prepare sdilej-to-prehrajto@continuous`.
 
+The Sdílej source rotates over the accounts in slots `SDILEJ_1_*` ..
+`SDILEJ_N_*` (at least three). Each process (a continuous pass, the preparation
+run and every extra worker) takes the next account from a shared cursor and
+restores its encrypted session from `/var/lib/sdilej-to-prehrajto/sessions`
+(`SDILEJ_SESSION_KEY`). It logs in only when that account has no valid saved
+session. HTTP 429 pauses all accounts for at least 30 minutes. The journal shows
+`sdilej_auth slot=N session=restored|created`; without slots the single
+`SDILEJ_EMAIL` account logs in on every process start.
+
+Each continuous pass still needs a source session. A pass without new work waits `CONTINUOUS_IDLE_SECONDS`
+(900 s) and a failed pass, such as HTTP 429 on login, waits
+`CONTINUOUS_FAILURE_SECONDS` (1800 s) instead of letting systemd restart it in
+30 s. Do not lower these values on the shared host.
+
 Pause the server uploader before running a manual GitHub pilot upload to the
 same target account. The uploaders dashboard reads the unit state of
 `sdilej-to-prehrajto@continuous` from this host.

@@ -358,7 +358,7 @@ def test_normal_prepare_entry_publishes_without_rewriting_worktree(tmp_path, mon
     monkeypatch.setattr(cli, "REPO_ROOT", producer)
     monkeypatch.setenv("SDILEJ_EMAIL", "source@example.test")
     monkeypatch.setenv("SDILEJ_PASSWORD", "test")
-    monkeypatch.setattr(cli, "login_sdilej", lambda *_: object())
+    monkeypatch.setattr(cli, "source_session_factory", lambda: (lambda: object()))
     monkeypatch.setattr(cli.SdilejProvider, "discover", lambda *_args, **_kwargs: [candidate])
     monkeypatch.setattr(sys, "argv", ["sdilej-sync", "prepare", "--backlog", str(backlog),
                                       "--persist-git-state"])

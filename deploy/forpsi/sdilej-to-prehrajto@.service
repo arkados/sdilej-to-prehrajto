@@ -13,6 +13,7 @@ StateDirectoryMode=0750
 WorkingDirectory=/var/lib/sdilej-to-prehrajto/%i
 EnvironmentFile=/etc/sdilej-to-prehrajto/runtime.env
 Environment=HOME=/var/lib/sdilej-to-prehrajto
+Environment=SDILEJ_SESSION_DIR=/var/lib/sdilej-to-prehrajto/sessions
 Environment=HF_HOME=/var/lib/sdilej-to-prehrajto/huggingface
 Environment=HF_HUB_DISABLE_XET=1
 Environment=WHISPER_DEEP_MODEL=medium WHISPER_CPU_THREADS=1 WHISPER_NUM_WORKERS=1

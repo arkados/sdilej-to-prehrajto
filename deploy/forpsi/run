@@ -18,17 +18,23 @@ case "$1" in
         while true; do
             output=$(mktemp)
             trap 'rm -f -- "$output"' EXIT
+            # Every pass logs in to Sdilej. The account is shared with other
+            # uploaders, so an idle or failed pass must not retry quickly:
+            # Sdilej answers repeated logins with HTTP 429.
+            status=0
             "$python" -m sdilej_to_prehrajto.cli continuous --limit "${CONTINUOUS_BATCH_SIZE:-5}" \
-                --workers 1 --persist-git-state | tee "$output"
-            if grep -Eq '^planned=0 |^transfer_plan=1 pending_target_checks=1 new_transfer_candidates=0 old_target_checks=1$' "$output"; then
-                delay=30
+                --workers 1 --persist-git-state | tee "$output" || status=$?
+            if [ "$status" -ne 0 ]; then
+                delay="${CONTINUOUS_FAILURE_SECONDS:-1800}"
+            elif grep -Eq '^planned=0 |^transfer_plan=1 pending_target_checks=1 new_transfer_candidates=0 old_target_checks=1$' "$output"; then
+                delay="${CONTINUOUS_IDLE_SECONDS:-900}"
             else
                 delay=5
             fi
             rm -f -- "$output"
             trap - EXIT
             sleep "$delay"
-            git pull --rebase origin main
+            git pull --rebase origin main || true
         done
         ;;
     *)
