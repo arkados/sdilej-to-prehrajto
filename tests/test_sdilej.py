@@ -171,6 +171,29 @@ def test_discovery_workers_share_request_spacing(monkeypatch):
     assert waits == [2.0]
 
 
+def test_search_gap_spaces_search_pages_of_all_workers_but_not_details(monkeypatch):
+    # On Forpsi two workers searching at the 2 s request gap got the server
+    # address blocked by Sdilej within minutes (19 Dec 2026).
+    clock = [100.0]
+    waits = []
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.monotonic", lambda: clock[0])
+    def sleep(seconds):
+        waits.append(seconds)
+        clock[0] += seconds
+    monkeypatch.setattr("sdilej_to_prehrajto.sdilej.time.sleep", sleep)
+    monkeypatch.setenv("SDILEJ_SEARCH_GAP_SECONDS", "15")
+    throttle = DiscoveryThrottle()
+    first = SdilejProvider(FakeSession(), None, discovery_throttle=throttle)
+    second = SdilejProvider(FakeSession(), None, discovery_throttle=throttle)
+    first.search_by_quality("Film")
+    first._get("https://sdilej.cz/10/film.mkv")
+    second.search_by_quality("Film")
+    assert waits == [2.0, 13.0]
+    monkeypatch.delenv("SDILEJ_SEARCH_GAP_SECONDS")
+    hosted = SdilejProvider(FakeSession(), None, discovery_throttle=DiscoveryThrottle())
+    assert hosted.search_gap_seconds == 0
+
+
 def test_unrecognized_search_backs_off_all_discovery_workers(monkeypatch):
     clock = [100.0]
     waits = []

@@ -334,6 +334,7 @@ class DiscoveryThrottle:
     def __init__(self):
         self.lock = threading.RLock()
         self.last_request = 0.0
+        self.last_search = float("-inf")
         self.retry_after = 0.0
         self.rate_limit_until = 0.0
         self.search_failures = 0
@@ -414,6 +415,7 @@ class SdilejProvider:
         media_probe: Callable[[str | None], dict[str, Any]] = probe_media,
         search_proxy: str | None = None,
         direct_probe_seconds: float = DIRECT_SEARCH_PROBE_SECONDS,
+        search_gap_seconds: float | None = None,
     ):
         self.session = session
         # Search pages only; detail pages, logins and downloads keep the direct route.
@@ -433,6 +435,13 @@ class SdilejProvider:
         self._last_discovery_request_at = float("-inf")
         self.minimum_language_probability = minimum_language_probability
         self.request_gap_seconds = request_gap_seconds
+        # Minimum spacing of search pages across all workers. A fixed server
+        # address gets its searches blocked by Sdilej at the 2 s request gap
+        # that suited fresh GitHub runner addresses.
+        self.search_gap_seconds = (
+            search_gap_seconds if search_gap_seconds is not None
+            else float(os.environ.get("SDILEJ_SEARCH_GAP_SECONDS") or 0)
+        )
         self.media_probe = media_probe
         self.discovery_throttle = discovery_throttle or DiscoveryThrottle()
 
@@ -565,6 +574,8 @@ class SdilejProvider:
                 now = time.monotonic()
                 cooldown_until = max(throttle.rate_limit_until, throttle.retry_after if search else 0)
                 next_request = max(throttle.last_request + self.request_gap_seconds, cooldown_until)
+                if search:
+                    next_request = max(next_request, throttle.last_search + self.search_gap_seconds)
                 if deadline is not None and max(now, next_request) >= deadline:
                     if cooldown_until >= deadline:
                         raise DiscoveryBackoffActive("Shared source cooldown exceeds discovery budget")
@@ -576,6 +587,8 @@ class SdilejProvider:
                     # Sessions are per worker. Reserve only the request start
                     # here so a stalled peer cannot hold the limiter.
                     self._last_discovery_request_at = throttle.last_request = now
+                    if search:
+                        throttle.last_search = now
                     break
             time.sleep(wait)
         route = {}
