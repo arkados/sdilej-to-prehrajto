@@ -21205,13 +21205,6 @@
     "32346": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
-          "reason": "Catalog source availability needs deep review",
-          "attempted_at": "2026-12-21T05:23:45.109744+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
@@ -21224,6 +21217,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
           "reason": "Candidate verification failed; no source was ruled out conclusively",
           "attempted_at": "2026-12-21T06:09:22.696265+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1:titles-v1:b7cdd36482a0c6f8",
+          "reason": "Candidate verification failed; no source was ruled out conclusively",
+          "attempted_at": "2026-12-21T06:54:30.200958+00:00"
         }
       ]
     },
@@ -378126,13 +378126,6 @@
     "20833": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Source search needs deep review",
-          "attempted_at": "2026-12-12T11:52:27.314433+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -378145,6 +378138,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Audio language remains uncertain after sampling",
           "attempted_at": "2026-12-21T06:08:57.515985+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Audio language remains uncertain after sampling",
+          "attempted_at": "2026-12-21T06:54:01.303270+00:00"
         }
       ]
     },
@@ -743176,5 +743176,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-21T06:49:33.176727+00:00"
+  "updated_at": "2026-12-21T06:54:30.200958+00:00"
 }
