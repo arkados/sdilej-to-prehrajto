@@ -185021,13 +185021,6 @@
     "22462": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-19T15:46:57.304339+00:00"
-        },
-        {
           "status": "source_deep_scan_failed",
           "permanent": false,
           "selection_policy": "compact-quality-v13:catalog-v1",
@@ -185040,6 +185033,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Unrecognized search response; results container is empty without a no-results notice",
           "attempted_at": "2026-12-23T15:52:28.545153+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Unrecognized search response; results container is empty without a no-results notice",
+          "attempted_at": "2026-12-23T16:27:05.327834+00:00"
         }
       ]
     },
@@ -746750,5 +746750,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-23T16:26:14.875842+00:00"
+  "updated_at": "2026-12-23T16:27:05.327834+00:00"
 }
