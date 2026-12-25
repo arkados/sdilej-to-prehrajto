@@ -457143,13 +457143,6 @@
     "25734": {
       "attempts": [
         {
-          "status": "source_deep_scan_needed",
-          "permanent": true,
-          "selection_policy": "compact-quality-v13:catalog-v1",
-          "reason": "Catalog search needs source selection or another title",
-          "attempted_at": "2026-12-12T06:37:40.836784+00:00"
-        },
-        {
           "status": "no_acceptable_source",
           "permanent": false,
           "empty_reason": "no_search_results",
@@ -457165,6 +457158,13 @@
           "selection_policy": "compact-quality-v13:catalog-v1",
           "reason": "Catalog search needs source selection or another title",
           "attempted_at": "2026-12-19T16:59:50.767969+00:00"
+        },
+        {
+          "status": "source_deep_scan_failed",
+          "permanent": false,
+          "selection_policy": "compact-quality-v13:catalog-v1",
+          "reason": "Discovery deadline expired before search completed",
+          "attempted_at": "2026-12-25T15:39:36.763782+00:00"
         }
       ]
     },
@@ -746510,5 +746510,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-25T15:24:36.692148+00:00"
+  "updated_at": "2026-12-25T15:39:36.763782+00:00"
 }
